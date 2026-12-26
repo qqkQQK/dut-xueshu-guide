@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="staticmode">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>大工 23 学枢选向指南 · 2026 级同学版</title><style>:root{--ink:#142f36;--mut:#526b71;--faint:#637a7f;--bg:#f3f6f5;--g:#096e60;--sea:#0c514d;--aqua:#95efd1;--tint:#e6f6f0;--edge:#d8e3e1;--amber:#a45413;--paper:white;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:none;background:none;padding:0;line-height:1.45;font-weight:550}button,a,select{touch-action:manipulation}button:hover,a:hover{color:var(--g)}button:active{transform:translateY(1px)}a,.link{color:var(--g);text-underline-offset:3px}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #edac56;outline-offset:2px}
+[hidden]{display:none!important}h1,h2,h3,h4,p{margin:0}p+p{margin-top:10px}h1,h2,h3,h4{line-height:1.4;letter-spacing:-.025em}h1{font-size:32px}h2{font-size:22px}h3{font-size:17px}h4{font-size:15px}ul,ol{margin:12px 0 0;padding-left:1.4em}li+li{margin-top:7px}strong,b{font-weight:650}svg{vertical-align:middle;flex:none}
+.wrap{width:min(1200px,93%);margin:auto}header{background:#fff;border-bottom:1px solid var(--edge);position:sticky;top:0;z-index:6}.head,.brand,.line,.mint,.between,.presetrow,.seg,.filters,.heroActions,.kits,.rowActions,.choices,.trayContent,.badges,.dactions,.dhead,.quick,.switcher{display:flex;align-items:center;gap:10px}.between,.head,.trayContent{justify-content:space-between}.head{height:68px}.brand{font-size:19px;font-weight:800;letter-spacing:-.03em}.brand span{margin-left:-5px;font-weight:500}.head nav{height:100%;display:flex;gap:34px}.head nav button{position:relative;color:var(--mut);font-weight:550;font-size:14px;white-space:nowrap}.head nav button.on{color:var(--g);font-weight:700}.head nav button.on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--g);border-radius:3px}.head i{font:600 12px var(--mono);padding:2px 5px;border-radius:6px;background:var(--tint);color:var(--g)}
+.line,.mint,.solid,.seg button,.kits button,.chips button,.choices button,#presets button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:7px 14px;font-size:13px;border-radius:8px;border:1px solid var(--edge);background:white;white-space:nowrap}.line:hover,.kits button:hover,.chips button:hover,#presets button:hover{background:var(--tint);border-color:#95c9ba}.solid,.kits button.on,.choices button.on,#presets button.on{background:var(--sea);color:white;border-color:var(--sea)}.solid:hover{background:var(--g);color:white}.link{font-size:13px;white-space:nowrap}.link:hover{text-decoration:underline}
+main{padding:24px 0 40px}.hero{border-radius:20px;background:radial-gradient(ellipse at 77% 100%,#1a5c55 1%,transparent 55%),linear-gradient(115deg,#0b2635,#103940);color:#fff;isolation:isolate;position:relative;overflow:hidden}.art{position:absolute;top:50%;transform:translateY(-50%);width:50%;right:0;z-index:-1}.art svg{width:100%}.copy{padding:34px 3.5% 35px}.hero h1{font-size:clamp(32px,3.55vw,48px);font-weight:760;letter-spacing:-.04em;margin:8px 0 6px}.hero p{font-size:15px;color:#c9e2e3;max-width:53%}.eyebrow,.kicker{font:bold 12px/1.6 var(--mono);letter-spacing:.08em;color:#9de5ce}.eyebrow i{width:7px;height:7px;border-radius:50%;display:inline-block;background:#7ae3ba;margin-right:6px;vertical-align:1px}.heroActions{margin-top:23px;gap:22px}.mint{border:0;background:var(--aqua);color:#0c3c37;min-height:40px;font-size:14px;font-weight:700;padding:9px 16px}.mint:hover{background:white}.mint span,.ghost span{margin-left:7px;font-size:17px}.ghost{font-size:14px;color:white}.ghost:hover{color:var(--aqua)}
+.presetrow{padding:20px 0;gap:20px;font-size:14px}.presetrow b{white-space:nowrap}#presets,.kits,.choices,.chips,.quick,.switcher,.badges,.dactions{display:flex;gap:8px;flex-wrap:wrap}#presets button,.kits button{border-radius:24px;font-size:13px}#presets button.on:hover{color:white;background:var(--g)}
+.layout{display:grid;grid-template-columns:268px minmax(0,1fr);gap:26px;align-items:start}.box,.card,.kcard{background:var(--paper);border:1px solid var(--edge);border-radius:15px}.box{padding:22px}#prefs{padding:19px 20px}#prefs h3{display:flex;gap:8px;align-items:center}#prefs h3 svg{color:var(--g)}#hint{font-size:13px;color:var(--mut);margin-top:9px;min-height:42px}.slider{margin-top:11px}.slider .between{font-size:13px;font-weight:550}.slider output{font:600 14px var(--mono);color:var(--g)}input[type=range]{--val:45%;appearance:none;background:linear-gradient(to right,#218578 var(--val),#e7efed var(--val)) center/100% 5px no-repeat;margin:2px 0 0;width:100%;height:20px;display:block;cursor:pointer;accent-color:var(--g)}input[type=range]::-webkit-slider-thumb{appearance:none;background:white;border:2px solid var(--g);width:14px;height:14px;border-radius:100%;box-shadow:0 1px 4px #19333226}input[type=range]::-moz-range-thumb{background:white;border:2px solid var(--g);width:12px;height:12px;border-radius:100%}#sum{border-top:1px solid var(--edge);margin:14px 0 6px;padding-top:10px}#fold{display:none}.small,.meta,.footnote,.subtitle,.help{font-size:13px;color:var(--mut)}.heading{margin:1px 0 14px}.heading i{margin-left:8px;font:500 15px var(--mono);color:var(--faint)}.seg{gap:0;border:1px solid #dce6e3;border-radius:9px;background:#e8eeec;padding:3px}.seg button{border:0;background:none;padding:5px 12px;color:var(--mut);min-height:27px;border-radius:6px;font-size:13px}.seg button.on{background:white;color:var(--sea);box-shadow:0 1px 4px #0e222018}
+.filters{display:grid;grid-template-columns:minmax(190px,1.6fr) 1.07fr .9fr 1fr;gap:8px}.search,select{font-size:14px;border:1px solid var(--edge);background:white;border-radius:9px;width:100%;min-width:0;min-height:41px;padding:7px 9px}.search{display:flex;align-items:center;gap:6px;color:var(--mut);padding-left:13px}.search:focus-within{border-color:var(--g)}.search input{border:none;color:var(--ink);background:none;min-width:0;width:100%;outline:0}select{text-overflow:ellipsis;padding-right:6px}.meta{margin:10px 1px 11px;font-size:12px}
+.card{display:grid;position:relative;grid-template-columns:38px minmax(0,1fr) 114px;gap:12px;margin-bottom:12px;padding:20px 21px 18px;transition:border-color .2s,box-shadow .2s}.card:hover{border-color:#8dc3b5;box-shadow:0 3px 12px #20494209}.card.first{border:1px solid #65aa9c;background:linear-gradient(105deg,#f3fcf9,#fff 58%)}.ord{font:600 18px/1.8 var(--mono);color:#819492;letter-spacing:-.05em}.first .ord{color:var(--g)}.title,.rowActions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.title button{font-size:19px;font-weight:700;letter-spacing:-.03em;text-align:left}.page{font:12px var(--mono);color:var(--faint);white-space:nowrap}.major{margin-top:4px;color:var(--g);font-size:14px;font-weight:600}.major span{font-size:12px;font-weight:400;margin-left:9px;color:var(--mut)}.desc{font-size:14px;color:#3f565e;margin:7px 0 12px}.badges{gap:5px}.badge,.warn{font-size:12px;padding:2px 8px;border-radius:5px;background:#eef3f2;color:#37585b;display:inline-block;line-height:1.8}.warn{background:#fff1dd;color:var(--amber)}.tag{color:var(--g);background:var(--tint)}.score{text-align:right;color:var(--g);font-size:12px}.score b,.scoreLarge{font:650 30px/1.2 var(--mono);letter-spacing:-.06em}.score .meter{margin:6px 0 6px auto;width:90px}.meter{height:5px;border-radius:6px;background:#e0ebe7;overflow:hidden}.meter i{height:100%;display:block;background:#248a76;border-radius:6px}.score .small{font-size:12px}.rowActions{grid-column:2/-1;justify-content:flex-end;border-top:1px solid #e8eeec;padding-top:12px;gap:10px}.rowActions .line{min-height:31px;padding:5px 10px;font-size:13px}.rowActions .link{margin-right:auto}.star{font-size:20px;line-height:1.15;color:var(--mut);min-width:32px;min-height:30px}.star.chosen{color:#bc6c16}.line.chosen{background:var(--tint);color:var(--g);border-color:#b5e1d3}.empty{text-align:center;padding:38px 12px}.empty p{margin:12px auto;color:var(--mut);max-width:550px}.kicker{color:var(--g);margin-bottom:6px}.secthead{margin:13px 0 22px}.kits{padding:0 0 16px}#tray{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:5;border-radius:15px;width:min(720px,94%);background:#102e38;color:white;padding:12px 16px;box-shadow:0 8px 30px #082a3333}.trayContent{font-size:13px}.trayContent .ghost{font-size:13px}.trayContent b{margin-right:auto}.trayContent .mint{font-size:13px;min-height:34px}.trayContent span{max-width:48%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#c1dedb}#toast{position:fixed;top:90px;left:50%;background:#123739;color:#fff;padding:10px 18px;border-radius:8px;transform:translateX(-50%);z-index:10;max-width:90%;font-size:14px;text-align:center;width:max-content}
+dialog{padding:0 26px 24px;width:min(770px,96%);max-width:none;max-height:91dvh;border:none;border-radius:18px;color:var(--ink);overscroll-behavior:contain}dialog::backdrop{background:#0a2936a3;backdrop-filter:blur(3px)}body:has(dialog[open]){overflow:hidden}.dhead{position:sticky;top:0;background:white;z-index:2;padding:15px 0 11px;border-bottom:1px solid var(--edge)}.dhead .kicker{margin:0}.dhead button{font:24px/32px Arial;width:32px;background:var(--bg);border-radius:50%}#inner h2{margin:15px 0 10px;font-size:25px}.choices{margin:14px 0}.choices button{white-space:normal}.dactions{margin:13px 0}.dactions .solid{margin-left:auto}.callout,.tip{padding:14px 16px;background:var(--tint);border-radius:10px;color:#174d47;font-size:14px;margin:12px 0}.tip{background:#fff4e6;color:#804614}.callout b,.tip b{margin-right:7px}#inner h3{margin:22px 0 10px}.sectioncap{border-top:1px solid var(--edge);padding-top:16px}.infogrid,.twocol,.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.infogrid>div{font-size:14px;padding:13px 14px;background:var(--bg);border-radius:10px}.infogrid b{display:block;margin-bottom:3px;color:var(--sea)}.termchart{display:flex;gap:5px;background:#f5f8f7;border-radius:10px;padding:14px 10px;margin:10px 0 7px}.term{flex:1;min-width:0;text-align:center;font:12px var(--mono);color:var(--mut)}.term i{background:#3a9e89;border-radius:4px 4px 1px 1px;width:min(26px,80%);display:block;margin:5px auto}.term.hot i{background:#dc9144}.term.hot{color:#90491a;font-weight:700}.term>div{height:76px;display:flex;flex-direction:column;justify-content:flex-end}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th,td{padding:9px 10px;border-bottom:1px solid #e1ebe8;vertical-align:top;line-height:1.65}th{font-weight:600;color:#456165;background:#f3f7f6;font-size:13px}td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}tbody tr:last-child td{border-bottom:none}.course{margin-top:10px}.course td:first-child{font:13px/1.7 var(--mono);color:var(--g);width:62px}.course th:last-child{width:54px}details{border-top:1px solid var(--edge);margin-top:17px;padding-top:11px}summary{cursor:pointer;font-weight:600;font-size:14px}details p{margin-top:10px}.src{font:12px/1.8 var(--mono);overflow-wrap:anywhere;color:var(--mut)}.cmpwrap{overflow-x:auto;border:1px solid var(--edge);border-radius:13px;background:white;margin-top:14px}.cmp{table-layout:fixed}.cmp th:first-child,.cmp td:first-child{width:112px;position:sticky;left:0;background:#f4f8f7;color:var(--sea);font-size:13px;font-weight:600}.cmp td,.cmp th{padding:13px 15px;border-right:1px solid #e6eeec}.cmp th{background:#e6f3ef}.cmp th button{font-size:16px;font-weight:650;text-align:left}.cmp th .link{font-size:12px;float:right;margin:6px 0 0}.cmp .win{background:#f0fbf7}.cmp .meter{display:inline-block;width:64%;margin-right:12px;vertical-align:middle}.cmp .scoreLarge{color:var(--g)}.onecourse{padding:6px 0;display:flex;gap:7px;justify-content:space-between;font-size:13px;border-bottom:1px dashed #dbe7e3}.onecourse span{font-family:var(--mono);flex:none;color:var(--mut)}.onecourse.common{color:var(--g);background:#e8f8f1}.csel{display:flex;align-items:center;gap:10px;margin:10px 0}.csel select{flex:1}.check{font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}.check input{accent-color:var(--g);width:16px;height:16px}
+.read .box{margin-bottom:18px;padding:clamp(18px,2.5vw,32px)}.read h2{margin-bottom:14px}.read h3{margin:16px 0 8px}.read p{max-width:85ch}.read td:first-child{font-weight:600}.read .small,.read .footnote{margin:11px 0 0}.read .trio{grid-template-columns:repeat(3,minmax(0,1fr))}.kcard{padding:20px}.kcard h3{margin:4px 0 10px}.kcard p{font-size:14px}.kcard .link{margin-top:14px}.read .kcard{background:#f8fbfa}.read .lead{background:#0f343d;color:#fff}.lead p{color:#e1eeee}.lead b{color:var(--aqua)}.lead .quick{margin-top:15px}.read .quick{margin-top:16px}.comparehint{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between}.scroll{overflow-x:auto}.read .wide{min-width:590px}.read .wide td:first-child{width:21%}.read .small a{white-space:normal}.refgrid{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px}.refgrid a{font-size:14px;border-bottom:1px solid var(--edge);text-decoration:none;padding:10px 0}.refgrid a:after{content:" ↗"}.refgrid a:hover{text-decoration:underline}footer{color:var(--faint);margin:32px 0 70px;padding:18px 0;border-top:1px solid var(--edge);display:flex;justify-content:space-between;flex-wrap:wrap;font-size:12px}
+@media(min-width:1020px) and (min-height:900px){#prefs{position:sticky;top:82px}}
+@media(max-width:1020px){.head nav{gap:18px}.layout{grid-template-columns:235px minmax(0,1fr);gap:15px}.filters{grid-template-columns:1fr 1fr}.art{right:-4%;width:51%}.card{padding:16px;grid-template-columns:29px minmax(0,1fr) 82px;gap:8px}.score .meter{width:72px}.score b{font-size:25px}.title button{font-size:17px}.hero p{font-size:14px;max-width:51%}.copy{padding:28px}.read .trio{grid-template-columns:1fr}.kcard{padding:15px}#presets{gap:6px}.presetrow{gap:12px}#presets button{padding:5px 12px}}
+@media(max-width:800px){.wrap{width:94%}.head{height:auto;flex-wrap:wrap;padding-top:10px;gap:8px}.brand svg{height:30px;width:30px}.brand{font-size:17px}.head nav{width:100%;order:3;height:39px;justify-content:space-between;gap:2px}.head nav button{font-size:13px}.head .line{font-size:12px;min-height:32px;padding:6px 9px}.layout{display:block}#prefs{padding:13px 17px;margin-bottom:18px}#prefs:not(.open) #controlset{display:none}#fold{display:inline-flex;width:100%;margin-top:10px;white-space:normal}#sliders{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.card{grid-template-columns:32px minmax(0,1fr) 86px}.hero h1{font-size:30px}.heroActions{gap:12px}.copy{padding:24px}.hero p{max-width:58%}.art{width:53%;right:-8%}.presetrow{display:block;padding:14px 0}.presetrow b{display:none}.presetrow #presets{flex-wrap:wrap}.read .twocol,.refgrid{grid-template-columns:1fr}.twocol{gap:0}.read .box{margin-bottom:14px}.ord{font-size:16px}main{padding-top:14px}.trayContent span{display:none}#toast{top:106px}.choices button{font-size:13px}.secthead h1{font-size:27px}}
+@media(max-width:560px){body{font-size:14px}.wrap{width:93%}.hero{border-radius:14px}.eyebrow{font-size:10px;letter-spacing:.01em}.art{width:61%;right:-17%;top:50%;opacity:.88}.hero h1{font-size:clamp(21px,6.35vw,31px);margin:11px 0 7px}.copy{padding:19px 15px}.hero p{width:64%;max-width:240px;font-size:12px}.heroActions{margin-top:14px}.heroActions .mint{font-size:12px;padding:8px 10px;min-height:35px}.heroActions .mint span{margin:0}.heroActions .ghost{display:none}.heading h2{font-size:18px}.heading i{font-size:13px;margin-left:4px}.seg button{font-size:12px;padding:4px 7px}.filters{gap:7px}.filters input,.filters select{font-size:13px}.search{padding-left:8px}.meta{font-size:11px;line-height:1.5}.link{font-size:12px}.card{padding:14px 12px 12px;grid-template-columns:23px minmax(0,1fr) 58px;gap:6px}.ord{font-size:14px;line-height:1.8}.title{gap:4px}.title button{font-size:16px}.title .page{font-size:11px}.major{font-size:13px}.major span{margin-left:6px;font-size:11px}.score{font-size:11px}.score b{font-size:20px;display:block}.score .meter{width:54px}.score .small{font-size:10px}.desc{font-size:13px;line-height:1.6;margin:6px 0 8px}.badges{gap:4px}.badge,.warn{font-size:11px;padding:2px 6px}.rowActions{grid-column:1/-1;padding-top:8px;gap:5px}.rowActions .line{font-size:12px}.card>div:nth-child(2){grid-column:2/-1}.card .title,.card .major{padding-right:63px}.score{position:absolute;top:16px;right:12px}.card .desc{margin-top:13px}.card .major{min-height:23px}.presetrow #presets{display:grid;grid-template-columns:repeat(3,1fr)}#presets button{padding:6px 4px;font-size:12px;border-radius:8px}.slider .between{font-size:12px}.slider output{font-size:12px}#sliders{gap:2px 13px}input[type=range]{height:26px}input[type=range]::-webkit-slider-thumb{width:17px;height:17px}dialog{padding:0 15px 18px;max-height:94dvh}#inner h2{font-size:21px}.infogrid{grid-template-columns:1fr;gap:8px}.infogrid>div{font-size:13px;padding:10px 12px}.dhead{padding:10px 0}.dactions{gap:5px}.dactions button{padding:7px 10px}.course td,.course th{padding:7px 5px;font-size:13px}.termchart{gap:2px;padding:10px 4px}.term{font-size:10px}.cmp td,.cmp th{padding:10px;font-size:13px}.cmp th button{font-size:14px}.cmp th:first-child,.cmp td:first-child{width:74px;font-size:12px}.small,.read .small,.help,.subtitle{font-size:12px}.kits button,.quick button{font-size:12px;padding:6px 11px}.read h2{font-size:19px}.read h3{font-size:16px}.box{padding:15px}.tip,.callout{font-size:13px}.refgrid a{font-size:13px}td,th{padding:7px;font-size:13px}.trayContent{gap:7px}.trayContent b,.trayContent .ghost{font-size:12px}#tray{bottom:8px;padding:11px}.cmp .meter{width:55%}}
+@media print{header,footer,#tray,#toast,.kits,.csel,.secthead button,.check,.cmp th .link,.quick,.heroActions,#prefs,.presetrow,.filters,.rowActions,.seg,#clear{display:none!important}.wrap{width:100%}body{background:white;font-size:10pt;color:black}main{padding:0}.cmpwrap,.scroll{overflow:visible}.cmp,.wide{min-width:0!important}.cmp td,.cmp th{padding:7px;font-size:10pt;position:static!important}tr,.card,.kcard{break-inside:avoid}.cmp .meter{width:45%}.read .lead,.lead p,.lead b,.hero,.hero p{color:black;background:white}.onecourse{font-size:9pt}body:has(dialog[open]){overflow:visible}body:has(dialog[open]) main{display:none}dialog[open]{position:static;display:block;width:100%;max-height:none;overflow:visible;padding:0}dialog .dhead{position:static}.dactions,.dhead button{display:none}}
+
+#viewmode{display:none;margin-top:13px}
+@media screen and (max-width:820px){
+ #viewmode{display:flex}
+ #viewtip{font-size:12px}
+ .stacked .cmp{min-width:0!important;display:block}
+ .stacked .cmp :is(thead,tbody,tr){display:block}
+ .stacked .cmp th,.stacked .cmp td{display:block;border-right:none;position:static;padding:10px 13px;font-size:13px}
+ .stacked .cmp th:first-child{display:none}
+ .stacked .cmp th:not(:first-child){display:grid;grid-template-columns:1fr auto;align-items:center;background:#fff;padding:11px 13px;color:var(--mut);font-weight:450;line-height:1.6}
+ .stacked .cmp th br{display:none}
+ .stacked .cmp th .page{grid-column:1;font-size:11px}
+ .stacked .cmp th button[data-id]{grid-column:1;font-size:15px;color:var(--sea);margin:3px 0}
+ .stacked .cmp th .link{grid-column:2;grid-row:1/4;margin:0;padding:10px 3px}
+ .stacked .cmp td:first-child{width:100%;font-size:14px;background:#e5f5ef;color:var(--sea);font-weight:650;display:flex;align-items:center;gap:8px}
+ .stacked .cmp td:first-child br{display:none}
+ .stacked .cmp td:not(:first-child){display:block}
+ .stacked .cmp td:not(:first-child)::before{content:attr(data-cap);font-size:12px;letter-spacing:.02em;font-weight:600;color:var(--g);display:block;margin-bottom:3px}
+ .stacked .cmp .onecourse{padding:6px 3px}
+ .stacked .cmp .scoreLarge{font-size:22px}
+ .stacked .cmp td[data-cap]:has(>.meter)::before,.stacked .cmp td[data-cap]:has(>.scoreLarge)::before{margin:0}
+ .stacked .cmp .meter{width:64%;max-width:280px}
+ .stacked .cmp th:last-child,.stacked .cmp td:last-child{border-bottom:0}
+ #simwarn button{margin:2px 0 0 5px}
+}
+
+.onecourse small{font:11px/1.6 var(--mono);color:#45645c;white-space:nowrap;background:#eff4f2;border-radius:3px;padding:1px 4px}
+@media print{.noPrint,[data-removeall]{display:none!important}.onecourse small{font-size:8pt}}
+/* Catalog and interests */
+:root{--ink:#112f39;--sea:#0a524f;--g:#076b5d;--paper:#fff;--faint:#546f72}
+.layoutgap{height:23px}.layout{grid-template-columns:304px minmax(0,1fr);gap:22px}
+#prefs{padding:19px 17px;position:static;max-height:none}
+#hint{min-height:0;padding-bottom:13px}
+#subjects{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.topic{background:#f6f8f7;border:1px solid #e3ebe9;border-radius:8px;padding:8px 3px;color:#2c5056;font-size:13px;font-weight:500;line-height:1.4;min-height:36px}
+.topic:hover{background:#e4f6f0;color:var(--sea);border-color:#b1d7cb}
+.topic.on{background:var(--sea);border-color:var(--sea);color:white}
+.topic.on:before{content:"✓";margin-right:3px;font:600 12px Arial}
+#nsel{font:600 14px var(--mono);color:var(--g)}
+.link:disabled{color:var(--faint);opacity:.72;cursor:default;text-decoration:none}
+#weights,.footctl{margin-top:16px;padding-top:13px;border-top:1px solid var(--edge)}
+#sum{margin-top:12px;font-size:12px;line-height:1.45}#see{min-height:32px}#weights h4{font-size:14px}
+#factive:not(:empty){margin-top:11px}
+#factive button{font-size:12px;min-height:30px;border:1px solid #bde7d7;background:#e6f6ef;border-radius:6px;padding:4px 8px;color:var(--sea)}
+#factive .check{font-size:13px;color:var(--mut)}
+#clear{flex:none}.boxintro{margin-bottom:16px}.secthead{margin-bottom:15px}
+.hubcard{margin-bottom:13px;padding:19px 21px 10px;transition:border-color .18s}
+.hubcard:hover{border-color:#91bdb6}
+.hubtitle{display:flex;gap:12px;align-items:center}
+.hubtitle button{font-size:19px;font-weight:720;text-align:left;line-height:1.47;letter-spacing:-.025em}
+.leaf{font:600 13px/1.5 var(--mono);color:#0c6860;white-space:nowrap;background:#e6f5ee;padding:4px 8px;border-radius:6px}
+.cate{font-size:12px;white-space:nowrap;color:#47616b;margin-left:auto}
+.lineinfo{font-size:14px;color:#38555c;margin:9px 0}
+.pathlist{margin-top:14px;border-top:1px solid #e3ece9}
+.route{display:flex;gap:9px;align-items:center;padding:8px 0;border-bottom:1px dashed #e0eae7;min-height:50px}
+.route:last-child{border-bottom:none}
+.pickroute{flex:1;min-width:0;text-align:left;font-size:14px;color:var(--sea);font-weight:650;padding:4px 0}
+.pickroute span{margin-right:6px}.pickroute i{font:500 18px Arial;color:#49978d;vertical-align:-.4px}
+.pickroute em{font-style:normal;font-weight:500;font-size:11px}
+.route .line{min-height:32px;padding:5px 11px;font-size:13px}
+.vstat{font:650 16px var(--mono);white-space:nowrap;color:var(--g);display:flex;gap:5px;align-items:center}
+.vstat small{font-size:12px;font-weight:500;color:#486664}
+.matched{font-size:13px;padding:8px 11px;background:#f3f8f6;border-radius:6px;margin-top:10px;color:var(--sea)}
+.chips button{white-space:normal;max-width:100%}
+#sameList button{font-size:14px;padding:8px 14px;white-space:normal}
+#sameList b{font:650 13px/1.4 var(--mono);background:var(--tint);color:var(--sea);padding:2px 6px;border-radius:5px}
+.field{padding-top:0;margin-top:0}
+.fields{border-bottom:1px solid var(--edge);margin-top:21px}
+.field summary{padding:14px 0;font-size:15px;color:var(--sea)}
+.field summary span:first-child{display:inline-block;width:28%;min-width:130px}
+.field summary span+span{font-size:14px;color:var(--mut);font-weight:450}
+.fieldbody{padding:7px 18px 16px;background:#f5f9f8;border-radius:11px;margin-bottom:10px}
+.fieldbody p{margin:10px 0;font-size:14px}.fieldpages{display:flex;gap:6px 18px;flex-wrap:wrap}
+.routejump{text-align:left;font-size:13px;color:var(--g);text-decoration:underline;text-underline-offset:3px}
+#dimtable .link{text-align:left;white-space:normal}
+#exchange{max-width:494px;font-size:14px}#exchange h3{margin:20px 0 8px}#exchange .dhead h3{margin:0}
+#exchange .quick{margin:16px 0 10px}#exchange hr{border:none;border-top:1px solid var(--edge);margin:19px 0}
+#exmsg{color:var(--g);margin-top:12px}
+#exchange .link{padding:8px}#exchange p{color:var(--mut)}
+.ctags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.ctags span{background:#f1f5f4;color:#4b6568;padding:1px 6px;border-radius:4px;font-size:11px}
+.ctags .hittag{color:#025b51;background:#d3f7e7;font-weight:600}
+td.picked{color:var(--g);font-weight:700;background:#ecf8f3}
+td.picked small{display:block;font-size:10px;font-weight:500}
+.why{margin:12px 0 16px}.why table+button{margin-top:8px}
+.why summary{color:var(--g)}
+.cmp .meter{width:45%;margin-right:9px}
+tr:last-child .onlyrow{border-bottom:1px solid var(--edge)}
+@media(max-width:1080px){
+.layout{grid-template-columns:258px minmax(0,1fr);gap:16px}
+.topic{font-size:12px;padding:7px 1px}
+#prefs{padding:16px 13px}.filters{grid-template-columns:1fr 1fr}
+.head nav{gap:18px}.hubcard{padding:15px 17px 6px}.hubtitle button{font-size:17px}
+}
+@media(max-width:800px){
+.layout{display:block}.layoutgap{height:15px}
+#prefs{padding:13px 15px;margin-bottom:16px}
+#subjects{grid-template-columns:repeat(4,1fr);gap:6px}
+#subjects .topic{font-size:13px}#fold{margin-top:9px}
+#prefs.open .footctl{padding:8px 0}
+#prefs.open #fold{margin-top:4px}
+#prefs.open #see{padding:8px 24px;min-width:125px}
+.head nav{gap:2px}
+}
+@media(max-width:560px){
+.heroActions .ghost{display:inline-flex;align-items:center;gap:0;font-size:12px}
+.heroActions{gap:14px}.heroActions .ghost span{margin-left:3px}
+.hero p{width:61%;max-width:66%;line-height:1.65}
+.art{right:-13%;width:58%;top:56%}
+#subjects{grid-template-columns:repeat(3,1fr)}
+#subjects .topic{font-size:12px;min-height:38px;line-height:1.3;padding:5px 1px}
+#subjects .topic.on:before{display:none}
+.hubcard{padding:13px 12px 5px}
+.hubtitle{display:flex;flex-wrap:wrap;row-gap:8px;column-gap:8px}
+.hubtitle button{font-size:16px;order:3;flex-basis:100%;line-height:1.4}
+.hubtitle .cate{margin-left:0;font-size:12px}
+.leaf{font-size:12px;padding:2px 6px}
+.lineinfo{font-size:13px;line-height:1.6;margin:6px 0 10px}
+.route{gap:6px;min-height:47px;padding:6px 0}
+.pickroute{font-size:13px}
+.route .line{padding:5px 7px;font-size:12px;min-height:32px}
+.star{min-width:28px}.vstat{font-size:14px;gap:2px}.vstat small{font-size:10px}
+.matched{font-size:12px;padding:8px}
+.pathlist{margin-top:10px}
+.field summary{font-size:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;align-items:center;line-height:1.5}
+.field summary::after{content:"＋";color:var(--g)}
+.field[open] summary::after{content:"−"}
+.field summary span:first-child{min-width:90px;width:auto}
+.field summary span+span{font-size:12px}
+.fieldbody{padding:5px 12px 14px}
+.fieldbody p{font-size:13px}
+#sameList button{font-size:12px;padding:7px 10px}
+#exchange .quick{gap:8px}
+#factive{gap:5px}.boxintro{margin-bottom:12px}
+#inner .ctags span{font-size:10px}
+.why{font-size:13px}
+.why table th{white-space:normal}
+#detail .dactions .solid{max-width:135px}
+}
+@media(max-width:370px){.topic.on{outline-color:var(--sea)}
+#subjects{grid-template-columns:repeat(2,1fr)}
+.heroActions{gap:12px}.hero p{width:60%}.vstat small{display:none}
+#weights #sliders{grid-template-columns:1fr}
+}
+@media print{#exchange,#factive,.route button:not(.pickroute),.fieldpages{display:none!important}.hubcard{break-inside:avoid}.hubtitle button{font-size:13pt}.cmp .meter{width:39%}}
+.edition{display:inline-block;font-weight:400;color:#c9eae2;border:1px solid #87d2be5e;border-radius:6px;padding:1px 7px;font-size:11px;letter-spacing:.025em}
+.staticmode header nav,.staticmode .headtools,.staticmode .heroActions,.staticmode #prefs,.staticmode .heading,.staticmode .filters,.staticmode .meta{display:none}
+.staticmode .layout{display:block}
+.staticmode .head{min-height:54px}
+.staticcard{padding:14px 20px}
+.staticcard .leaf{margin:0 7px}
+.staticcard .statrow{display:block;font-size:13px;color:var(--g);font-weight:500;margin-top:5px}
+.staticcard h3{margin:22px 0 6px;color:var(--sea)}
+.staticcard h4,.staticcard p,.staticcard table{margin-top:10px}
+.staticcard td:first-child{min-width:53px}
+#prefs.open .footctl{padding-bottom:6px}
+@media(max-width:560px){
+.edition{font-size:9px;padding:1px 5px}.eyebrow{letter-spacing:0}
+.art{right:-7%;width:51%;top:57%}.art svg{opacity:1}
+.leaf{letter-spacing:0}
+.route .vstat{font-size:13px;gap:3px}.vstat small{font-size:10px}
+.staticcard{padding:14px 12px}.staticcard summary{font-size:14px}
+}
+@media(max-width:369px){.eyebrow{font-size:9px}.edition{font-size:8px;padding:1px 3px}.art{right:-8%;width:50%}}
+#quiz{width:min(570px,95%);padding:0;max-height:94vh;max-height:94dvh;overflow:hidden}
+#quiz[open]{display:flex;flex-direction:column}
+.qtop,.qfoot{padding:15px 22px;flex:none}
+.qfoot{border-top:1px solid var(--edge)}
+#qcontent{min-height:0;overflow:auto;padding:20px 23px}
+#qcontent h2{font-size:21px;line-height:1.42;margin-bottom:8px}
+#qcontent .small{font-size:13px}
+#qbar{background:#218578;height:100%}
+.qlimit{font-size:12px;color:var(--g);margin-top:12px}
+.qchoices{display:grid;gap:7px;margin:10px 0 3px}
+.qchoices.compact{grid-template-columns:repeat(2,1fr)}
+.qchoices button{display:flex;gap:10px;align-items:center;padding:10px 13px;text-align:left;border:1px solid var(--edge);border-radius:10px;font-size:14px;font-weight:500}
+.qchoices button i{border:1px solid #b8cbc7;border-radius:5px;flex:none;width:17px;height:17px;font:13px/15px sans-serif;text-align:center}
+.qchoices button[aria-pressed=true]{background:#e6f8ef;color:var(--sea);border-color:#54af90}
+.qchoices button[aria-pressed=true] i{color:white;background:var(--g);border-color:var(--g)}
+.qresult{border:1px solid var(--edge);padding:13px 15px;margin:12px 0;border-radius:12px;font-size:13px}
+.qresult b{color:var(--g);font-size:15px}.qresult p{margin:4px 0}
+#qmajor{margin:20px 0 12px}
+#qcontent .link{padding:10px 0}#qnext{min-width:128px}
+#qback:disabled{visibility:hidden}
+@media(max-width:560px){#qcontent{padding:15px}#qcontent h2{font-size:19px}.qchoices button{padding:9px 10px;font-size:13px}.qchoices.compact button{padding:9px 5px;font-size:12px;gap:5px}.qtop,.qfoot{padding:12px 15px}.heroActions .ghost{display:none}}
+</style></head>
+<body>
+<header><div class="wrap head">
+<div class="brand"><svg viewBox="0 0 38 38" width="36" height="36" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#0c504b"/><path d="m6 15 13-7 13 7-13 7z" fill="#85e2c1"/><path d="m6 20 13 7 13-7M6 25l13 7 13-7" stroke="#fff" stroke-width="1.7" fill="none"/><path d="m14 15 5-3 5 3-5 3z" fill="#154643"/></svg>大工<span>学枢指南</span></div>
+<nav id="tabs"><button data-tab="rank" class="on">学枢目录</button><button data-tab="compare">对比台 <i id="cc">0</i></button><button data-tab="guide">方向与出路</button><button data-tab="method">使用说明</button></nav>
+<div class="headtools"><button id="share" class="line" aria-label="分享与导出"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l8-6M8 12l8 6"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/></svg>分享与导出</button></div></div></header>
+<main class="wrap">
+<section id="rank">
+<div class="hero"><div class="art"><svg viewBox="0 0 600 284" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+ <defs>
+ <linearGradient id="pg" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#dcffeb" stop-opacity=".87"/><stop offset=".6" stop-color="#7bdccb" stop-opacity=".65"/><stop offset="1" stop-color="#18857d" stop-opacity=".55"/></linearGradient>
+ <linearGradient id="pgr" x1="0" y1="1" x2="1" y2=".2"><stop stop-color="#327e7f"/><stop offset=".45" stop-color="#6bceba" stop-opacity=".7"/><stop offset="1" stop-color="#b6fadd"/></linearGradient>
+ <pattern id="stars" width="19" height="19" patternUnits="userSpaceOnUse"><circle r="1" cx="2" cy="2" fill="#acf8dd" opacity=".23"/></pattern>
+ </defs>
+ <rect width="600" height="284" fill="url(#stars)"/>
+ <g stroke="#85eccc" stroke-width=".9" opacity=".35"><ellipse cx="315" cy="155" rx="226" ry="100" transform="rotate(-21 315 155)"/><ellipse cx="315" cy="154" rx="187" ry="125" transform="rotate(16 315 154)" stroke-dasharray="4 6"/><ellipse cx="315" cy="153" rx="114" ry="113"/><path d="M25 225L562 80M76 74L558 229" stroke-dasharray="2 6"/></g><path d="M315 239 Q315 173 72.1 193.2" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="72.1" cy="193.2" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 77.3 169.7" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="77.3" cy="169.7" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 86.9 146.8" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="86.9" cy="146.8" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 100.5 125.1" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="100.5" cy="125.1" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 118.0 105.0" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="118.0" cy="105.0" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 139.1 86.7" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="139.1" cy="86.7" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 163.3 70.6" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="163.3" cy="70.6" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 190.2 57.0" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="190.2" cy="57.0" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 219.4 46.2" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="219.4" cy="46.2" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 250.3 38.4" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="250.3" cy="38.4" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 282.3 33.6" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="282.3" cy="33.6" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 315.0 32.0" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="315.0" cy="32.0" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 347.7 33.6" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="347.7" cy="33.6" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 379.7 38.4" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="379.7" cy="38.4" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 410.6 46.2" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="410.6" cy="46.2" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 439.8 57.0" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="439.8" cy="57.0" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 466.7 70.6" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="466.7" cy="70.6" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 490.9 86.7" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="490.9" cy="86.7" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 512.0 105.0" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="512.0" cy="105.0" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 529.5 125.1" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="529.5" cy="125.1" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 543.1 146.8" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="543.1" cy="146.8" r="3.2" fill="#ffcb7c"/><path d="M315 239 Q315 173 552.7 169.7" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="552.7" cy="169.7" r="1.6" fill="#afeedb"/><path d="M315 239 Q315 173 557.9 193.2" stroke="#9cffe1" stroke-width=".7" opacity=".16"/><circle cx="557.9" cy="193.2" r="1.6" fill="#afeedb"/><g>
+ <path d="M118 202L191 126L316 165L430 119L516 198L332 254Q317 266 302 255Z" fill="#0b313e" stroke="#68dcc3" stroke-width="2"/><g transform="translate(0)"><path d="M315 249Q254 209 132 198L194 123Q289 128 315 171Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 247Q254 201 139 193L200 117Q289 122 315 169Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 245Q254 193 146 188L206 111Q289 116 315 167Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 243Q254 185 153 183L212 105Q289 110 315 165Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 241Q254 177 160 178L218 99Q289 104 315 163Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 239Q254 169 167 173L224 93Q289 98 315 161Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 237Q254 161 174 168L230 87Q289 92 315 159Z" fill="url(#pg)" stroke="#a8f5d7" stroke-width="1.4"/><path d="M229 108Q262 112 302 152" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M221 119Q262 123 302 164" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M213 130Q262 134 302 176" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M205 141Q262 145 302 188" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M197 152Q262 156 302 200" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/></g><g transform="translate(630 0) scale(-1 1)"><path d="M315 249Q254 209 132 198L194 123Q289 128 315 171Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 247Q254 201 139 193L200 117Q289 122 315 169Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 245Q254 193 146 188L206 111Q289 116 315 167Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 243Q254 185 153 183L212 105Q289 110 315 165Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 241Q254 177 160 178L218 99Q289 104 315 163Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 239Q254 169 167 173L224 93Q289 98 315 161Z" fill="#12424c" stroke="#a8f5d7" stroke-width="0.85"/><path d="M315 237Q254 161 174 168L230 87Q289 92 315 159Z" fill="url(#pgr)" stroke="#a8f5d7" stroke-width="1.4"/><path d="M229 108Q262 112 302 152" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M221 119Q262 123 302 164" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M213 130Q262 134 302 176" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M205 141Q262 145 302 188" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/><path d="M197 152Q262 156 302 200" stroke="#0c5c5b" stroke-width="1.2" opacity=".55"/></g></g>
+ <g stroke="#ffcd86" stroke-width="1.9"><path d="M315 57L345 75L345 111L315 129L285 111L285 75Z" fill="#123740"/><circle cx="315" cy="93" r="28" stroke-width=".7" opacity=".55"/><path d="M316 130L315 153M152 89h19m-9-9v18m278 3h14m-7-7v14"/></g>
+ <text x="315" y="103" text-anchor="middle" font-family="Georgia,serif" font-size="31" fill="#ffe5ae">23</text>
+ <g stroke="#baffea" stroke-width="1.5">
+ <g transform="translate(214 65)"><ellipse rx="26" ry="9" transform="rotate(35)"/><ellipse rx="26" ry="9" transform="rotate(-35)"/><ellipse rx="26" ry="9" transform="rotate(90)"/><circle r="3" fill="#ffdb93" stroke="none"/></g>
+ <g transform="translate(405 65)"><path d="M-22 -5L-10 -13L3 -5L3 10L-10 18L-22 10ZM3 -5L16 -13L28 -5V10L16 18L3 10M-10 -13V-23"/><circle cx="-10" cy="-23" r="3" fill="#ffd28a" stroke="none"/><circle cx="28" cy="10" r="3" fill="#ffd28a" stroke="none"/></g>
+ <g transform="translate(119 143)"><path d="M-10 -12H11M-10 12H11M-10 -12L2 0L-10 12"/></g>
+ <g transform="translate(510 139)"><path d="M-24 0Q-18 -26 -8 0T8 0T24 0M0 -20V20M-24 0H24"/></g></g></svg></div><div class="copy">
+<div class="eyebrow"><i></i> 大连理工大学　/　未来技术学院　/　2026 级　<span class="edition">非官方整理</span></div>
+<h1>23 个学枢，怎么选？</h1>
+<p>比较 63 条专业路线，从喜欢的课程或专业开始。</p>
+<div class="heroActions"><button id="retest" class="mint">兴趣问答 <span>↗</span></button><button data-interests="1" class="ghost">按兴趣找 ↓</button><button class="ghost" data-majorjump="1">按专业查 <span>→</span></button></div></div></div>
+<div class="layoutgap"></div>
+<div class="layout">
+<aside id="prefs" class="box">
+<div class="between"><h3><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.5" fill="white"><path d="M2 4h14M2 9h14M2 14h14"/><circle cx="6" cy="4" r="2"/><circle cx="12" cy="9" r="2"/><circle cx="7" cy="14" r="2"/></svg>我的兴趣 <span id="nsel"></span></h3><button id="reset" class="link">清空兴趣</button></div>
+<div id="controlset"><p id="hint">可多选。选中后按相关课程学分排序，也能调节每项的比重。</p>
+<div id="subjects"></div>
+<div id="weights" hidden><div class="between"><h4>调节比重</h4><button id="equal" class="link">设为相等</button></div><div id="sliders"></div><div class="small" id="sum"></div></div>
+<div class="between footctl"><button class="link" data-how="1">匹配怎么算？</button><button class="solid" id="see">看结果</button></div></div>
+<button id="fold" class="line" aria-controls="controlset" aria-expanded="false">展开 21 个兴趣主题</button>
+</aside>
+<div class="results">
+<div class="between heading"><h2 id="count">学枢目录</h2><div class="seg"><button class="on" data-mode="hub">按学枢</button><button data-mode="path">按专业路线</button></div></div>
+<div class="filters">
+<label class="search"><svg width="16" height="16" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.7" fill="none"><circle cx="7.5" cy="7.5" r="5.4"/><path d="m11.5 11.5 5 5"/></svg><input id="q" type="search" placeholder="搜学枢、课程或岗位" aria-label="搜索课程、岗位或页码"></label>
+<select id="major" aria-label="按专业筛选"></select><select id="cat" aria-label="按学科筛选"></select>
+<select id="sort" aria-label="排序"><option value="book">原书页序</option><option value="fit" disabled>兴趣匹配优先</option><option value="peak">专业课峰值低优先</option><option value="star">仅看收藏</option></select>
+</div>
+<div id="factive" class="chips"></div><div class="meta between"><span id="summary" aria-live="polite"></span><button id="clear" class="link">清除筛选</button></div>
+<div class="tip" id="simwarn" hidden>当前按“智能控制”对应自动化模拟第 85 页。<button class="link" data-stopsim="1">关闭模拟</button></div>
+<div id="list"><div class="fallback"><div class="tip">当前显示简明课表。展开学枢可以查看各专业。要按兴趣筛选、收藏或对比，请下载文件，用支持 JavaScript 的浏览器打开。</div>
+ <p class="small">23 个学枢 · 63 条专业路线。学期 2-1 指大二第一学期。下列内容按 2026 级培养方案整理，职业方向仅作参考。</p><details class="box staticcard"><summary><span class="leaf">P.011</span> 智能物质制造<span class="statrow">智能分子工程、人工智能</span></summary>
+  <p>用数据连接分子结构、材料性质和工业制造。</p><p class="small">原表第 15–16 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>智能物质制造概论</td><td class="num">2</td></tr><tr><td>2-1</td><td>物质结构与智能表征</td><td class="num">3</td></tr><tr><td>2-1</td><td>物质转化能量学与动态过程</td><td class="num">4</td></tr><tr><td>2-2</td><td>物质基元设计与功能构筑</td><td class="num">4</td></tr><tr><td>2-2</td><td>物质创造过程原理</td><td class="num">4</td></tr><tr><td>3-1</td><td>物质制造技术与装备</td><td class="num">3</td></tr><tr><td>2-2</td><td>数据驱动的分子与材料设计</td><td class="num">3</td></tr><tr><td>3-1</td><td>功能分子与智能响应</td><td class="num">2</td></tr><tr><td>3-2</td><td>智能材料与先进能源</td><td class="num">2</td></tr></table><h3>智能分子工程</h3><p>验证环节偏制备、设备与工艺。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>纳米材料智能制备与表征（学枢）</td><td class="num">4</td></tr><tr><td>分子智造设备研发与实践</td><td class="num">4</td></tr><tr><td>智能化工过程设计</td><td class="num">4</td></tr></table><p class="small">相关岗位　材料表征、工艺开发</p><h3>人工智能</h3><p>模型需要过材料性质和工艺约束这一关。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>机器学习力场导论与应用</td><td class="num">4</td></tr><tr><td>AI驱动的分子设计与发现</td><td class="num">4</td></tr><tr><td>复杂工业过程智能设计</td><td class="num">4</td></tr></table><p class="small">相关岗位　材料建模、工业过程优化</p><div class="callout"><b>深造方向</b>化学工程、材料信息学、分子设计。关注模型评价、物性数据与工艺约束如何相互验证。</div></details><details class="box staticcard"><summary><span class="leaf">P.017</span> 智慧可持续管理工程<span class="statrow">人工智能、环境工程</span></summary>
+  <p>把环境监测、材料筛选与可持续管理放在一起。</p><p class="small">原表第 21–22 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>碳中和与可持续发展</td><td class="num">3</td></tr><tr><td>2-1</td><td>资源循环与利用技术</td><td class="num">3</td></tr><tr><td>2-2</td><td>产业生态学</td><td class="num">3</td></tr><tr><td>2-1</td><td>绿色治理与可持续管理</td><td class="num">3</td></tr><tr><td>3-1</td><td>领域大模型与智能体构建技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>智能计算毒理学</td><td class="num">3</td></tr><tr><td>3-2</td><td>数智化减污降碳技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>智慧监测与具身智能</td><td class="num">3</td></tr><tr><td>3-2</td><td>生成式AI与绿色化学</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>重点看模型选材和可持续智能体的实际交付。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>环境具身智能设计</td><td class="num">4</td></tr><tr><td>低碳材料AI绿色设计</td><td class="num">4</td></tr><tr><td>可持续智能体</td><td class="num">4</td></tr></table><p class="small">相关岗位　环境数据分析、低碳产品</p><h3>环境工程</h3><p>与 AI 路线相差一门材料设计实践。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>环境具身智能设计</td><td class="num">4</td></tr><tr><td>环境功能材料AI绿色设计</td><td class="num">4</td></tr><tr><td>可持续智能体</td><td class="num">4</td></tr></table><p class="small">相关岗位　环境工程、监测与评估</p><div class="callout"><b>深造方向</b>环境工程、环境管理、环境信息学。数据方向可补统计推断，管理方向可补政策评估。</div></details><details class="box staticcard"><summary><span class="leaf">P.023</span> 智能生物制造<span class="statrow">人工智能、生物工程</span></summary>
+  <p>先学分子与生化基础，再进入生物数据和模型。</p><p class="small">原表第 27–28 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>基础生物化学</td><td class="num">3</td></tr><tr><td>2-2</td><td>生物学基础（全英文）</td><td class="num">3</td></tr><tr><td>2-2</td><td>合成生物学A</td><td class="num">3</td></tr><tr><td>2-2</td><td>分子生物学原理与前沿技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>生物大数据的挖掘与实践A</td><td class="num">3</td></tr><tr><td>3-2</td><td>人工智能与药物设计</td><td class="num">3</td></tr><tr><td>3-1</td><td>人工智能蛋白质结构预测与设计</td><td class="num">3</td></tr><tr><td>3-2</td><td>人工智能细胞工厂设计</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能生物过程工程</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>保留基础实验和两门干湿实验。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>生物信息学实验</td><td class="num">2</td></tr><tr><td>生物基础实验A3</td><td class="num">2</td></tr><tr><td>蛋白质分子智能设计干湿实验</td><td class="num">4</td></tr><tr><td>人工智能细胞工厂设计干湿实验</td><td class="num">4</td></tr></table><p class="small">相关岗位　生物信息、科研数据分析</p><h3>生物工程</h3><p>实验验证的比重更突出。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>生物信息学实验</td><td class="num">2</td></tr><tr><td>生物基础实验A3</td><td class="num">2</td></tr><tr><td>生物大分子的设计及验证</td><td class="num">4</td></tr><tr><td>细胞代谢优化及验证</td><td class="num">4</td></tr></table><p class="small">相关岗位　生物制造、检测和质量分析</p><div class="callout"><b>深造方向</b>生物工程、生物信息与计算方向。跨申通用 AI 要准备算法和可复现实验。</div></details><details class="box staticcard"><summary><span class="leaf">P.029</span> 智能装备与智能制造<span class="statrow">智能制造工程、智能车辆工程、人工智能、未来机器人</span></summary>
+  <p>在制造装备与智能车之间选场景，保留机械和电工底子。</p><p class="small">原表第 33–35 页</p><div class="tip">每组按一次学分统计，斜杠保留并列课名。未确认任选或绑定规则，检索命中一侧不代表一定能修。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>产品建模与表达（未）</td><td class="num">3</td></tr><tr><td>2-1</td><td>理论力学C</td><td class="num">3</td></tr><tr><td>2-2</td><td>材料力学C</td><td class="num">3</td></tr><tr><td>2-1</td><td>电工技术B</td><td class="num">2</td></tr><tr><td>2-2</td><td>电子技术B</td><td class="num">2</td></tr><tr><td>2-2</td><td>数字化设计及实践（未）／汽车理论及设计</td><td class="num">4</td></tr><tr><td>3-1</td><td>智能制造技术（未）／智能车辆决策与控制</td><td class="num">4</td></tr><tr><td>3-1</td><td>智能测控系统（未）／智能网联车辆安全与协同</td><td class="num">4</td></tr><tr><td>3-2</td><td>智能运维与健康管理（未）／智能车辆环境感知技术</td><td class="num">2</td></tr></table><h3>智能制造工程</h3><p>从控制实践走向产线联调，留意实训是否能独立编程。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>人工智能创新实践Ⅰ</td><td class="num">2</td></tr><tr><td>人工智能创新实践Ⅱ</td><td class="num">2</td></tr><tr><td>智能制造产线实验（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　产线调试、设备控制</p><h3>智能车辆工程</h3><p>适合把控制算法用于车辆场景。车载软件还涉及总线、实时性与测试。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>智能机器人实验（未）</td><td class="num">4</td></tr><tr><td>智能车辆实践（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　车辆控制、智能车测试</p><h3>人工智能</h3><p>产线和机器人实验共享，别忽略前面的机械基础。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人工智能创新实践Ⅰ</td><td class="num">2</td></tr><tr><td>人工智能创新实践Ⅱ</td><td class="num">2</td></tr><tr><td>智能制造产线实验（未）</td><td class="num">4</td></tr><tr><td>智能机器人实验（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　工业视觉、制造数据分析</p><h3>未来机器人</h3><p>侧重决策与机器人实验，硬件原理课程少于第 55 页。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践3·感知与决策</td><td class="num">4</td></tr><tr><td>智能机器人实验（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　机器人集成、感知控制</p><div class="callout"><b>深造方向</b>车辆工程、机械电子、智能制造。前两者可加强动力学，制造方向可补工艺和生产系统分析。</div></details><details class="box staticcard"><summary><span class="leaf">P.037</span> 高性能制造<span class="statrow">机械设计制造及其自动化、人工智能</span></summary>
+  <p>从零件公差到整机装配，主线是制造精度。</p><p class="small">原表第 41–42 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>产品建模与表达（未）</td><td class="num">3</td></tr><tr><td>2-1</td><td>理论力学C</td><td class="num">3</td></tr><tr><td>2-2</td><td>材料力学C</td><td class="num">3</td></tr><tr><td>2-1</td><td>电工技术B</td><td class="num">2</td></tr><tr><td>2-2</td><td>电子技术B</td><td class="num">2</td></tr><tr><td>3-1</td><td>机械设计（未）</td><td class="num">4</td></tr><tr><td>3-2</td><td>机械制造技术基础（未）</td><td class="num">5</td></tr><tr><td>3-2</td><td>测量与控制系统（未）</td><td class="num">3</td></tr><tr><td>3-1</td><td>公差设计与分析（未）</td><td class="num">2</td></tr></table><h3>机械设计制造及其自动化</h3><p>机械创新实践适合积累结构设计作品。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>机械创新实践（未）</td><td class="num">4</td></tr><tr><td>智能制造产线实验（未）</td><td class="num">4</td></tr><tr><td>智能机器人实验（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　机械研发、精密制造</p><h3>人工智能</h3><p>用工业数据验证算法，补图像处理可拓展视觉检测。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人工智能创新实践Ⅰ</td><td class="num">2</td></tr><tr><td>人工智能创新实践Ⅱ</td><td class="num">2</td></tr><tr><td>智能制造产线实验（未）</td><td class="num">4</td></tr><tr><td>智能机器人实验（未）</td><td class="num">4</td></tr></table><p class="small">相关岗位　制造优化、工业检测</p><div class="callout"><b>深造方向</b>机械设计、精密制造、工业检测。用公差分析和实测结果解释设计与成品的差异。</div></details><details class="box staticcard"><summary><span class="leaf">P.043</span> 微电子材料智能设计与芯片封装<span class="statrow">电子信息材料、集成电路设计与集成系统</span></summary>
+  <p>学芯片如何制造、封装、散热和互连。</p><p class="small">原表第 47–48 页</p><div class="tip">第 43 与 147 页的集成电路专业名称有出入。这里按原文分别显示，报名前核实专业代码。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>固体物理基础</td><td class="num">3</td></tr><tr><td>2-1</td><td>薄膜物理与技术</td><td class="num">3</td></tr><tr><td>2-2</td><td>材料分析方法</td><td class="num">3</td></tr><tr><td>2-2</td><td>现代集成电路制造技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>半导体物理与器件</td><td class="num">3</td></tr><tr><td>3-1</td><td>电子封装技术与材料</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能传感器与边缘计算</td><td class="num">3</td></tr><tr><td>3-2</td><td>深度学习与材料信息学</td><td class="num">3</td></tr><tr><td>3-3</td><td>计算材料学及机器学习实践</td><td class="num">3</td></tr></table><h3>电子信息材料</h3><p>更靠近材料研发，实验条件和后续课题组很关键。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>宽禁带半导体外延工艺实践</td><td class="num">4</td></tr><tr><td>智能材料基因工程实训</td><td class="num">4</td></tr><tr><td>微电子材料AI计算实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　电子材料、工艺与表征</p><h3>集成电路设计与集成系统</h3><p>实践集中在封装、功率器件与射频元件。可和第 147 页的芯片实验对照。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>AI大算力芯片3D封装设计</td><td class="num">4</td></tr><tr><td>车规级功率器件集成实践</td><td class="num">4</td></tr><tr><td>射频微波陶瓷电容器开发</td><td class="num">4</td></tr></table><p class="small">相关岗位　先进封装、功率器件集成</p><div class="callout"><b>深造方向</b>材料、微电子、封装可靠性。转数字 IC 要另补数字逻辑、硬件描述语言与验证。</div></details><details class="box staticcard"><summary><span class="leaf">P.049</span> 智慧能源与新能源<span class="statrow">能源与动力工程、人工智能</span></summary>
+  <p>从热、流动和能量转化理解能源装备。</p><p class="small">原表第 53–54 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-2</td><td>工程热力学</td><td class="num">3</td></tr><tr><td>3-1</td><td>流体力学</td><td class="num">3</td></tr><tr><td>3-1</td><td>传热学</td><td class="num">3</td></tr><tr><td>3-2</td><td>燃烧学与能源化学</td><td class="num">3</td></tr><tr><td>3-2</td><td>能源系统测试与控制技术</td><td class="num">3</td></tr><tr><td>3-2</td><td>先进能源动力装备</td><td class="num">3</td></tr><tr><td>4-1</td><td>人工智能与智慧能源系统</td><td class="num">3</td></tr><tr><td>4-1</td><td>能源动力系统数字孪生技术</td><td class="num">3</td></tr><tr><td>4-1</td><td>绿色低碳能源技术</td><td class="num">3</td></tr></table><h3>能源与动力工程</h3><p>实践覆盖能源转换、智慧能源和动力系统，适合关注转换效率与设备性能的同学。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>能源转换与利用综合实践</td><td class="num">4</td></tr><tr><td>智慧能源创新实践</td><td class="num">4</td></tr><tr><td>先进能源动力系统创新实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　热管理、能源设备测试</p><h3>人工智能</h3><p>最后 4 学分侧重仿真，适合用数据校准模型。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>能源转换与利用综合实践</td><td class="num">4</td></tr><tr><td>智慧能源创新实践</td><td class="num">4</td></tr><tr><td>智慧能源动力仿真与实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　能源仿真、预测与优化</p><div class="callout"><b>深造方向</b>能源动力、传热与热管理、能源系统建模。研究时要说明仿真假设和测量边界。</div></details><details class="box staticcard"><summary><span class="leaf">P.055</span> 具身智能与机器人<span class="statrow">未来机器人、人工智能、智能制造工程、具身智能</span></summary>
+  <p>把电路、控制板、机械结构和机器人动作做成一个系统。</p><p class="small">原表第 59–61 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>机器人机构学</td><td class="num">3</td></tr><tr><td>2-1</td><td>电路分析</td><td class="num">2</td></tr><tr><td>2-2</td><td>数字电路</td><td class="num">2</td></tr><tr><td>3-1</td><td>机器人智能传感与检测</td><td class="num">3</td></tr><tr><td>3-1</td><td>智能制造技术与应用</td><td class="num">3</td></tr><tr><td>2-2</td><td>机器人智能控制理论</td><td class="num">3</td></tr><tr><td>3-2</td><td>场控机器人技术</td><td class="num">2</td></tr><tr><td>2-2</td><td>计算机原理与嵌入式系统</td><td class="num">4</td></tr><tr><td>3-1</td><td>智能材料与柔性电子</td><td class="num">2</td></tr><tr><td>3-2</td><td>机器人自主决策与规划</td><td class="num">3</td></tr></table><h3>未来机器人</h3><p>和人工智能共用三段项目，适合以系统集成为中心。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践1·系统设计</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践3·感知与决策</td><td class="num">4</td></tr></table><p class="small">相关岗位　机器人系统、运动规划</p><h3>人工智能</h3><p>课表与未来机器人实践相同。选具体课题时确认算法和真机各占多少。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践1·系统设计</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践3·感知与决策</td><td class="num">4</td></tr></table><p class="small">相关岗位　机器人感知、规划与集成</p><h3>智能制造工程</h3><p>第三段从感知决策改成智能制造。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践1·系统设计</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践3·智能制造</td><td class="num">4</td></tr></table><p class="small">相关岗位　智能产线、机器人集成</p><h3>具身智能</h3><p>与第 85 页具身智能共用 7 门实践。这里更早上嵌入式，还能接触机构与材料。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电路与模拟电子技术综合设计实践</td><td class="num">2</td></tr><tr><td>数字电路与系统综合设计实验</td><td class="num">1.5</td></tr><tr><td>智能硬件创新实践</td><td class="num">1.5</td></tr><tr><td>智能嵌入式系统设计实践</td><td class="num">2</td></tr><tr><td>控制理论与应用实践</td><td class="num">1.5</td></tr><tr><td>具身运动控制实践</td><td class="num">1.5</td></tr><tr><td>智能机器人实践</td><td class="num">2</td></tr></table><p class="small">相关岗位　嵌入式控制、机器人硬件</p><div class="callout"><b>深造方向</b>机械电子、机器人控制、感知规划。根据目标选修机器人动力学、运动控制或算法。</div></details><details class="box staticcard"><summary><span class="leaf">P.063</span> 智能电气<span class="statrow">人工智能、电气工程及其自动化</span></summary>
+  <p>主线是电机、功率变换和电网调度。</p><p class="small">原表第 67–68 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>电路理论1</td><td class="num">3</td></tr><tr><td>2-2</td><td>电子技术基础</td><td class="num">3</td></tr><tr><td>3-1</td><td>自动控制原理C</td><td class="num">3</td></tr><tr><td>2-2</td><td>电机学1</td><td class="num">3</td></tr><tr><td>3-1</td><td>电力电子技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>电力系统分析1</td><td class="num">3</td></tr><tr><td>3-2</td><td>电力信息学</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能电网技术</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能电力调度</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>关注数字孪生和仿真。报考有限定的岗位前先核对专业目录。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电力AI仿真器设计</td><td class="num">4</td></tr><tr><td>智能无线充电车综合设计</td><td class="num">4</td></tr><tr><td>智能电网数字孪生设计</td><td class="num">4</td></tr></table><p class="small">相关岗位　电力仿真、负荷预测</p><h3>电气工程及其自动化</h3><p>23 个学枢中仅此处列出该专业名。三项实践覆盖机器人、电网仿真和创新项目。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>无线充电机器人综合设计</td><td class="num">4</td></tr><tr><td>智能电网全景仿真实践</td><td class="num">4</td></tr><tr><td>电气信息创新创业实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　电力系统、电驱与电力电子</p><div class="callout"><b>深造方向</b>电力系统、电力电子、电机驱动。分别关注电网建模、功率变换和驱动控制。</div></details><details class="box staticcard"><summary><span class="leaf">P.069</span> 多模态智能信息处理与通信<span class="statrow">电子信息工程、人工智能</span></summary>
+  <p>从电路、微处理器和信号走到通信系统与端侧感知。</p><p class="small">原表第 73–75 页</p><div class="tip">25 学分共同课外，电子信息工程另修 10，人工智能另修 6。专业实践清单各列 12，其中分别有 8、4 学分随课计入。净额均为 39，不能重复相加。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>电子电路B</td><td class="num">4</td></tr><tr><td>2-1</td><td>数字逻辑与微处理器</td><td class="num">5</td></tr><tr><td>2-2</td><td>信号处理与系统分析B</td><td class="num">5</td></tr><tr><td>2-2</td><td>计算机视觉基础</td><td class="num">3</td></tr><tr><td>3-1</td><td>生成式人工智能</td><td class="num">3</td></tr><tr><td>3-1</td><td>自然语言处理</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能机器人B</td><td class="num">2</td></tr></table><h3>电子信息工程</h3><p>微处理器和信号学得连贯，适合喜欢板级调试、采集和协议的人。</p><h4>分专业加修</h4><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>3-1</td><td>电磁场与微波技术</td><td class="num">5</td></tr><tr><td>3-2</td><td>数字通信系统</td><td class="num">5</td></tr></table><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电子信息系统项目式实验</td><td class="num">4</td></tr><tr><td>通信系统项目式实验</td><td class="num">4</td></tr><tr><td>多模态智能系统实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　嵌入式固件、信号与通信硬件</p><h3>人工智能</h3><p>两门通信课为 B 版，腾出的项目空间给了生成式 AI。</p><h4>分专业加修</h4><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>3-1</td><td>电磁场与微波技术B</td><td class="num">3</td></tr><tr><td>3-2</td><td>数字通信系统B</td><td class="num">3</td></tr></table><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电子信息系统项目式实验</td><td class="num">4</td></tr><tr><td>多模态智能系统实践</td><td class="num">4</td></tr><tr><td>生成式人工智能创新实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　端侧感知、多模态部署</p><div class="callout"><b>深造方向</b>通信工程、信号处理、电子系统与多模态感知。可以用采样、滤波、时延和误差比较不同方案。</div></details><details class="box staticcard"><summary><span class="leaf">P.077</span> 认知智能与大模型<span class="statrow">计算机科学与技术、自动化、人工智能</span></summary>
+  <p>理解代码怎样编译、运行，并把模型接进软件系统。</p><p class="small">原表第 81–83 页</p><div class="tip">82–83 页的专业实践每方向各 3 项，每项 4 学分、4 周。课程名称按表中专业前后缀区分。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>电子技术基础</td><td class="num">4</td></tr><tr><td>2-1</td><td>智能系统结构与组成</td><td class="num">4</td></tr><tr><td>2-1</td><td>程序编译原理与设计思想</td><td class="num">3</td></tr><tr><td>2-2</td><td>操作系统及控制理论</td><td class="num">3</td></tr><tr><td>2-2</td><td>智能网联技术</td><td class="num">3</td></tr><tr><td>3-1</td><td>数据管理与智能处理</td><td class="num">3</td></tr><tr><td>3-1</td><td>计算社会科学与认知智能</td><td class="num">2</td></tr><tr><td>3-2</td><td>智能软件开发及应用</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能体原理与技术</td><td class="num">2</td></tr></table><h3>计算机科学与技术</h3><p>系统结构和编译原理适合研究程序运行与优化。可进一步补算法和操作系统实验。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>机器学习综合项目实践（计算机）</td><td class="num">4</td></tr><tr><td>计算机-大模型综合项目实践</td><td class="num">4</td></tr><tr><td>计算机-智能体综合项目实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　系统软件、编译工具、推理部署</p><h3>自动化</h3><p>本方向自动化的三项实践分别围绕机器学习、大模型和智能体展开。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>机器学习综合项目实践（自动化）</td><td class="num">4</td></tr><tr><td>自动化-大模型综合项目实践</td><td class="num">4</td></tr><tr><td>自动化-智能体综合项目实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　智能软件、自动化系统集成</p><h3>人工智能</h3><p>三条专业实践题名结构相同，导师任务很可能比专业名更能拉开差距。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>机器学习综合项目实践（人工智能）</td><td class="num">4</td></tr><tr><td>人工智能-大模型综合项目实践</td><td class="num">4</td></tr><tr><td>人工智能-智能体综合项目实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　模型工程、智能体应用</p><div class="callout"><b>深造方向</b>计算机系统、编译与模型推理。不同研究方向对算法、系统实验和评测方法的要求有差别。</div></details><details class="box staticcard"><summary><span class="leaf">P.085</span> 智能控制与具身智能<span class="statrow">人工智能、具身智能、自动化</span></summary>
+  <p>把传感器读数变成控制指令，再在真实系统上验证。</p><p class="small">原表第 89–91 页</p><div class="tip">首页列人工智能、具身智能、自动化。实践栏写智能控制、具身智能、未来机器人／人工智能。未据此新增未来机器人。自动化的实践对应关系需教务确认。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>1-2</td><td>智能控制与具身智能专业导论</td><td class="num">1</td></tr><tr><td>2-1</td><td>电路与模拟电子技术</td><td class="num">3</td></tr><tr><td>2-1</td><td>数据结构</td><td class="num">2</td></tr><tr><td>2-2</td><td>数字电路与系统</td><td class="num">2</td></tr><tr><td>2-2</td><td>智能传感与检测技术</td><td class="num">2</td></tr><tr><td>3-1</td><td>具身运动控制</td><td class="num">2</td></tr><tr><td>3-1</td><td>控制理论与应用</td><td class="num">3</td></tr><tr><td>3-1</td><td>智能嵌入式系统设计</td><td class="num">2</td></tr><tr><td>3-2</td><td>智能机器人原理与技术</td><td class="num">2</td></tr><tr><td>3-2</td><td>具身感知与空间智能</td><td class="num">2</td></tr><tr><td>3-2</td><td>计算机视觉与图像处理</td><td class="num">2</td></tr><tr><td>3-2</td><td>生成式人工智能</td><td class="num">2</td></tr><tr><td>4-1</td><td>具身智能导航技术</td><td class="num">2</td></tr></table><h3>人工智能</h3><p>三段大项目，强调系统设计、智能控制与感知决策。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>具身智能与机器人学实践1·系统设计</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践2·智能控制</td><td class="num">4</td></tr><tr><td>具身智能与机器人学实践3·感知与决策</td><td class="num">4</td></tr></table><p class="small">相关岗位　机器人系统、感知与控制</p><h3>具身智能</h3><p>电路、数电、智能硬件及嵌入式实践合计 7 学分，控制与机器人实践再占 5 学分。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电路与模拟电子技术综合设计实践</td><td class="num">2</td></tr><tr><td>数字电路与系统综合设计实验</td><td class="num">1.5</td></tr><tr><td>智能硬件创新实践</td><td class="num">1.5</td></tr><tr><td>智能嵌入式系统设计实践</td><td class="num">2</td></tr><tr><td>控制理论与应用实践</td><td class="num">1.5</td></tr><tr><td>具身运动控制实践</td><td class="num">1.5</td></tr><tr><td>智能机器人实践</td><td class="num">2</td></tr></table><p class="small">相关岗位　嵌入式控制、运动控制、机器人研发</p><h3>自动化</h3><p>首页列自动化，实践表写“智能控制”。该组实践仅作为核对材料，默认不计入兴趣匹配。</p><h4>候选实践 · 归属待核</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>电路与模拟电子技术综合设计实践</td><td class="num">2</td></tr><tr><td>数字电路与系统综合设计实验</td><td class="num">1.5</td></tr><tr><td>智能硬件创新实践</td><td class="num">1.5</td></tr><tr><td>智能嵌入式系统设计实践</td><td class="num">2</td></tr><tr><td>控制理论与应用实践</td><td class="num">1.5</td></tr><tr><td>具身运动控制实践</td><td class="num">1.5</td></tr><tr><td>智能系统创新设计实践</td><td class="num">2</td></tr></table><p class="small">相关岗位　控制工程、嵌入式系统</p><div class="callout"><b>深造方向</b>控制科学、机器人、具身感知。比较不同算法时可用跟踪误差、响应速度或感知性能做验证。</div></details><details class="box staticcard"><summary><span class="leaf">P.093</span> 人工智能与未来工程<span class="statrow">人工智能、智能无人系统技术、智慧水利</span></summary>
+  <p>在水资源与环境场景做感知、仿真和调控。</p><p class="small">原表第 97–98 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>模拟与数字电路</td><td class="num">3</td></tr><tr><td>2-1</td><td>流体与固体力学基础</td><td class="num">3</td></tr><tr><td>2-2</td><td>工程经济与社会影响评价</td><td class="num">3</td></tr><tr><td>2-2</td><td>现代水文学</td><td class="num">3</td></tr><tr><td>3-1</td><td>现代水资源规划</td><td class="num">3</td></tr><tr><td>3-1</td><td>智能环境分析</td><td class="num">3</td></tr><tr><td>3-1</td><td>遥感与地理信息系统</td><td class="num">3</td></tr><tr><td>3-2</td><td>数字孪生仿真技术</td><td class="num">3</td></tr><tr><td>3-2</td><td>水系统工程智能调控</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>三门实践靠近计算、感知和决策。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>多模态智能与信号处理</td><td class="num">4</td></tr><tr><td>世界模型与自主决策</td><td class="num">4</td></tr><tr><td>高性能计算</td><td class="num">4</td></tr></table><p class="small">相关岗位　遥感智能分析、环境建模</p><h3>智能无人系统技术</h3><p>三门实践覆盖无人系统、协同控制与边缘计算，同时保留了水文学和水资源规划等核心课。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>智能无人系统设计</td><td class="num">4</td></tr><tr><td>多智能体协同控制</td><td class="num">4</td></tr><tr><td>嵌入式系统与边缘计算</td><td class="num">4</td></tr></table><p class="small">相关岗位　无人系统集成、边缘采集</p><h3>智慧水利</h3><p>重点是水利问题和行业应用，实践更偏治理。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>水利大数据与云计算</td><td class="num">4</td></tr><tr><td>人类活动与流域综合治理</td><td class="num">4</td></tr><tr><td>城市水循环与水安全</td><td class="num">4</td></tr></table><p class="small">相关岗位　水资源调度、数字水利</p><div class="callout"><b>深造方向</b>水利工程、水资源规划、遥感与环境信息。研究时要说明时空尺度、数据缺测与模型误差。</div></details><details class="box staticcard"><summary><span class="leaf">P.099</span> 海洋工程与智能装备<span class="statrow">人工智能、港口航道与海岸工程、智能海洋装备</span></summary>
+  <p>从海岸结构、海洋荷载走向监测和设备运维。</p><p class="small">原表第 103–105 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-2</td><td>海洋科学与资源</td><td class="num">2</td></tr><tr><td>2-2</td><td>海洋动力环境与荷载</td><td class="num">4</td></tr><tr><td>2-2</td><td>工程力学与智算分析</td><td class="num">4</td></tr><tr><td>2-2</td><td>泥沙动力学与海底基础</td><td class="num">3</td></tr><tr><td>3-1</td><td>海岸与海洋工程结构</td><td class="num">4</td></tr><tr><td>3-1</td><td>海洋能开发技术与装备</td><td class="num">2</td></tr><tr><td>3-2</td><td>海洋工程智能感知与大数据</td><td class="num">3</td></tr><tr><td>3-1</td><td>海洋工程智能决策与运维</td><td class="num">2</td></tr><tr><td>4-1</td><td>海上无人系统自主控制</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>实践从调度和预测走向领域模型。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>智慧港口调度模块设计</td><td class="num">1</td></tr><tr><td>智慧港口调度优化</td><td class="num">3</td></tr><tr><td>海洋环境感知方案设计</td><td class="num">2</td></tr><tr><td>海洋环境智能预测</td><td class="num">2</td></tr><tr><td>海洋工程大模型应用与智能体开发</td><td class="num">4</td></tr></table><p class="small">相关岗位　港口调度、海况预测</p><h3>港口航道与海岸工程</h3><p>12 学分均在结构或评估方向。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>海岸工程结构设计</td><td class="num">1</td></tr><tr><td>海岸工程结构智能优化</td><td class="num">3</td></tr><tr><td>深远海工程结构设计</td><td class="num">2</td></tr><tr><td>深远海工程结构智能优化</td><td class="num">2</td></tr><tr><td>海上能源工程全寿命安全评估</td><td class="num">4</td></tr></table><p class="small">相关岗位　海工结构、工程安全评估</p><h3>智能海洋装备</h3><p>感知装备开发和控制集成合计 8 学分，适合把观测与系统集成结合起来。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>海洋能开发装备设计</td><td class="num">1</td></tr><tr><td>海洋能开发装备运维</td><td class="num">3</td></tr><tr><td>海洋工程智能感知装备开发1</td><td class="num">2</td></tr><tr><td>海洋工程智能感知装备开发2</td><td class="num">2</td></tr><tr><td>海洋装备智能控制与系统集成</td><td class="num">4</td></tr></table><p class="small">相关岗位　海洋监测、装备控制与集成</p><div class="callout"><b>深造方向</b>海岸与海洋工程、海工结构、海上装备监测。可以从结构计算、环境建模或感知系统切入。</div></details><details class="box staticcard"><summary><span class="leaf">P.107</span> 智算力学与物理AI<span class="statrow">工程力学、飞行器设计与工程、低空技术与工程、人工智能</span></summary>
+  <p>用力学和仿真解释飞行器为什么这样运动。</p><p class="small">原表第 111–113 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>智算固体力学基础</td><td class="num">3</td></tr><tr><td>2-2</td><td>智算流体力学基础</td><td class="num">2</td></tr><tr><td>3-1</td><td>结构优化与智能设计算法</td><td class="num">2</td></tr><tr><td>3-2</td><td>数据力学</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能CAE软件开发与实践</td><td class="num">2</td></tr><tr><td>3-1</td><td>飞行器总体设计</td><td class="num">3</td></tr><tr><td>2-2</td><td>低空飞行器智能飞行原理</td><td class="num">3</td></tr><tr><td>3-2</td><td>空间电推进系统智能化设计</td><td class="num">3</td></tr><tr><td>3-1</td><td>飞行力学与智能控制</td><td class="num">4</td></tr><tr><td>4-1</td><td>多智能体集群制导控制技术</td><td class="num">2</td></tr></table><h3>工程力学</h3><p>8 学分开放研究需要提前确定题目、导师和数据。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>空天结构智能设计与案例实践</td><td class="num">4</td></tr><tr><td>开放创新挑战研究（ORIC）</td><td class="num">8</td></tr></table><p class="small">相关岗位　结构仿真、科学计算</p><h3>飞行器设计与工程</h3><p>飞行器设计有 8 学分，可核对具体的设计分工与验收方式。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>空天结构智能设计与案例实践</td><td class="num">4</td></tr><tr><td>空天飞行器智能设计实践</td><td class="num">8</td></tr></table><p class="small">相关岗位　总体设计、性能仿真</p><h3>低空技术与工程</h3><p>和飞行器设计与工程的实践同名，可核对低空应用的选题范围。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>空天结构智能设计与案例实践</td><td class="num">4</td></tr><tr><td>空天飞行器智能设计实践</td><td class="num">8</td></tr></table><p class="small">相关岗位　低空系统设计、仿真验证</p><h3>人工智能</h3><p>保留大块飞行器设计，AI 项目需要结合物理问题。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>空天结构智能设计与案例实践</td><td class="num">4</td></tr><tr><td>空天飞行器智能设计实践</td><td class="num">8</td></tr></table><p class="small">相关岗位　物理建模、仿真算法</p><div class="callout"><b>深造方向</b>工程力学、航空航天、科学计算。研究中需要说明模型误差、收敛性及可验证的物理假设。</div></details><details class="box staticcard"><summary><span class="leaf">P.115</span> 海洋智能与无人技术<span class="statrow">船舶与海洋工程、智能海洋装备、自动化、人工智能</span></summary>
+  <p>在无人船和水下机器人上学感知、建模、控制和嵌入式。</p><p class="small">原表第 119–121 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>3-1</td><td>船海工程力学基础</td><td class="num">3</td></tr><tr><td>3-2</td><td>船海工程智能设计与制造</td><td class="num">3</td></tr><tr><td>2-1</td><td>海洋无人系统性能优化</td><td class="num">3</td></tr><tr><td>2-2</td><td>海洋环境载荷与运动响应</td><td class="num">3</td></tr><tr><td>3-1</td><td>海洋无人系统感知与决策</td><td class="num">3</td></tr><tr><td>2-1</td><td>控制理论</td><td class="num">3</td></tr><tr><td>2-2</td><td>海洋无人系统建模与运动控制</td><td class="num">3</td></tr><tr><td>3-3</td><td>海洋无人系统嵌入式开发</td><td class="num">3</td></tr><tr><td>2-3</td><td>海洋无人系统协同与控制</td><td class="num">3</td></tr></table><h3>船舶与海洋工程</h3><p>船体设计与优化占 8 学分。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>无人船智能设计</td><td class="num">4</td></tr><tr><td>无人船性能智能优化</td><td class="num">4</td></tr><tr><td>海洋无人系统集群协同实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　无人船设计、性能优化</p><h3>智能海洋装备</h3><p>和船海专业共享实践。若更爱传感装备，比较第 99 页。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>无人船智能设计</td><td class="num">4</td></tr><tr><td>无人船性能智能优化</td><td class="num">4</td></tr><tr><td>海洋无人系统集群协同实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　船舶设备、海洋系统集成</p><h3>自动化</h3><p>三门实践覆盖协同、仿生与控制，适合用具体平台做控制方向的作品。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>海洋无人系统集群协同实践</td><td class="num">4</td></tr><tr><td>海洋智能仿生机器人技术</td><td class="num">4</td></tr><tr><td>水下航行器智能控制</td><td class="num">4</td></tr></table><p class="small">相关岗位　航行器控制、水下机器人</p><h3>人工智能</h3><p>实践与自动化完全相同，选导师时问清模型与上机验证的比例。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>海洋无人系统集群协同实践</td><td class="num">4</td></tr><tr><td>海洋智能仿生机器人技术</td><td class="num">4</td></tr><tr><td>水下航行器智能控制</td><td class="num">4</td></tr></table><p class="small">相关岗位　海洋机器人感知与控制</p><div class="callout"><b>深造方向</b>船舶与海洋工程、导航与控制、海洋机器人。可从环境载荷、船舶性能或航行验证切入。</div></details><details class="box staticcard"><summary><span class="leaf">P.123</span> 人工智能与具身智能<span class="statrow">人工智能、具身智能</span></summary>
+  <p>让机器人理解指令、融合信息、规划下一步。</p><p class="small">原表第 126–128 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-2</td><td>计算机视觉基础</td><td class="num">3</td></tr><tr><td>2-2</td><td>自然语言处理</td><td class="num">3</td></tr><tr><td>3-1</td><td>多模态感知与融合</td><td class="num">3</td></tr><tr><td>3-1</td><td>生成式人工智能</td><td class="num">3</td></tr><tr><td>3-1</td><td>大模型与智能体</td><td class="num">3</td></tr><tr><td>3-2</td><td>世界模型与自主决策</td><td class="num">3</td></tr><tr><td>3-1</td><td>机器人学习</td><td class="num">3</td></tr><tr><td>3-2</td><td>具身认知与规划</td><td class="num">3</td></tr><tr><td>3-2</td><td>具身行动与交互</td><td class="num">3</td></tr></table><h3>人工智能</h3><p>最后 4 学分是生成式 AI 创新实践。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>多模态智能系统实践</td><td class="num">4</td></tr><tr><td>大模型与智能体系统实践</td><td class="num">4</td></tr><tr><td>生成式人工智能创新实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　多模态算法、模型应用</p><h3>具身智能</h3><p>最后 4 学分转向具身综合实践，和第 55、85 页的硬件训练差距明显。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>多模态智能系统实践</td><td class="num">4</td></tr><tr><td>大模型与智能体系统实践</td><td class="num">4</td></tr><tr><td>具身智能综合实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　机器人学习、策略评估</p><div class="callout"><b>深造方向</b>计算机视觉、多模态、机器人学习。准备可复现实验和任务评价，说明失败的场景。</div></details><details class="box staticcard"><summary><span class="leaf">P.129</span> 人机系统智能管控<span class="statrow">人工智能、信息管理与信息系统、大数据管理与应用、工商管理</span></summary>
+  <p>把算法、数据和运筹模型用到组织、交通与供应链。</p><p class="small">原表第 133–134 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>数据结构</td><td class="num">2.5</td></tr><tr><td>2-1</td><td>数据库原理与应用</td><td class="num">2.5</td></tr><tr><td>2-2</td><td>多模态数据处理技术</td><td class="num">2.5</td></tr><tr><td>3-1</td><td>智能体技术与管理</td><td class="num">2.5</td></tr><tr><td>2-2</td><td>运筹学</td><td class="num">3</td></tr><tr><td>3-1</td><td>系统科学与系统工程</td><td class="num">3</td></tr><tr><td>2-3</td><td>商业人工智能导论</td><td class="num">2</td></tr><tr><td>3-1</td><td>人工智能系统分析与设计</td><td class="num">2.5</td></tr><tr><td>3-2</td><td>人工智能系统开发与部署</td><td class="num">2.5</td></tr><tr><td>3-2</td><td>人工智能系统运营管理</td><td class="num">2</td></tr><tr><td>3-2</td><td>人工智能系统安全与治理</td><td class="num">2</td></tr></table><h3>人工智能</h3><p>聚焦交通系统和物流仿真。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人机智能管控系统设计</td><td class="num">4</td></tr><tr><td>机器学习与交通系统优化</td><td class="num">4</td></tr><tr><td>智慧物流仿真</td><td class="num">4</td></tr></table><p class="small">相关岗位　运筹优化、交通算法</p><h3>信息管理与信息系统</h3><p>三类信息系统设计，适合把业务需求翻译成可运行系统。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>智能制造系统分析与设计</td><td class="num">4</td></tr><tr><td>智能商务系统分析与设计</td><td class="num">4</td></tr><tr><td>智慧政务系统分析与设计</td><td class="num">4</td></tr></table><p class="small">相关岗位　企业信息化、系统分析</p><h3>大数据管理与应用</h3><p>三门实践涉及数据融合、城市系统开发与决策仿真。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>多源异构数据智能分析</td><td class="num">4</td></tr><tr><td>大模型赋能智慧城市系统开发与应用</td><td class="num">4</td></tr><tr><td>数据驱动的智能决策仿真</td><td class="num">4</td></tr></table><p class="small">相关岗位　数据分析、决策支持</p><h3>工商管理</h3><p>项目对象是营销、创新与供应链。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人工智能营销实践</td><td class="num">4</td></tr><tr><td>数智化创新实践</td><td class="num">4</td></tr><tr><td>数智化供应链管理实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　供应链分析、数字化运营</p><div class="callout"><b>深造方向</b>管理科学与工程、运筹优化、信息系统、工商管理。模拟决策时需要解释目标函数、约束与业务价值。</div></details><details class="box staticcard"><summary><span class="leaf">P.135</span> 核聚变等离子体人工智能研究<span class="statrow">应用物理学、人工智能</span></summary>
+  <p>把电磁、流体和数值方法用于等离子体研究。</p><p class="small">原表第 139–140 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>1-3</td><td>电磁学A</td><td class="num">3</td></tr><tr><td>2-1</td><td>电动力学</td><td class="num">3</td></tr><tr><td>2-1</td><td>高等数学物理方法</td><td class="num">3</td></tr><tr><td>2-2</td><td>热力学与统计物理</td><td class="num">3</td></tr><tr><td>2-3</td><td>物理流体力学</td><td class="num">3</td></tr><tr><td>3-1</td><td>等离子体物理基础A</td><td class="num">3</td></tr><tr><td>2-1</td><td>人工智能的数学基础</td><td class="num">3</td></tr><tr><td>2-2</td><td>神经网络算法</td><td class="num">3</td></tr><tr><td>3-2</td><td>数值计算和AI方法在物理学中的应用A</td><td class="num">3</td></tr></table><h3>应用物理学</h3><p>反演和稳定性分析要求理解方程与边界条件。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>磁约束装置平衡反演</td><td class="num">4</td></tr><tr><td>磁流体模式的聚类分析</td><td class="num">4</td></tr><tr><td>不稳定性的智能控制</td><td class="num">4</td></tr></table><p class="small">相关岗位　物理建模、科研计算</p><h3>人工智能</h3><p>以专门物理场景为主，需要证明算法能处理不同数据。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>粒子程序的“AI”技术</td><td class="num">4</td></tr><tr><td>波加热的人工智能技术</td><td class="num">4</td></tr><tr><td>“数智托卡马克”上机实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　科学机器学习、计算仿真</p><div class="callout"><b>深造方向</b>等离子体物理、计算物理、科学机器学习。转通用算法需展示跨数据集的数值验证。</div></details><details class="box staticcard"><summary><span class="leaf">P.141</span> 人工智能数学与智能算法<span class="statrow">信息与计算科学、数学与应用数学、人工智能</span></summary>
+  <p>优化、统计和最优控制打底，再学机器学习和强化学习。</p><p class="small">原表第 145–146 页</p><div class="tip">专业实践栏按专业各列三项，单项属性标“选修”，右侧标必修 12 学分，具体选课规则待核。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-2</td><td>数学建模</td><td class="num">3</td></tr><tr><td>2-2</td><td>随机优化</td><td class="num">3</td></tr><tr><td>3-1</td><td>微分方程</td><td class="num">3</td></tr><tr><td>3-1</td><td>计算方法</td><td class="num">3</td></tr><tr><td>3-1</td><td>高维统计方法</td><td class="num">3</td></tr><tr><td>3-2</td><td>随机分析</td><td class="num">3</td></tr><tr><td>3-2</td><td>最优控制</td><td class="num">3</td></tr><tr><td>4-1</td><td>机器学习</td><td class="num">3</td></tr><tr><td>4-1</td><td>强化学习</td><td class="num">3</td></tr></table><h3>信息与计算科学</h3><p>可将数学建模和算法用于无人机协同决策，比较方案的可行性。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人工智能理论与算法前沿进展</td><td class="num">4</td></tr><tr><td>AI辅助数学研究实践</td><td class="num">4</td></tr><tr><td>无人机群智能协同决策与控制</td><td class="num">4</td></tr></table><p class="small">相关岗位　优化建模、协同决策</p><h3>数学与应用数学</h3><p>更适合愿意继续做理论或建模研究的人。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>人工智能理论与算法前沿进展</td><td class="num">4</td></tr><tr><td>AI辅助数学研究实践</td><td class="num">4</td></tr><tr><td>面向工程问题的机器学习实践基础</td><td class="num">4</td></tr></table><p class="small">相关岗位　应用数学、统计学习</p><h3>人工智能</h3><p>协同控制与工程机器学习都在清单中。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>AI辅助数学研究实践</td><td class="num">4</td></tr><tr><td>无人机群智能协同决策与控制</td><td class="num">4</td></tr><tr><td>面向工程问题的机器学习实践基础</td><td class="num">4</td></tr></table><p class="small">相关岗位　算法研究、决策优化</p><div class="callout"><b>深造方向</b>数学、控制理论、算法研究。转工程要加可重复的代码、仿真和数据实验。</div></details><details class="box staticcard"><summary><span class="leaf">P.147</span> 智能光电集成芯片与系统<span class="statrow">光电信息科学与工程、测控技术与仪器、集成电路与集成系统</span></summary>
+  <p>处理器体系架构、光电器件与集成工艺并行。</p><p class="small">原表第 151–152 页</p><div class="tip">第 147、152 页印作“集成电路与集成系统”，第 43 页和集成电路学院网页有“设计”二字，需确认注册名称。光量子通信技术的圆点落在 5-1，属于核心课表中的异常学期，未擅自改期。</div><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>电子技术</td><td class="num">3</td></tr><tr><td>2-2</td><td>光电子学A</td><td class="num">3</td></tr><tr><td>2-2</td><td>半导体器件与物理</td><td class="num">3</td></tr><tr><td>3-1</td><td>光电芯片设计与实践</td><td class="num">3</td></tr><tr><td>3-2</td><td>集成电路工艺与光电芯片</td><td class="num">3</td></tr><tr><td>3-1</td><td>处理器体系架构与VLSI</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能光电感知技术</td><td class="num">3</td></tr><tr><td>5-1</td><td>光量子通信技术</td><td class="num">3</td></tr><tr><td>4-1</td><td>智能光电仪器与系统</td><td class="num">3</td></tr></table><h3>光电信息科学与工程</h3><p>8 学分集中在光电实验，先确认对光学本身的兴趣。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>模拟电子线路实验</td><td class="num">2</td></tr><tr><td>数字电路与系统实验</td><td class="num">2</td></tr><tr><td>光电信息实验</td><td class="num">8</td></tr></table><p class="small">相关岗位　光电检测、器件测试</p><h3>测控技术与仪器</h3><p>测量、标定、选型和测试适合喜欢仪器的人。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>光电测控实验</td><td class="num">8</td></tr><tr><td>智能硬件创新实践</td><td class="num">2</td></tr><tr><td>电子工艺实验</td><td class="num">2</td></tr></table><p class="small">相关岗位　精密仪器、传感与硬件测试</p><h3>集成电路与集成系统</h3><p>仅此栏列可编程逻辑实践，4 学分、96 学时。其余 8 学分仍属制造和器件。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>嵌入式与可编程逻辑器件</td><td class="num">4</td></tr><tr><td>芯片制造专业实验A</td><td class="num">2</td></tr><tr><td>芯片制造专业实验B</td><td class="num">2</td></tr><tr><td>器件模拟设计</td><td class="num">4</td></tr></table><p class="small">相关岗位　FPGA、器件设计与芯片测试</p><div class="callout"><b>深造方向</b>光电子、集成电路、测控与仪器。可从器件物理、电路设计、测量标定等方向准备项目。</div></details><details class="box staticcard"><summary><span class="leaf">P.153</span> 化学智能与反应科学<span class="statrow">应用化学、人工智能</span></summary>
+  <p>化学测量、自动化仪器与数据建模相结合。</p><p class="small">原表第 157–158 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>化学原理</td><td class="num">3</td></tr><tr><td>2-2</td><td>合成化学</td><td class="num">3</td></tr><tr><td>2-2</td><td>化学测量学</td><td class="num">3</td></tr><tr><td>3-1</td><td>多模态化学信息处理</td><td class="num">3</td></tr><tr><td>3-1</td><td>化学数据科学</td><td class="num">3</td></tr><tr><td>3-2</td><td>量子化学与计算仿真</td><td class="num">3</td></tr><tr><td>3-2</td><td>化学机器学习与生成设计</td><td class="num">3</td></tr><tr><td>3-1</td><td>机器人化学家实验</td><td class="num">3</td></tr><tr><td>3-2</td><td>智能科学仪器设计</td><td class="num">3</td></tr></table><h3>应用化学</h3><p>实验和测量验证占比高，适合对化学对象也感兴趣的人。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>药物分子智能设计与全自动合成</td><td class="num">4</td></tr><tr><td>化学电池材料智能制备</td><td class="num">4</td></tr><tr><td>高效催化剂的智能筛选</td><td class="num">4</td></tr></table><p class="small">相关岗位　材料检测、化学分析</p><h3>人工智能</h3><p>可以把自动化流程和模型误差分析做成作品。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>化学智能体开发</td><td class="num">4</td></tr><tr><td>药物分子智能设计与全自动合成</td><td class="num">4</td></tr><tr><td>高效催化剂的智能筛选</td><td class="num">4</td></tr></table><p class="small">相关岗位　实验自动化、化学数据工程</p><div class="callout"><b>深造方向</b>分析化学、科学仪器与化学信息学。区分实验测量、计算模拟和数据建模的研究方法。</div></details><details class="box staticcard"><summary><span class="leaf">P.159</span> 无人系统与空间智能<span class="statrow">软件工程、智能无人系统技术、人工智能</span></summary>
+  <p>从操作系统和编译优化进入端侧智能与无人系统软件。</p><p class="small">原表第 163–164 页</p><h3>专业课程</h3><table><tr><th>学期</th><th>课程</th><th class="num">学分</th></tr><tr><td>2-1</td><td>智能系统平台基础</td><td class="num">3</td></tr><tr><td>2-1</td><td>智能网联技术</td><td class="num">3</td></tr><tr><td>2-2</td><td>具身智能操作系统</td><td class="num">3</td></tr><tr><td>2-2</td><td>智能数据工程</td><td class="num">3</td></tr><tr><td>3-1</td><td>智能编译与模型优化</td><td class="num">3</td></tr><tr><td>3-1</td><td>人工智能安全与评测</td><td class="num">3</td></tr><tr><td>3-2</td><td>世界模型生成技术</td><td class="num">3</td></tr><tr><td>3-2</td><td>无人系统设计</td><td class="num">3</td></tr><tr><td>3-2</td><td>垂域大模型与智能体设计</td><td class="num">3</td></tr></table><h3>软件工程</h3><p>系统软件方向强，若主要兴趣是 Linux、编译和推理性能，优先和第 77 页对比。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>AI原生软件工程实践</td><td class="num">4</td></tr><tr><td>智能体应用开发实践</td><td class="num">4</td></tr><tr><td>世界模型仿真实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　系统软件、模型优化与部署</p><h3>智能无人系统技术</h3><p>前 8 学分和其他两专业相同，最后才落到无人系统设计。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>AI原生软件工程实践</td><td class="num">4</td></tr><tr><td>智能体应用开发实践</td><td class="num">4</td></tr><tr><td>智能无人系统设计实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　无人平台软件、系统集成</p><h3>人工智能</h3><p>编译与模型课并行，适合做部署与评测。</p><h4>专业实践</h4><table><tr><th>课程</th><th class="num">学分</th></tr><tr><td>AI原生软件工程实践</td><td class="num">4</td></tr><tr><td>智能体应用开发实践</td><td class="num">4</td></tr><tr><td>具身智能开发实践</td><td class="num">4</td></tr></table><p class="small">相关岗位　端侧 AI、机器人软件</p><div class="callout"><b>深造方向</b>软件工程、系统优化、无人系统软件。可结合部署实验记录运行时延、内存占用与模型效果。</div></details></div></div>
+</div></div>
+</section>
+<section id="compare" hidden><div class="secthead between"><div><div class="kicker">02　/　对照培养方案</div><h1>专业路线对比</h1></div><button class="line" onclick="window.print()">打印对比</button></div>
+<p class="small boxintro">自己选 2–3 条路线，或点下面的主题直接对比。选择主题会替换当前对比清单。</p><div id="kits" class="kits"></div><div id="ct"></div></section>
+<section id="guide" class="read" hidden>
+<div class="secthead"><div class="kicker">03　/　方向与出路</div><h1>从想做的事，找到要学的课</h1></div>
+<article class="box lead"><h2>先看专业名，再看它在哪个学枢。</h2>
+<p>同样叫“人工智能”，有的学生会学运筹学和交通优化，有的要读全英文生物课，还有人会做机器人感知。对照<b>核心课、专业实践、建议学期</b>，看看自己愿意把时间花在哪里。</p>
+<div class="quick"><button class="mint" data-kit="9">对比三条人工智能路线 ↗</button><button class="ghost" data-interests="1">从兴趣找课程 →</button></div></article>
+<article class="box"><h2>哪些专业出现在多个学枢？</h2>
+<p>数字是首页专业名相同的路线数。点击专业名可列出全部对应路线，再选两三条放入对比台。集成电路相关名称有差异，仍按原书分列。</p>
+<div id="sameList" class="quick"></div></article>
+<article class="box"><h2>按领域了解课程和工作</h2>
+<p>展开一个领域，先看看典型问题，再试一件小事。以下 11 个领域是为了查找方便所做的分类。岗位词和项目是探索建议，具体方向取决于课程、团队和个人准备。</p>
+<div class="fields"><details class="field"><summary><span>数学与物理</span><span>描述规律，验证模型</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　优化、物理方程、数值计算</p><p><b>岗位检索词</b>　科研计算、建模分析、结构仿真</p><p><b>可以试试</b>　选一条简化模型的假设，说明去掉它以后，误差和计算量会怎样变化。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="135" title="查看专业路线">第 135 页 · 核聚变等离子体人工智能研究 ↗</button><button class="routejump" data-listpage="141" title="查看专业路线">第 141 页 · 人工智能数学与智能算法 ↗</button></div>
+ <div class="quick"><button class="line" data-field="数学与物理">查看该领域</button><button class="link" data-kit="0">对照相近路线 →</button></div></div></details><details class="field"><summary><span>化工与材料</span><span>研究物质怎样变化</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　物质结构、材料表征、化学测量</p><p><b>岗位检索词</b>　材料分析、工艺研发、仪器应用</p><p><b>可以试试</b>　找一个公开的测量案例，画出校准曲线，说明仪器误差会改变哪些结论。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="11" title="查看专业路线">第 11 页 · 智能物质制造 ↗</button><button class="routejump" data-listpage="153" title="查看专业路线">第 153 页 · 化学智能与反应科学 ↗</button></div>
+ <div class="quick"><button class="line" data-field="化工与材料">查看该领域</button><button class="link" data-kit="1">对照相近路线 →</button></div></div></details><details class="field"><summary><span>生命科学</span><span>连接生命科学与数据</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　全英文生物学、生物化学、生物信息</p><p><b>岗位检索词</b>　生物数据分析、质量分析、科研支持</p><p><b>可以试试</b>　对照两份公开研究摘要，说明样本选择对结论的影响，再看自己更喜欢读文献还是分析数据。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="23" title="查看专业路线">第 23 页 · 智能生物制造 ↗</button></div>
+ <div class="quick"><button class="line" data-field="生命科学">查看该领域</button><button class="link" data-kit="1">对照相近路线 →</button></div></div></details><details class="field"><summary><span>环境与水利</span><span>解释环境与资源变化</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　可持续发展、水文、资源规划、遥感</p><p><b>岗位检索词</b>　环境评价、数字水利、水资源调度</p><p><b>可以试试</b>　对比不同季节的公开降水与水位曲线，列出还需要哪些数据才能解释差异。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="17" title="查看专业路线">第 17 页 · 智慧可持续管理工程 ↗</button><button class="routejump" data-listpage="93" title="查看专业路线">第 93 页 · 人工智能与未来工程 ↗</button></div>
+ <div class="quick"><button class="line" data-field="环境与水利">查看该领域</button><button class="link" data-kit="2">对照相近路线 →</button></div></div></details><details class="field"><summary><span>能源与电气</span><span>从能源转换到电网</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　传热、电机、电力电子、电力系统</p><p><b>岗位检索词</b>　热管理、能源设备、电网分析、电驱</p><p><b>可以试试</b>　画出一种能源从输入到使用的过程，分清损耗发生在热传递、机械运动还是电能变换。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="49" title="查看专业路线">第 49 页 · 智慧能源与新能源 ↗</button><button class="routejump" data-listpage="63" title="查看专业路线">第 63 页 · 智能电气 ↗</button></div>
+ <div class="quick"><button class="line" data-field="能源与电气">查看该领域</button><button class="link" data-kit="5">对照相近路线 →</button></div></div></details><details class="field"><summary><span>机械与航空</span><span>让结构承载和运动</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　公差、机构、流体与结构、飞行力学</p><p><b>岗位检索词</b>　机械设计、精密制造、车辆测试、结构计算</p><p><b>可以试试</b>　对一项结构设计同时给出质量、刚度和加工成本，解释为什么要在三者之间取舍。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="29" title="查看专业路线">第 29 页 · 智能装备与智能制造 ↗</button><button class="routejump" data-listpage="37" title="查看专业路线">第 37 页 · 高性能制造 ↗</button><button class="routejump" data-listpage="107" title="查看专业路线">第 107 页 · 智算力学与物理AI ↗</button></div>
+ <div class="quick"><button class="line" data-field="机械与航空">查看该领域</button><button class="link" data-kit="3">对照相近路线 →</button></div></div></details><details class="field"><summary><span>船舶与海洋</span><span>在海洋环境中设计</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　海岸结构、船舶性能、海洋荷载、航行控制</p><p><b>岗位检索词</b>　海工结构、船舶设计、海洋监测</p><p><b>可以试试</b>　同一段波浪记录，分别用于解释结构受力和船体运动，找出两种问题需要的不同条件。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="99" title="查看专业路线">第 99 页 · 海洋工程与智能装备 ↗</button><button class="routejump" data-listpage="115" title="查看专业路线">第 115 页 · 海洋智能与无人技术 ↗</button></div>
+ <div class="quick"><button class="line" data-field="船舶与海洋">查看该领域</button><button class="link" data-kit="6">对照相近路线 →</button></div></div></details><details class="field"><summary><span>电子与光电</span><span>让器件传递信息</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　电子电路、信号、芯片工艺、光电器件</p><p><b>岗位检索词</b>　器件设计、封装、信号分析、通信测试</p><p><b>可以试试</b>　选择一个成像设备，从光信号到数据输出画出流程，标出需要材料、器件和信号处理知识的环节。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="43" title="查看专业路线">第 43 页 · 微电子材料智能设计与芯片封装 ↗</button><button class="routejump" data-listpage="69" title="查看专业路线">第 69 页 · 多模态智能信息处理与通信 ↗</button><button class="routejump" data-listpage="147" title="查看专业路线">第 147 页 · 智能光电集成芯片与系统 ↗</button></div>
+ <div class="quick"><button class="line" data-field="电子与光电">查看该领域</button><button class="link" data-kit="4">对照相近路线 →</button></div></div></details><details class="field"><summary><span>控制与机器人</span><span>让系统稳定地行动</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　机构、反馈、传感、运动控制</p><p><b>岗位检索词</b>　机器人系统、运动控制、软硬件集成</p><p><b>可以试试</b>　给仿真系统改变一次负载，比较响应速度、峰值和稳定后的误差。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="55" title="查看专业路线">第 55 页 · 具身智能与机器人 ↗</button><button class="routejump" data-listpage="85" title="查看专业路线">第 85 页 · 智能控制与具身智能 ↗</button></div>
+ <div class="quick"><button class="line" data-field="控制与机器人">查看该领域</button><button class="link" data-kit="10">对照相近路线 →</button></div></div></details><details class="field"><summary><span>计算机与智能</span><span>构建软件与智能系统</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　编译、操作系统、感知、生成模型与决策</p><p><b>岗位检索词</b>　系统软件、模型应用、部署与评测</p><p><b>可以试试</b>　把同一项计算分别用两种方法实现，记录结果质量、运行时间和内存占用。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="77" title="查看专业路线">第 77 页 · 认知智能与大模型 ↗</button><button class="routejump" data-listpage="123" title="查看专业路线">第 123 页 · 人工智能与具身智能 ↗</button><button class="routejump" data-listpage="159" title="查看专业路线">第 159 页 · 无人系统与空间智能 ↗</button></div>
+ <div class="quick"><button class="line" data-field="计算机与智能">查看该领域</button><button class="link" data-kit="7">对照相近路线 →</button></div></div></details><details class="field"><summary><span>管理与决策</span><span>用数据解释业务选择</span></summary>
+ <div class="fieldbody"><p><b>常见课程主题</b>　运筹学、数据库、系统工程、供应链</p><p><b>岗位检索词</b>　数据分析、信息系统、运营与决策支持</p><p><b>可以试试</b>　给一批模拟订单排程，比较平均等待时间和最长等待时间，说明不同群体分别受哪些影响。</p>
+ <div class="fieldpages"><button class="routejump" data-listpage="129" title="查看专业路线">第 129 页 · 人机系统智能管控 ↗</button></div>
+ <div class="quick"><button class="line" data-field="管理与决策">查看该领域</button><button class="link" data-kit="8">对照相近路线 →</button></div></div></details></div></article>
+<article class="box" id="jobs"><h2>怎样比较就业选择？</h2>
+<p>选两个感兴趣的岗位，各找几份同地区、同学历、同年限的招聘说明。记下日常任务、专业限制、出差或轮班要求、薪酬组成和考核方式。用具体要求反查课表，找出自己还缺的训练。</p>
+<div class="trio" style="margin-top:16px"><div class="kcard"><h3>看工作内容</h3><p>写明“完成测试”还不够。继续追问要测什么、用什么工具、遇到什么情况要重做。</p></div><div class="kcard"><h3>看成长空间</h3><p>把想积累的技能列出来，如建模、测量、设计或项目管理。换一个行业后，哪些还用得上？</p></div><div class="kcard"><h3>看证据</h3><p>为每项能力找一件可展示的作品。比如一张图纸、一份误差分析、一段可复现的代码或一份调度报告。</p></div></div>
+<h3>收入统计怎么读</h3>
+<p>毕业生调查、企业工资和单个岗位的标价使用了不同的统计对象。这里保留原始来源和口径，供练习查阅。没有相同口径的数据时，路线详情只列岗位例子。</p>
+<div class="twocol">
+<div class="kcard"><h4>全国本科生 · 毕业半年后平均月收入</h4><p class="small">2025 届，元/月。以下是有可比名称的部分专业例子，不代表本院毕业生收入。</p><div id="income"></div><p class="small"><a href="https://epaper.lnd.com.cn/lswbepaper/pad/con/202606/25/content_330329.html">辽宁日报报业集团电子报转述麦可思《2026 年中国本科生就业报告》</a>。微电子科学与工程不能替代集成电路专业，通信工程也不能替代电子信息工程。</p></div>
+<div class="kcard"><h4>规模以上企业 · 专业技术人员年平均工资</h4><p class="small">2025 年，全国，元/年。包括有经验的人员，按单位行业统计。</p><div id="industry"></div><p class="small"><a href="https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html">国家统计局 2025 年城镇单位工资表 7</a>。例如固件工程师可能在制造业，也可能在信息服务业，不能由岗位名称直接套用。</p></div>
+</div>
+
+<details><summary>看三个招聘样本，练习拆解任职要求</summary>
+<p class="small">三个案例集中在电子和控制领域，仅示范如何读岗位说明。其他专业也可以用相同方法记录要求，样本不足以比较行业收入。</p><p>以下为招聘页上的月薪范围，反映单个雇主的用人条件。企业、学历、城市和岗位要求都不同，不能把差额解释成读研溢价。招聘可能已经结束。</p>
+<div class="scroll"><table class="wide"><thead><tr><th>岗位样本</th><th>标价与门槛</th><th>岗位在找什么</th><th>课表之外要补</th></tr></thead><tbody>
+<tr><td><a href="https://jy.gzhu.edu.cn/index.php/web/index/job-detail?id=156294">上海 · 博通集成</a><br>嵌入式软件</td><td>15–25k，可议<br>本科及以上</td><td>MCU / SoC 启动、驱动、实时系统和新芯片联调。</td><td>用 C 写外设驱动，能从日志和波形定位故障。</td></tr>
+<tr><td><a href="https://career.sustech.edu.cn/detail/job?id=3224683">深圳 · 元启姝辰</a><br>板级支持包（BSP）</td><td>15–25k<br>本科及以上</td><td>核对原理图、调试接口、分析启动过程。</td><td>准备一份从上电到通信成功的排错记录。</td></tr>
+<tr><td><a href="https://career.sustech.edu.cn/detail/job?id=3226790&amp;online_id=3443557">深圳 · 大漠大智控</a><br>电机控制算法</td><td>25–45k<br>硕士及以上</td><td>电机理论、控制建模、软件调试、测试与落地。</td><td>准备控制仿真、软件实现与性能验证记录，说明用到哪些电机知识。</td></tr></tbody></table></div>
+</details>
+<h3>AI 会改变哪些工作？</h3>
+<p>可以把岗位拆成收集材料、建立模型、生成初稿、实际验证、解释结果和承担责任等任务。逐项检查哪些能借助工具提速，哪些必须靠专业判断。化学测量、结构计算、数据分析和商业决策都需要说明误差和适用条件。</p>
+<p class="small">分析方式参考 <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">ILO 2025 年研究</a>。任务变化无法直接换算成某个专业的失业概率。</p>
+</article>
+<article class="box"><h2>就业、考研和推免，各自准备什么？</h2>
+<div class="scroll"><table class="wide"><thead><tr><th>准备方向</th><th>先核对</th><th>可以提前做</th></tr></thead><tbody>
+<tr><td>就业与实习</td><td>岗位要求的学历、专业名称、经验、工作地点与时间安排。</td><td>找一份目标岗位描述，给每项要求配一门课或一段项目经历，优先补空白项。</td></tr>
+<tr><td>考研</td><td>目标院校当年专业目录、初试科目、复试要求和跨专业限制。</td><td>比较两三个研究方向的先修课，列出需要补的数学、专业基础或实验方法。</td></tr>
+<tr><td>推免</td><td>本校推荐资格、排名范围与接收院系考核。两个环节查各自的正式通知。</td><td>留存成绩、外语证明、课程项目、本人贡献及过程记录，把一个问题讲清楚。</td></tr>
+<tr><td>科研与继续深造</td><td>导师研究的问题、日常方法、指导安排、实验或计算资源。</td><td>读一篇代表作，试着复述研究问题、比较方法与局限，问本科生能承担哪部分。</td></tr>
+</tbody></table></div>
+<div class="tip"><b>2026 级提醒</b>学校报道提到大二进团队、大三定专业。各班填报时间、专业注册、贯通培养和推荐资格请核对本届正式文件。现有的 <a href="https://futureschool.dlut.edu.cn/info/1035/7182.htm">学院推免排序办法示例</a>面向 2023 级。<a href="https://futureschool.dlut.edu.cn/xygk/xyjj.htm">学院简介</a> · <a href="https://news.dlut.edu.cn/info/1071/145395.htm">学校培养说明</a></div>
+<h3>咨询老师或学长学姐时，可以带上这四个问题</h3>
+<ul><li>学枢和注册专业怎样对应，选课、专业代码或后续转向有没有限制？</li><li>哪些课程时间投入最大？作业、报告和集中实践会不会在同一学期重叠？</li><li>能否看一份本科生作品？学生实际负责哪些任务，又如何验收？</li><li>本届成绩排名、毕业要求、升学和就业限制以哪些正式通知为准？</li></ul>
+</article></section><section id="method" hidden class="read">
+<div class="secthead"><div class="kicker">04　/　使用说明</div><h1>怎样读这份指南</h1></div>
+<article class="box"><h2>按自己的问题开始</h2>
+<ol><li>想先逛一遍，直接按原书页码看。一个学枢可以包含几个专业，同一个专业也可能出现在多个学枢。</li>
+<li>已有目标专业，在“全部专业”里选全名。搜关键词则会同时匹配学枢、专业、课程、学科和岗位。多个词用空格隔开，还可输入页码。</li>
+<li>还在探索，点“按兴趣找”。试选两个主题，例如“材料与工艺”和“数据分析”。勾选“同时涉及全部兴趣”会收窄结果。</li>
+<li>点专业名看课表、学期和原书页码。点 ☆ 收藏，排序框里可选“仅看收藏”。对比台能同时查看三条路线，手机支持上下看和并排看。</li></ol>
+<div class="quick"><button class="solid" data-interests="1">按兴趣找</button><button class="line" data-majorjump="1">查专业</button><button class="line" data-tab="compare">去对比</button></div></article>
+<article id="rules" class="box"><h2>兴趣怎么匹配？</h2>
+<p>首次打开可参加兴趣问答，也能跳过或点击首页“兴趣问答”重测。问答在本机按规则匹配，第一题每项对应主题加 1，第二题加 2，第三题明确选中的主题设为 5，其他主题最多保留 2。跳过第三题时保留前两题合计。第四题调整建议，第五题限定专业。只有点击应用才会更新目录。选择兴趣后，指南用课名对应的主题找出专业课与实践，按相关学分排序。相关学分反映课程覆盖情况，无法判断学科强弱、个人天赋、就业待遇或录取机会。</p>
+<p><b>等比重</b>　同一行只要涉及一个所选主题，就按这行学分计入一次。例如一门 3 学分课同时涉及化学和材料，两个主题都选也只计 3 学分。</p>
+<p><b>调节比重</b>　每项可从 1 调到 5。单门课的折算学分等于原学分乘以这门课命中的最高比重，再除以所有所选主题的最高比重。总计按未舍入值相加，显示最多两位小数。</p>
+<div class="callout"><b>例如</b>数学设为 4，数据分析设为 2。一门 3 学分课只涉及数据分析，折算为 1.5。若它同时涉及数学，则计 3。折算仅用于排序，培养方案规定的毕业学分不变。</div>
+<p><b>按学枢查看</b>　每个学枢按符合筛选条件的首条路线排序，并列出其余符合条件的专业。同分按书页及原表专业顺序展示。没有兴趣时仍可按专业课峰值排序。学分较集中与课程较难是两件事。</p>
+<p><b>标签的局限</b>　主题由编者根据课名和对应专业归纳，未逐门查阅教学大纲。并列课按整行标注，命中一侧也只计一次，不保证能选到该侧。开放研究未给出选题，不预设主题。各领域主题宽窄不同，建议直接查看命中的课程。</p>
+<details><summary>21 个主题涵盖什么？</summary><p class="small">点击主题名可单独查看该主题，会替换当前兴趣。</p><table id="dimtable"></table></details>
+<h3>数据来自哪里？</h3>
+<p>以大连理工大学未来技术学院 2026 级纸质培养方案为基础，按 23 个学枢首页列示的专业整理出 63 条路线、35 种专业名称写法。课程名称、学分和建议学期为人工转录，疑点已在详情标出。领域分组、兴趣标签、试做项目和职业建议为非官方整理。</p>
+<p>专业课表与专业实践合计通常是 27 + 12 学分。公共课和其他实践不参与兴趣统计。第 69 页已将部分实践计入专业课，按原表扣除重复的 8 或 4 学分。第 85 页自动化的候选实践默认不算，模拟时单独标记。第 147 页所列方向有一门课的学期标在 5-1，保留在课表和主题统计中，计算本科峰值时排除。</p>
+<h3>本科阶段的 150 学分从哪里来</h3>
+<p class="small">以第 63 页总表为例。数字按总表读取，公共课程不在每条路线重复展开。第 1–9 页为通识等课程目录。</p>
+<div style="display:flex;height:16px;overflow:hidden;border-radius:6px;margin:14px 0 6px"><i style="width:20%;background:#194b5c"></i><i style="width:32%;background:#087c72"></i><i style="width:24%;background:#5dc9af"></i><i style="width:24%;background:#eba259"></i></div>
+<table><tbody><tr><td>人文通识</td><td class="num">30</td><td>思政、通识、体育、外语</td></tr><tr><td>数理基础</td><td class="num">48</td><td>数学 24、物理 9、化学 5、生物 3、信息 7</td></tr><tr><td>专业核心</td><td class="num">36</td><td>本指南展开专业核心课程 27。另有人工智能应用基础 9，含机器学习、神经网络与深度学习、模式识别与数据挖掘。</td></tr><tr><td>交叉实践</td><td class="num">36</td><td>工程训练 4、创新创业 4、综合实习 4、专业实践 12、毕业设计 12</td></tr></tbody></table>
+<p class="small">总表列本科必修 135、选修 15。本硕贯通总学分至少 164，本博贯通至少 168。学分规则不代表已取得贯通培养资格。第 165 页另列课外素质教育 10 学分，毕业需完成，不计入总学分。</p>
+<div class="tip"><b>特殊口径</b>第 69 页方向把部分项目计入专业课。第 29 页存在并列课组。第 85 页自动化的实践标签、第 141 页的选修标记、第 147 页方向的名称及 5-1 学期均需核实。详情保留这些区别。</div></article>
+
+<article class="box"><h2>怎样核对学校资源？</h2>
+<p>课程名称相近的学枢，可能由不同团队承担。详情中的相邻学科用于查找学院和导师。可进一步核对研究方向、设备、场地、指导频次和本科生参与机会。</p>
+<p>国家第二轮“双一流”建设学科包括力学、机械工程、化学工程与技术。其他相关学科可以查询省级建设名单和学院介绍。不同依据不能直接换算成专业排名。</p>
+<div class="refgrid">
+<a href="https://www.dlut.edu.cn/xxgk.htm">大工 · 学校概况与国家建设学科</a>
+<a href="https://xkb.dlut.edu.cn/info/1015/2838.htm">大工 · 省级建设学科名单</a>
+<a href="https://scse.dlut.edu.cn/info/1581/2931.htm">控制学院 · 基地平台</a>
+<a href="https://lis.dlut.edu.cn/index.htm">大工 · 智能系统实验室</a>
+<a href="https://ee.dlut.edu.cn/xygk/xyjj.htm">电气工程学院 · 学院简介</a>
+<a href="https://ic.dlut.edu.cn/xygk/xyjj.htm">集成电路学院 · 学院简介</a>
+</div></article>
+<article class="box"><h2>转发和隐私</h2><p>转发 HTML 原文件或点右上角“分享与导出”下载分享版。兴趣、收藏和对比清单保存在支持本地存储的当前浏览器中，不写入分享版文件。借用同一台设备时，可以在该菜单里清除本机记录。CSV 会包含自己的选择。</p><p class="small">整理日期为 2026 年 12 月 26 日。正文与交互可离线使用。点击来源链接才会打开外部网页。不同年级、班型和正式通知可能有差异，请以适用的教务文件为准。</p><button class="line" style="margin-top:16px" data-tab="rank">返回学枢目录</button></article></section>
+<footer>2026 级 · 学枢选向指南　/　同学交流版　<span>2026.12.26　·　非官方整理</span></footer></main>
+<div id="tray" hidden></div><div id="toast" role="status" hidden></div>
+<dialog id="detail" aria-label="路线详情"><div class="dhead between"><div class="kicker" id="dpage"></div><button id="close" aria-label="关闭">×</button></div><div id="inner"></div></dialog>
+<dialog id="exchange" aria-label="分享与导出"><div class="dhead between"><h3>分享与导出</h3><button id="cancelEx" aria-label="关闭分享">×</button></div>
+<h3>发给同学</h3><p>直接转发下载的 HTML 文件即可。首次打开会展示可跳过的兴趣问答。兴趣、收藏和对比清单只保存在各自的浏览器中，不会写入分享文件。</p>
+<div class="quick"><button id="saveCopy" class="solid">下载分享版 HTML</button><button id="nativeShare" hidden class="line">系统分享</button></div>
+<p class="small">如果聊天软件只显示静态页面，请先下载，再用浏览器打开。正文和筛选可以离线使用。</p>
+<hr><h3>保留自己的结果</h3>
+<p>CSV 包含全部 63 条路线、课表、当前兴趣、收藏和对比标记。分享前请先看一下内容。</p>
+<div class="quick"><button id="export" class="line">导出我的 CSV</button><button id="wipe" class="link">清除本机记录</button></div>
+<div id="exmsg" role="status" class="small"></div></dialog>
+
+<dialog id="quiz" aria-label="兴趣问答"><div class="qtop between"><b id="qnum" class="kicker"></b><button id="qexit" class="link">跳过 / 关闭 ×</button></div><div style="height:4px;background:#e9f2ef;flex:none"><div id="qbar"></div></div><div id="qcontent" aria-live="polite"></div><div class="qfoot between"><button id="qback" class="link">← 上一题</button><button id="qnext" class="solid">下一题</button></div></dialog>
+<script>const DATA=[{"p":11,"n":"智能物质制造","pg":"15–16","cat":"化工与材料","school":"化学工程与技术","terms":"DDDEEGEGH","c":[["智能物质制造概论",2.0],["物质结构与智能表征",3],["物质转化能量学与动态过程",4.0],["物质基元设计与功能构筑",4.0],["物质创造过程原理",4.0],["物质制造技术与装备",3],["数据驱动的分子与材料设计",3],["功能分子与智能响应",2.0],["智能材料与先进能源",2.0]],"focus":"用数据连接分子结构、材料性质和工业制造。","trade":"三门 4 学分课都围绕物质转化、设计和创造。先判断自己喜不喜欢化工原理。","grad":"化学工程、材料信息学、分子设计。关注模型评价、物性数据与工艺约束如何相互验证。","project":"比较两种模型预测公开材料性质的误差，观察换一类材料后是否失效。","ask":"本科项目能否在模拟计算、材料表征和过程设计之间选择？","b":[{"m":"智能分子工程","pr":[["纳米材料智能制备与表征（学枢）",4],["分子智造设备研发与实践",4],["智能化工过程设计",4]],"job":"材料表征、工艺开发","how":"验证环节偏制备、设备与工艺。","more":[]},{"m":"人工智能","pr":[["机器学习力场导论与应用",4],["AI驱动的分子设计与发现",4],["复杂工业过程智能设计",4]],"job":"材料建模、工业过程优化","how":"模型需要过材料性质和工艺约束这一关。","more":[]}],"note":""},{"p":17,"n":"智慧可持续管理工程","pg":"21–22","cat":"环境与水利","school":"环境科学与工程","terms":"DDEDGGHGH","c":[["碳中和与可持续发展",3],["资源循环与利用技术",3],["产业生态学",3],["绿色治理与可持续管理",3],["领域大模型与智能体构建技术",3],["智能计算毒理学",3],["数智化减污降碳技术",3],["智慧监测与具身智能",3],["生成式AI与绿色化学",3]],"focus":"把环境监测、材料筛选与可持续管理放在一起。","trade":"课程跨环境化学、资源利用与治理。做环境预测要理解数据来源，做治理评价要能解释指标的取舍。","grad":"环境工程、环境管理、环境信息学。数据方向可补统计推断，管理方向可补政策评估。","project":"用公开空气质量时序做跨季节预测，分析传感器缺测带来的误差。","ask":"监测、材料设计和可持续管理各有多少实际项目可选？","b":[{"m":"人工智能","pr":[["环境具身智能设计",4],["低碳材料AI绿色设计",4],["可持续智能体",4]],"job":"环境数据分析、低碳产品","how":"重点看模型选材和可持续智能体的实际交付。","more":[]},{"m":"环境工程","pr":[["环境具身智能设计",4],["环境功能材料AI绿色设计",4],["可持续智能体",4]],"job":"环境工程、监测与评估","how":"与 AI 路线相差一门材料设计实践。","more":[]}],"note":""},{"p":23,"n":"智能生物制造","pg":"27–28","cat":"生命科学","school":"生物工程","terms":"DEEEGHGHH","c":[["基础生物化学",3],["生物学基础（全英文）",3],["合成生物学A",3],["分子生物学原理与前沿技术",3],["生物大数据的挖掘与实践A",3],["人工智能与药物设计",3],["人工智能蛋白质结构预测与设计",3],["人工智能细胞工厂设计",3],["智能生物过程工程",3]],"focus":"先学分子与生化基础，再进入生物数据和模型。","trade":"全英文生物课和实验均有时间成本。即使选 AI，也得读懂领域文献。","grad":"生物工程、生物信息与计算方向。跨申通用 AI 要准备算法和可复现实验。","project":"做一份公开文献的统计可视化，说明样本偏差如何影响结论。","ask":"两条路径分别怎么分配数据分析、文献阅读与实验时间？","b":[{"m":"人工智能","pr":[["生物信息学实验",2.0],["生物基础实验A3",2.0],["蛋白质分子智能设计干湿实验",4],["人工智能细胞工厂设计干湿实验",4]],"job":"生物信息、科研数据分析","how":"保留基础实验和两门干湿实验。","more":[]},{"m":"生物工程","pr":[["生物信息学实验",2.0],["生物基础实验A3",2.0],["生物大分子的设计及验证",4],["细胞代谢优化及验证",4]],"job":"生物制造、检测和质量分析","how":"实验验证的比重更突出。","more":[]}],"note":""},{"p":29,"n":"智能装备与智能制造","pg":"33–35","cat":"机械与航空","school":"机械工程","terms":"DDEDEEGGH","c":[["产品建模与表达（未）",3],["理论力学C",3],["材料力学C",3],["电工技术B",2.0],["电子技术B",2.0],["数字化设计及实践（未）／汽车理论及设计",4.0],["智能制造技术（未）／智能车辆决策与控制",4.0],["智能测控系统（未）／智能网联车辆安全与协同",4.0],["智能运维与健康管理（未）／智能车辆环境感知技术",2.0]],"focus":"在制造装备与智能车之间选场景，保留机械和电工底子。","trade":"前五门共 13 学分。四组并列课影响很大，车辆控制和制造测控未必能同时选。","grad":"车辆工程、机械电子、智能制造。前两者可加强动力学，制造方向可补工艺和生产系统分析。","project":"建一个小车转向模型，比较不同转弯半径的路径误差。","ask":"四组并列课程和所选专业如何对应？不同路线的项目能否跨组选题？","b":[{"m":"智能制造工程","pr":[["具身智能与机器人学实践2·智能控制",4],["人工智能创新实践Ⅰ",2.0],["人工智能创新实践Ⅱ",2.0],["智能制造产线实验（未）",4]],"job":"产线调试、设备控制","how":"从控制实践走向产线联调，留意实训是否能独立编程。","more":[]},{"m":"智能车辆工程","pr":[["具身智能与机器人学实践2·智能控制",4],["智能机器人实验（未）",4],["智能车辆实践（未）",4]],"job":"车辆控制、智能车测试","how":"适合把控制算法用于车辆场景。车载软件还涉及总线、实时性与测试。","more":[]},{"m":"人工智能","pr":[["人工智能创新实践Ⅰ",2.0],["人工智能创新实践Ⅱ",2.0],["智能制造产线实验（未）",4],["智能机器人实验（未）",4]],"job":"工业视觉、制造数据分析","how":"产线和机器人实验共享，别忽略前面的机械基础。","more":[]},{"m":"未来机器人","pr":[["具身智能与机器人学实践2·智能控制",4],["具身智能与机器人学实践3·感知与决策",4],["智能机器人实验（未）",4]],"job":"机器人集成、感知控制","how":"侧重决策与机器人实验，硬件原理课程少于第 55 页。","more":[]}],"note":"每组按一次学分统计，斜杠保留并列课名。未确认任选或绑定规则，检索命中一侧不代表一定能修。"},{"p":37,"n":"高性能制造","pg":"41–42","cat":"机械与航空","school":"机械工程","terms":"DDEDEGHHG","c":[["产品建模与表达（未）",3],["理论力学C",3],["材料力学C",3],["电工技术B",2.0],["电子技术B",2.0],["机械设计（未）",4.0],["机械制造技术基础（未）",5.0],["测量与控制系统（未）",3],["公差设计与分析（未）",2.0]],"focus":"从零件公差到整机装配，主线是制造精度。","trade":"机械设计和制造基础共 9 学分，测量与控制系统占 3 学分。要在设计、加工与检测之间反复核对结果。","grad":"机械设计、精密制造、工业检测。用公差分析和实测结果解释设计与成品的差异。","project":"用重复定位数据分离系统偏差和随机误差，分析装配公差。","ask":"学生能否经历从设计、加工到实测的完整过程？","b":[{"m":"机械设计制造及其自动化","pr":[["机械创新实践（未）",4],["智能制造产线实验（未）",4],["智能机器人实验（未）",4]],"job":"机械研发、精密制造","how":"机械创新实践适合积累结构设计作品。","more":[]},{"m":"人工智能","pr":[["人工智能创新实践Ⅰ",2.0],["人工智能创新实践Ⅱ",2.0],["智能制造产线实验（未）",4],["智能机器人实验（未）",4]],"job":"制造优化、工业检测","how":"用工业数据验证算法，补图像处理可拓展视觉检测。","more":[]}],"note":""},{"p":43,"n":"微电子材料智能设计与芯片封装","pg":"47–48","cat":"电子与光电","school":"材料科学与工程","terms":"DDEEGGHHI","c":[["固体物理基础",3],["薄膜物理与技术",3],["材料分析方法",3],["现代集成电路制造技术",3],["半导体物理与器件",3],["电子封装技术与材料",3],["智能传感器与边缘计算",3],["深度学习与材料信息学",3],["计算材料学及机器学习实践",3]],"focus":"学芯片如何制造、封装、散热和互连。","trade":"前六门共 18 学分，涉及材料、器件与工艺。希望从事芯片设计的同学，可对照第 147 页的设计和器件实验。","grad":"材料、微电子、封装可靠性。转数字 IC 要另补数字逻辑、硬件描述语言与验证。","project":"用热阻网络估算封装温升，和公开数据对照并解释偏差。","ask":"3D 封装设计由学生做热仿真、互连设计、工艺还是测试？","b":[{"m":"电子信息材料","pr":[["宽禁带半导体外延工艺实践",4],["智能材料基因工程实训",4],["微电子材料AI计算实践",4]],"job":"电子材料、工艺与表征","how":"更靠近材料研发，实验条件和后续课题组很关键。","more":[]},{"m":"集成电路设计与集成系统","pr":[["AI大算力芯片3D封装设计",4],["车规级功率器件集成实践",4],["射频微波陶瓷电容器开发",4]],"job":"先进封装、功率器件集成","how":"实践集中在封装、功率器件与射频元件。可和第 147 页的芯片实验对照。","more":[]}],"note":"第 43 与 147 页的集成电路专业名称有出入。这里按原文分别显示，报名前核实专业代码。"},{"p":49,"n":"智慧能源与新能源","pg":"53–54","cat":"能源与电气","school":"动力工程及工程热物理","terms":"EGGHHHJJJ","c":[["工程热力学",3],["流体力学",3],["传热学",3],["燃烧学与能源化学",3],["能源系统测试与控制技术",3],["先进能源动力装备",3],["人工智能与智慧能源系统",3],["能源动力系统数字孪生技术",3],["绿色低碳能源技术",3]],"focus":"从热、流动和能量转化理解能源装备。","trade":"热力学、流体、传热与燃烧共 12 学分，计算时要讲清几何、工况和边界条件。","grad":"能源动力、传热与热管理、能源系统建模。研究时要说明仿真假设和测量边界。","project":"比较两组散热条件下的温度曲线，用简化模型估计时间常数。","ask":"本科生可在哪些能源装备上采集实验数据，仿真结果怎样验证？","b":[{"m":"能源与动力工程","pr":[["能源转换与利用综合实践",4],["智慧能源创新实践",4],["先进能源动力系统创新实践",4]],"job":"热管理、能源设备测试","how":"实践覆盖能源转换、智慧能源和动力系统，适合关注转换效率与设备性能的同学。","more":[]},{"m":"人工智能","pr":[["能源转换与利用综合实践",4],["智慧能源创新实践",4],["智慧能源动力仿真与实践",4]],"job":"能源仿真、预测与优化","how":"最后 4 学分侧重仿真，适合用数据校准模型。","more":[]}],"note":""},{"p":55,"n":"具身智能与机器人","pg":"59–61","cat":"控制与机器人","school":"机械工程","terms":"DDEGGEHEGH","c":[["机器人机构学",3],["电路分析",2.0],["数字电路",2.0],["机器人智能传感与检测",3],["智能制造技术与应用",3],["机器人智能控制理论",3],["场控机器人技术",2.0],["计算机原理与嵌入式系统",4.0],["智能材料与柔性电子",2.0],["机器人自主决策与规划",3]],"focus":"把电路、控制板、机械结构和机器人动作做成一个系统。","trade":"2-2 的计算机原理与嵌入式系统有 4 学分，同时还有数字电路和控制理论。要给机构与制造课留时间。","grad":"机械电子、机器人控制、感知规划。根据目标选修机器人动力学、运动控制或算法。","project":"做一个带编码器的定位平台，用不同负载比较跟踪误差。","ask":"本科生能否独立负责机构设计、传感标定或控制验证中的一个模块？","b":[{"m":"未来机器人","pr":[["具身智能与机器人学实践1·系统设计",4],["具身智能与机器人学实践2·智能控制",4],["具身智能与机器人学实践3·感知与决策",4]],"job":"机器人系统、运动规划","how":"和人工智能共用三段项目，适合以系统集成为中心。","more":[]},{"m":"人工智能","pr":[["具身智能与机器人学实践1·系统设计",4],["具身智能与机器人学实践2·智能控制",4],["具身智能与机器人学实践3·感知与决策",4]],"job":"机器人感知、规划与集成","how":"课表与未来机器人实践相同。选具体课题时确认算法和真机各占多少。","more":[]},{"m":"智能制造工程","pr":[["具身智能与机器人学实践1·系统设计",4],["具身智能与机器人学实践2·智能控制",4],["具身智能与机器人学实践3·智能制造",4]],"job":"智能产线、机器人集成","how":"第三段从感知决策改成智能制造。","more":[]},{"m":"具身智能","pr":[["电路与模拟电子技术综合设计实践",2.0],["数字电路与系统综合设计实验",1.5],["智能硬件创新实践",1.5],["智能嵌入式系统设计实践",2.0],["控制理论与应用实践",1.5],["具身运动控制实践",1.5],["智能机器人实践",2.0]],"job":"嵌入式控制、机器人硬件","how":"与第 85 页具身智能共用 7 门实践。这里更早上嵌入式，还能接触机构与材料。","more":[]}],"note":""},{"p":63,"n":"智能电气","pg":"67–68","cat":"能源与电气","school":"电气工程","terms":"DEGEGGHHH","c":[["电路理论1",3],["电子技术基础",3],["自动控制原理C",3],["电机学1",3],["电力电子技术",3],["电力系统分析1",3],["电力信息学",3],["智能电网技术",3],["智能电力调度",3]],"focus":"主线是电机、功率变换和电网调度。","trade":"电力系统分析、信息、电网与调度共 12 学分。喜欢电机或电力电子的同学也要考虑系统分析的比重。","grad":"电力系统、电力电子、电机驱动。分别关注电网建模、功率变换和驱动控制。","project":"先用仿真比较电机在不同负载下的转速、功率和效率。","ask":"电机、电网与电力电子实验中，哪些可以从仿真做到实体测试？","b":[{"m":"人工智能","pr":[["电力AI仿真器设计",4],["智能无线充电车综合设计",4],["智能电网数字孪生设计",4]],"job":"电力仿真、负荷预测","how":"关注数字孪生和仿真。报考有限定的岗位前先核对专业目录。","more":[]},{"m":"电气工程及其自动化","pr":[["无线充电机器人综合设计",4],["智能电网全景仿真实践",4],["电气信息创新创业实践",4]],"job":"电力系统、电驱与电力电子","how":"23 个学枢中仅此处列出该专业名。三项实践覆盖机器人、电网仿真和创新项目。","more":[]}],"note":""},{"p":69,"n":"多模态智能信息处理与通信","pg":"73–75","cat":"电子与光电","school":"信息与通信工程","terms":"DDEEGGH","c":[["电子电路B",4.0],["数字逻辑与微处理器",5.0],["信号处理与系统分析B",5.0],["计算机视觉基础",3],["生成式人工智能",3],["自然语言处理",3],["智能机器人B",2.0]],"focus":"从电路、微处理器和信号走到通信系统与端侧感知。","trade":"前 3 门共 14 学分。数字逻辑、电子电路、信号分析需要同时投入，分专业加修的学分计算也要核对。","grad":"通信工程、信号处理、电子系统与多模态感知。可以用采样、滤波、时延和误差比较不同方案。","project":"做小车循迹或音频采集，量化采样率和滤波对延迟、误判的影响。","ask":"电子和通信项目各自如何考核？哪些学分已随课计入？","b":[{"m":"电子信息工程","pr":[["电子信息系统项目式实验",4],["通信系统项目式实验",4],["多模态智能系统实践",4]],"job":"嵌入式固件、信号与通信硬件","how":"微处理器和信号学得连贯，适合喜欢板级调试、采集和协议的人。","more":[["电磁场与微波技术",5.0],["数字通信系统",5.0]]},{"m":"人工智能","pr":[["电子信息系统项目式实验",4],["多模态智能系统实践",4],["生成式人工智能创新实践",4]],"job":"端侧感知、多模态部署","how":"两门通信课为 B 版，腾出的项目空间给了生成式 AI。","more":[["电磁场与微波技术B",3],["数字通信系统B",3]]}],"note":"25 学分共同课外，电子信息工程另修 10，人工智能另修 6。专业实践清单各列 12，其中分别有 8、4 学分随课计入。净额均为 39，不能重复相加。"},{"p":77,"n":"认知智能与大模型","pg":"81–83","cat":"计算机与智能","school":"计算机科学与技术","terms":"DDDEEGGHH","c":[["电子技术基础",4.0],["智能系统结构与组成",4.0],["程序编译原理与设计思想",3],["操作系统及控制理论",3],["智能网联技术",3],["数据管理与智能处理",3],["计算社会科学与认知智能",2.0],["智能软件开发及应用",3],["智能体原理与技术",2.0]],"focus":"理解代码怎样编译、运行，并把模型接进软件系统。","trade":"2-1 三门课就有 11 学分。“操作系统及控制理论”合计 3 学分，不能按两门完整课程估计深度。","grad":"计算机系统、编译与模型推理。不同研究方向对算法、系统实验和评测方法的要求有差别。","project":"用 C 写一个小型指令模拟器，比较两种实现的正确率和运行时间。","ask":"操作系统实践做到调度或内存管理吗？不同专业的项目验收有何差异？","b":[{"m":"计算机科学与技术","pr":[["机器学习综合项目实践（计算机）",4],["计算机-大模型综合项目实践",4],["计算机-智能体综合项目实践",4]],"job":"系统软件、编译工具、推理部署","how":"系统结构和编译原理适合研究程序运行与优化。可进一步补算法和操作系统实验。","more":[]},{"m":"自动化","pr":[["机器学习综合项目实践（自动化）",4],["自动化-大模型综合项目实践",4],["自动化-智能体综合项目实践",4]],"job":"智能软件、自动化系统集成","how":"本方向自动化的三项实践分别围绕机器学习、大模型和智能体展开。","more":[]},{"m":"人工智能","pr":[["机器学习综合项目实践（人工智能）",4],["人工智能-大模型综合项目实践",4],["人工智能-智能体综合项目实践",4]],"job":"模型工程、智能体应用","how":"三条专业实践题名结构相同，导师任务很可能比专业名更能拉开差距。","more":[]}],"note":"82–83 页的专业实践每方向各 3 项，每项 4 学分、4 周。课程名称按表中专业前后缀区分。"},{"p":85,"n":"智能控制与具身智能","pg":"89–91","cat":"控制与机器人","school":"控制科学与工程","terms":"BDDEEGGGHHHHJ","c":[["智能控制与具身智能专业导论",1.0],["电路与模拟电子技术",3],["数据结构",2.0],["数字电路与系统",2.0],["智能传感与检测技术",2.0],["具身运动控制",2.0],["控制理论与应用",3],["智能嵌入式系统设计",2.0],["智能机器人原理与技术",2.0],["具身感知与空间智能",2.0],["计算机视觉与图像处理",2.0],["生成式人工智能",2.0],["具身智能导航技术",2.0]],"focus":"把传感器读数变成控制指令，再在真实系统上验证。","trade":"核心课共 13 门。大三第一学期同时开设运动控制、控制理论和嵌入式设计，需要兼顾数学推导与系统调试。","grad":"控制科学、机器人、具身感知。比较不同算法时可用跟踪误差、响应速度或感知性能做验证。","project":"编码器采样 → 控制器 → 电机。对比固定与变化负载下的超调、稳定时间和误差。","ask":"第 90 页的“智能控制”与哪一个专业对应？课程可用哪些实验平台？","b":[{"m":"人工智能","pr":[["具身智能与机器人学实践1·系统设计",4],["具身智能与机器人学实践2·智能控制",4],["具身智能与机器人学实践3·感知与决策",4]],"job":"机器人系统、感知与控制","how":"三段大项目，强调系统设计、智能控制与感知决策。","more":[]},{"m":"具身智能","pr":[["电路与模拟电子技术综合设计实践",2.0],["数字电路与系统综合设计实验",1.5],["智能硬件创新实践",1.5],["智能嵌入式系统设计实践",2.0],["控制理论与应用实践",1.5],["具身运动控制实践",1.5],["智能机器人实践",2.0]],"job":"嵌入式控制、运动控制、机器人研发","how":"电路、数电、智能硬件及嵌入式实践合计 7 学分，控制与机器人实践再占 5 学分。","more":[]},{"m":"自动化","pr":[["电路与模拟电子技术综合设计实践",2.0],["数字电路与系统综合设计实验",1.5],["智能硬件创新实践",1.5],["智能嵌入式系统设计实践",2.0],["控制理论与应用实践",1.5],["具身运动控制实践",1.5],["智能系统创新设计实践",2.0]],"job":"控制工程、嵌入式系统","how":"首页列自动化，实践表写“智能控制”。该组实践仅作为核对材料，默认不计入兴趣匹配。","more":[]}],"note":"首页列人工智能、具身智能、自动化。实践栏写智能控制、具身智能、未来机器人／人工智能。未据此新增未来机器人。自动化的实践对应关系需教务确认。"},{"p":93,"n":"人工智能与未来工程","pg":"97–98","cat":"环境与水利","school":"水利工程","terms":"DDEEGGGHH","c":[["模拟与数字电路",3],["流体与固体力学基础",3],["工程经济与社会影响评价",3],["现代水文学",3],["现代水资源规划",3],["智能环境分析",3],["遥感与地理信息系统",3],["数字孪生仿真技术",3],["水系统工程智能调控",3]],"focus":"在水资源与环境场景做感知、仿真和调控。","trade":"需要同时理解水文过程、区域规划、传感和遥感数据。同名无人系统专业还可对照第 159 页。","grad":"水利工程、水资源规划、遥感与环境信息。研究时要说明时空尺度、数据缺测与模型误差。","project":"用公开降雨与水位数据画出响应曲线，比较不同时间段的变化。","ask":"水利、遥感和无人系统实践分别能用到哪些观测数据或场地？","b":[{"m":"人工智能","pr":[["多模态智能与信号处理",4],["世界模型与自主决策",4],["高性能计算",4]],"job":"遥感智能分析、环境建模","how":"三门实践靠近计算、感知和决策。","more":[]},{"m":"智能无人系统技术","pr":[["智能无人系统设计",4],["多智能体协同控制",4],["嵌入式系统与边缘计算",4]],"job":"无人系统集成、边缘采集","how":"三门实践覆盖无人系统、协同控制与边缘计算，同时保留了水文学和水资源规划等核心课。","more":[]},{"m":"智慧水利","pr":[["水利大数据与云计算",4],["人类活动与流域综合治理",4],["城市水循环与水安全",4]],"job":"水资源调度、数字水利","how":"重点是水利问题和行业应用，实践更偏治理。","more":[]}],"note":""},{"p":99,"n":"海洋工程与智能装备","pg":"103–105","cat":"船舶与海洋","school":"土木工程","terms":"EEEEGGHGJ","c":[["海洋科学与资源",2.0],["海洋动力环境与荷载",4.0],["工程力学与智算分析",4.0],["泥沙动力学与海底基础",3],["海岸与海洋工程结构",4.0],["海洋能开发技术与装备",2.0],["海洋工程智能感知与大数据",3],["海洋工程智能决策与运维",2.0],["海上无人系统自主控制",3]],"focus":"从海岸结构、海洋荷载走向监测和设备运维。","trade":"2-2 的四门课共 13 学分。海洋动力环境、工程力学和海岸结构各 4 学分，结构基础很重。","grad":"海岸与海洋工程、海工结构、海上装备监测。可以从结构计算、环境建模或感知系统切入。","project":"用公开波浪序列比较滤波前后的峰值偏差，解释监测误差。","ask":"海洋装备实践是传感器联调、结构计算还是软件仿真？","b":[{"m":"人工智能","pr":[["智慧港口调度模块设计",1.0],["智慧港口调度优化",3.0],["海洋环境感知方案设计",2.0],["海洋环境智能预测",2.0],["海洋工程大模型应用与智能体开发",4]],"job":"港口调度、海况预测","how":"实践从调度和预测走向领域模型。","more":[]},{"m":"港口航道与海岸工程","pr":[["海岸工程结构设计",1.0],["海岸工程结构智能优化",3.0],["深远海工程结构设计",2.0],["深远海工程结构智能优化",2.0],["海上能源工程全寿命安全评估",4]],"job":"海工结构、工程安全评估","how":"12 学分均在结构或评估方向。","more":[]},{"m":"智能海洋装备","pr":[["海洋能开发装备设计",1.0],["海洋能开发装备运维",3.0],["海洋工程智能感知装备开发1",2.0],["海洋工程智能感知装备开发2",2.0],["海洋装备智能控制与系统集成",4]],"job":"海洋监测、装备控制与集成","how":"感知装备开发和控制集成合计 8 学分，适合把观测与系统集成结合起来。","more":[]}],"note":""},{"p":107,"n":"智算力学与物理AI","pg":"111–113","cat":"机械与航空","school":"力学","terms":"DEGHHGEHGJ","c":[["智算固体力学基础",3],["智算流体力学基础",2.0],["结构优化与智能设计算法",2.0],["数据力学",3],["智能CAE软件开发与实践",2.0],["飞行器总体设计",3],["低空飞行器智能飞行原理",3],["空间电推进系统智能化设计",3],["飞行力学与智能控制",4.0],["多智能体集群制导控制技术",2.0]],"focus":"用力学和仿真解释飞行器为什么这样运动。","trade":"固体、流体、结构与飞行力学并行。既要会简化模型，也要评估简化对预测结果的影响。","grad":"工程力学、航空航天、科学计算。研究中需要说明模型误差、收敛性及可验证的物理假设。","project":"为简化动力学模型加入传感噪声，比较估计误差和计算时间。","ask":"开放研究和飞行器设计项目怎样分配？可否选结构、流体或总体设计课题？","b":[{"m":"工程力学","pr":[["空天结构智能设计与案例实践",4],["开放创新挑战研究（ORIC）",8.0]],"job":"结构仿真、科学计算","how":"8 学分开放研究需要提前确定题目、导师和数据。","more":[]},{"m":"飞行器设计与工程","pr":[["空天结构智能设计与案例实践",4],["空天飞行器智能设计实践",8.0]],"job":"总体设计、性能仿真","how":"飞行器设计有 8 学分，可核对具体的设计分工与验收方式。","more":[]},{"m":"低空技术与工程","pr":[["空天结构智能设计与案例实践",4],["空天飞行器智能设计实践",8.0]],"job":"低空系统设计、仿真验证","how":"和飞行器设计与工程的实践同名，可核对低空应用的选题范围。","more":[]},{"m":"人工智能","pr":[["空天结构智能设计与案例实践",4],["空天飞行器智能设计实践",8.0]],"job":"物理建模、仿真算法","how":"保留大块飞行器设计，AI 项目需要结合物理问题。","more":[]}],"note":""},{"p":115,"n":"海洋智能与无人技术","pg":"119–121","cat":"船舶与海洋","school":"船舶与海洋工程","terms":"GHDEGDEIF","c":[["船海工程力学基础",3],["船海工程智能设计与制造",3],["海洋无人系统性能优化",3],["海洋环境载荷与运动响应",3],["海洋无人系统感知与决策",3],["控制理论",3],["海洋无人系统建模与运动控制",3],["海洋无人系统嵌入式开发",3],["海洋无人系统协同与控制",3]],"focus":"在无人船和水下机器人上学感知、建模、控制和嵌入式。","trade":"控制理论在 2-1、建模与运动控制在 2-2，嵌入式开发在 3-3。船海力学与环境载荷是理解平台行为的基础。","grad":"船舶与海洋工程、导航与控制、海洋机器人。可从环境载荷、船舶性能或航行验证切入。","project":"做二维航向跟踪仿真，加入扰动，比较稳态误差与恢复时间。","ask":"本科生可以接触哪些船模、水池实验或仿真数据？个人负责的工作怎样考核？","b":[{"m":"船舶与海洋工程","pr":[["无人船智能设计",4],["无人船性能智能优化",4],["海洋无人系统集群协同实践",4]],"job":"无人船设计、性能优化","how":"船体设计与优化占 8 学分。","more":[]},{"m":"智能海洋装备","pr":[["无人船智能设计",4],["无人船性能智能优化",4],["海洋无人系统集群协同实践",4]],"job":"船舶设备、海洋系统集成","how":"和船海专业共享实践。若更爱传感装备，比较第 99 页。","more":[]},{"m":"自动化","pr":[["海洋无人系统集群协同实践",4],["海洋智能仿生机器人技术",4],["水下航行器智能控制",4]],"job":"航行器控制、水下机器人","how":"三门实践覆盖协同、仿生与控制，适合用具体平台做控制方向的作品。","more":[]},{"m":"人工智能","pr":[["海洋无人系统集群协同实践",4],["海洋智能仿生机器人技术",4],["水下航行器智能控制",4]],"job":"海洋机器人感知与控制","how":"实践与自动化完全相同，选导师时问清模型与上机验证的比例。","more":[]}],"note":""},{"p":123,"n":"人工智能与具身智能","pg":"126–128","cat":"计算机与智能","school":"计算机科学与技术","terms":"EEGGGHGHH","c":[["计算机视觉基础",3],["自然语言处理",3],["多模态感知与融合",3],["生成式人工智能",3],["大模型与智能体",3],["世界模型与自主决策",3],["机器人学习",3],["具身认知与规划",3],["具身行动与交互",3]],"focus":"让机器人理解指令、融合信息、规划下一步。","trade":"9 门课各 3 学分。感知、生成、规划之间联系紧，需要持续做模型实验，并给出可信的评测。","grad":"计算机视觉、多模态、机器人学习。准备可复现实验和任务评价，说明失败的场景。","project":"用一组改写过的自然语言指令评估模拟机器人的任务成功率，并分类失败原因。","ask":"实践是在模拟环境、离线数据还是实体机器人上验收？","b":[{"m":"人工智能","pr":[["多模态智能系统实践",4],["大模型与智能体系统实践",4],["生成式人工智能创新实践",4]],"job":"多模态算法、模型应用","how":"最后 4 学分是生成式 AI 创新实践。","more":[]},{"m":"具身智能","pr":[["多模态智能系统实践",4],["大模型与智能体系统实践",4],["具身智能综合实践",4]],"job":"机器人学习、策略评估","how":"最后 4 学分转向具身综合实践，和第 55、85 页的硬件训练差距明显。","more":[]}],"note":""},{"p":129,"n":"人机系统智能管控","pg":"133–134","cat":"管理与决策","school":"管理科学与工程","terms":"DDEGEGFGHHH","c":[["数据结构",2.5],["数据库原理与应用",2.5],["多模态数据处理技术",2.5],["智能体技术与管理",2.5],["运筹学",3],["系统科学与系统工程",3],["商业人工智能导论",2.0],["人工智能系统分析与设计",2.5],["人工智能系统开发与部署",2.5],["人工智能系统运营管理",2.0],["人工智能系统安全与治理",2.0]],"focus":"把算法、数据和运筹模型用到组织、交通与供应链。","trade":"数据结构、数据库与运筹学需要定量基础。系统运营和治理还要求把实际需求转写成可检验的指标。","grad":"管理科学与工程、运筹优化、信息系统、工商管理。模拟决策时需要解释目标函数、约束与业务价值。","project":"用同一批模拟订单比较两种调度策略的平均等待时间和最差延迟。","ask":"能否参与真实业务数据治理、模型验证与上线评估？","b":[{"m":"人工智能","pr":[["人机智能管控系统设计",4],["机器学习与交通系统优化",4],["智慧物流仿真",4]],"job":"运筹优化、交通算法","how":"聚焦交通系统和物流仿真。","more":[]},{"m":"信息管理与信息系统","pr":[["智能制造系统分析与设计",4],["智能商务系统分析与设计",4],["智慧政务系统分析与设计",4]],"job":"企业信息化、系统分析","how":"三类信息系统设计，适合把业务需求翻译成可运行系统。","more":[]},{"m":"大数据管理与应用","pr":[["多源异构数据智能分析",4],["大模型赋能智慧城市系统开发与应用",4],["数据驱动的智能决策仿真",4]],"job":"数据分析、决策支持","how":"三门实践涉及数据融合、城市系统开发与决策仿真。","more":[]},{"m":"工商管理","pr":[["人工智能营销实践",4],["数智化创新实践",4],["数智化供应链管理实践",4]],"job":"供应链分析、数字化运营","how":"项目对象是营销、创新与供应链。","more":[]}],"note":""},{"p":135,"n":"核聚变等离子体人工智能研究","pg":"139–140","cat":"数学与物理","school":"物理学","terms":"CDDEFGDEH","c":[["电磁学A",3],["电动力学",3],["高等数学物理方法",3],["热力学与统计物理",3],["物理流体力学",3],["等离子体物理基础A",3],["人工智能的数学基础",3],["神经网络算法",3],["数值计算和AI方法在物理学中的应用A",3]],"focus":"把电磁、流体和数值方法用于等离子体研究。","trade":"电磁学、统计物理、流体和数值方法衔接紧。需要同时理解物理假设与算法的适用范围。","grad":"等离子体物理、计算物理、科学机器学习。转通用算法需展示跨数据集的数值验证。","project":"比较数值积分方法对简谐振子能量误差的影响。","ask":"本科研究更看重理论推导、计算仿真还是诊断数据分析？","b":[{"m":"应用物理学","pr":[["磁约束装置平衡反演",4],["磁流体模式的聚类分析",4],["不稳定性的智能控制",4]],"job":"物理建模、科研计算","how":"反演和稳定性分析要求理解方程与边界条件。","more":[]},{"m":"人工智能","pr":[["粒子程序的“AI”技术",4],["波加热的人工智能技术",4],["“数智托卡马克”上机实践",4]],"job":"科学机器学习、计算仿真","how":"以专门物理场景为主，需要证明算法能处理不同数据。","more":[]}],"note":""},{"p":141,"n":"人工智能数学与智能算法","pg":"145–146","cat":"数学与物理","school":"数学","terms":"EEGGGHHJJ","c":[["数学建模",3],["随机优化",3],["微分方程",3],["计算方法",3],["高维统计方法",3],["随机分析",3],["最优控制",3],["机器学习",3],["强化学习",3]],"focus":"优化、统计和最优控制打底，再学机器学习和强化学习。","trade":"随机优化、统计与微分方程并行，既有证明和推导，也要求用数值实验验证方法。","grad":"数学、控制理论、算法研究。转工程要加可重复的代码、仿真和数据实验。","project":"同一个带约束优化问题，比较求解误差、计算时间与初值敏感性。","ask":"第 146 页课程属性写选修，合计要求 12 学分。三个模块能否交叉选择？","b":[{"m":"信息与计算科学","pr":[["人工智能理论与算法前沿进展",4],["AI辅助数学研究实践",4],["无人机群智能协同决策与控制",4]],"job":"优化建模、协同决策","how":"可将数学建模和算法用于无人机协同决策，比较方案的可行性。","more":[]},{"m":"数学与应用数学","pr":[["人工智能理论与算法前沿进展",4],["AI辅助数学研究实践",4],["面向工程问题的机器学习实践基础",4]],"job":"应用数学、统计学习","how":"更适合愿意继续做理论或建模研究的人。","more":[]},{"m":"人工智能","pr":[["AI辅助数学研究实践",4],["无人机群智能协同决策与控制",4],["面向工程问题的机器学习实践基础",4]],"job":"算法研究、决策优化","how":"协同控制与工程机器学习都在清单中。","more":[]}],"note":"专业实践栏按专业各列三项，单项属性标“选修”，右侧标必修 12 学分，具体选课规则待核。"},{"p":147,"n":"智能光电集成芯片与系统","pg":"151–152","cat":"电子与光电","school":"集成电路科学与工程","terms":"DEEGHGHLJ","c":[["电子技术",3],["光电子学A",3],["半导体器件与物理",3],["光电芯片设计与实践",3],["集成电路工艺与光电芯片",3],["处理器体系架构与VLSI",3],["智能光电感知技术",3],["光量子通信技术",3],["智能光电仪器与系统",3]],"focus":"处理器体系架构、光电器件与集成工艺并行。","trade":"光电、工艺与体系架构并行。“处理器体系架构与 VLSI”占 3 学分，需结合实践判断设计训练的深度。","grad":"光电子、集成电路、测控与仪器。可从器件物理、电路设计、测量标定等方向准备项目。","project":"选择一组公开的传感器数据，拟合响应曲线并评估不同量程内的测量误差。","ask":"哪些实验可以实际操作？第 151 页标在 5-1 的光量子通信技术如何安排？","b":[{"m":"光电信息科学与工程","pr":[["模拟电子线路实验",2.0],["数字电路与系统实验",2.0],["光电信息实验",8.0]],"job":"光电检测、器件测试","how":"8 学分集中在光电实验，先确认对光学本身的兴趣。","more":[]},{"m":"测控技术与仪器","pr":[["光电测控实验",8.0],["智能硬件创新实践",2.0],["电子工艺实验",2.0]],"job":"精密仪器、传感与硬件测试","how":"测量、标定、选型和测试适合喜欢仪器的人。","more":[]},{"m":"集成电路与集成系统","pr":[["嵌入式与可编程逻辑器件",4],["芯片制造专业实验A",2.0],["芯片制造专业实验B",2.0],["器件模拟设计",4]],"job":"FPGA、器件设计与芯片测试","how":"仅此栏列可编程逻辑实践，4 学分、96 学时。其余 8 学分仍属制造和器件。","more":[]}],"note":"第 147、152 页印作“集成电路与集成系统”，第 43 页和集成电路学院网页有“设计”二字，需确认注册名称。光量子通信技术的圆点落在 5-1，属于核心课表中的异常学期，未擅自改期。"},{"p":153,"n":"化学智能与反应科学","pg":"157–158","cat":"化工与材料","school":"化学","terms":"DEEGGHHGH","c":[["化学原理",3],["合成化学",3],["化学测量学",3],["多模态化学信息处理",3],["化学数据科学",3],["量子化学与计算仿真",3],["化学机器学习与生成设计",3],["机器人化学家实验",3],["智能科学仪器设计",3]],"focus":"化学测量、自动化仪器与数据建模相结合。","trade":"机器人化学家实验与智能科学仪器设计各列 72 实验学时。要确认自己是否愿意长期做化学测量。","grad":"分析化学、科学仪器与化学信息学。区分实验测量、计算模拟和数据建模的研究方法。","project":"用公开仪器读数拟合校准曲线，检查残差与重复性。","ask":"仪器设计、实验测量和数据分析由学生分别承担哪些部分？","b":[{"m":"应用化学","pr":[["药物分子智能设计与全自动合成",4],["化学电池材料智能制备",4],["高效催化剂的智能筛选",4]],"job":"材料检测、化学分析","how":"实验和测量验证占比高，适合对化学对象也感兴趣的人。","more":[]},{"m":"人工智能","pr":[["化学智能体开发",4],["药物分子智能设计与全自动合成",4],["高效催化剂的智能筛选",4]],"job":"实验自动化、化学数据工程","how":"可以把自动化流程和模型误差分析做成作品。","more":[]}],"note":""},{"p":159,"n":"无人系统与空间智能","pg":"163–164","cat":"计算机与智能","school":"软件工程","terms":"DDEEGGHHH","c":[["智能系统平台基础",3],["智能网联技术",3],["具身智能操作系统",3],["智能数据工程",3],["智能编译与模型优化",3],["人工智能安全与评测",3],["世界模型生成技术",3],["无人系统设计",3],["垂域大模型与智能体设计",3]],"focus":"从操作系统和编译优化进入端侧智能与无人系统软件。","trade":"操作系统、数据工程与编译优化需要持续写代码并排查性能问题。无人系统实践的侧重点因专业而异。","grad":"软件工程、系统优化、无人系统软件。可结合部署实验记录运行时延、内存占用与模型效果。","project":"把小模型放到资源受限的设备上，记录准确率、内存和延迟的变化。","ask":"具身智能操作系统是否涉及调度、驱动与中间件？有没有实际设备做部署？","b":[{"m":"软件工程","pr":[["AI原生软件工程实践",4],["智能体应用开发实践",4],["世界模型仿真实践",4]],"job":"系统软件、模型优化与部署","how":"系统软件方向强，若主要兴趣是 Linux、编译和推理性能，优先和第 77 页对比。","more":[]},{"m":"智能无人系统技术","pr":[["AI原生软件工程实践",4],["智能体应用开发实践",4],["智能无人系统设计实践",4]],"job":"无人平台软件、系统集成","how":"前 8 学分和其他两专业相同，最后才落到无人系统设计。","more":[]},{"m":"人工智能","pr":[["AI原生软件工程实践",4],["智能体应用开发实践",4],["具身智能开发实践",4]],"job":"端侧 AI、机器人软件","how":"编译与模型课并行，适合做部署与评测。","more":[]}],"note":""}];
+const topics=[["数学与统计","建模、优化、统计推断、数值方法与数学分析。"],["物理与力学","物理理论、流体和固体力学、载荷与结构分析。"],["化学与化工","分子结构、反应、物质转化、化学测量与化工过程。"],["材料与工艺","材料表征、制备、薄膜、封装与材料性能。"],["生命科学","生物学、生物信息、生物制造与生物数据分析。"],["环境与水利","低碳、资源循环、环境监测、流域与水系统规划。"],["能源与热工","热力学、传热、动力装备、能源转换与低碳能源。"],["电机与电力","电机、电力电子、电网、调度和电力系统。"],["机械与制造","机构、机械设计、机加工、产线、装配与运维。"],["航空航天","飞行器、飞行原理、推进与低空系统。"],["船舶与海洋","船舶与水下航行器、海岸结构、海洋环境与装备。"],["电子与嵌入式","电子电路、数字逻辑、微处理器、嵌入式与硬件实践。"],["芯片与光电","器件、芯片制造与设计、封装、光电子与集成系统。"],["信号与通信","信号处理、电磁波、通信系统与信息传输。"],["自动控制","反馈、调节、建模与控制、系统协同和运动控制。"],["机器人与车辆","机器人、智能车辆、具身智能与自主无人系统。"],["计算机与软件","计算机组成、操作系统、数据库、编译、网络和软件开发。"],["人工智能","机器学习、视觉、语言、生成模型、智能体和决策算法。"],["数据分析","数据处理、可视化、信息系统、预测分析与数据工程。"],["管理与决策","运筹、治理、运营、经济评价、物流与组织决策。"],["传感与测量","检测、仪器、传感、标定、遥感、监测和实验测量。"]];const indexByName={"智能物质制造概论":"CD","物质结构与智能表征":"CDU","物质转化能量学与动态过程":"CG","物质基元设计与功能构筑":"CD","物质创造过程原理":"C","物质制造技术与装备":"CI","数据驱动的分子与材料设计":"CDS","功能分子与智能响应":"C","智能材料与先进能源":"DG","纳米材料智能制备与表征（学枢）":"CD","分子智造设备研发与实践":"CI","智能化工过程设计":"C","机器学习力场导论与应用":"BR","AI驱动的分子设计与发现":"CR","复杂工业过程智能设计":"CI","碳中和与可持续发展":"FT","资源循环与利用技术":"F","产业生态学":"FT","绿色治理与可持续管理":"FT","领域大模型与智能体构建技术":"R","智能计算毒理学":"CE","数智化减污降碳技术":"FR","智慧监测与具身智能":"FPU","生成式AI与绿色化学":"CR","环境具身智能设计":"FP","低碳材料AI绿色设计":"DFR","可持续智能体":"FR","环境功能材料AI绿色设计":"DFR","基础生物化学":"CE","生物学基础（全英文）":"E","合成生物学A":"E","分子生物学原理与前沿技术":"E","生物大数据的挖掘与实践A":"ES","人工智能与药物设计":"ER","人工智能蛋白质结构预测与设计":"ER","人工智能细胞工厂设计":"ER","智能生物过程工程":"EC","生物信息学实验":"ES","生物基础实验A3":"E","蛋白质分子智能设计干湿实验":"ER","人工智能细胞工厂设计干湿实验":"ER","生物大分子的设计及验证":"E","细胞代谢优化及验证":"E","产品建模与表达（未）":"I","理论力学C":"B","材料力学C":"B","电工技术B":"H","电子技术B":"L","数字化设计及实践（未）／汽车理论及设计":"IP","智能制造技术（未）／智能车辆决策与控制":"IOP","智能测控系统（未）／智能网联车辆安全与协同":"UOP","智能运维与健康管理（未）／智能车辆环境感知技术":"IUP","具身智能与机器人学实践2·智能控制":"OP","人工智能创新实践Ⅰ":"R","人工智能创新实践Ⅱ":"R","智能制造产线实验（未）":"I","智能机器人实验（未）":"P","智能车辆实践（未）":"P","具身智能与机器人学实践3·感知与决策":"PR","机械设计（未）":"I","机械制造技术基础（未）":"I","测量与控制系统（未）":"UO","公差设计与分析（未）":"I","机械创新实践（未）":"I","固体物理基础":"BM","薄膜物理与技术":"BD","材料分析方法":"DU","现代集成电路制造技术":"DM","半导体物理与器件":"BM","电子封装技术与材料":"DM","智能传感器与边缘计算":"LUQ","深度学习与材料信息学":"DRS","计算材料学及机器学习实践":"DR","宽禁带半导体外延工艺实践":"DM","智能材料基因工程实训":"D","微电子材料AI计算实践":"DMR","AI大算力芯片3D封装设计":"DM","车规级功率器件集成实践":"HM","射频微波陶瓷电容器开发":"DLN","工程热力学":"BG","流体力学":"BG","传热学":"G","燃烧学与能源化学":"CG","能源系统测试与控制技术":"GOU","先进能源动力装备":"GI","人工智能与智慧能源系统":"GR","能源动力系统数字孪生技术":"G","绿色低碳能源技术":"FG","能源转换与利用综合实践":"G","智慧能源创新实践":"G","先进能源动力系统创新实践":"GI","智慧能源动力仿真与实践":"G","机器人机构学":"IP","电路分析":"L","数字电路":"L","机器人智能传感与检测":"PU","智能制造技术与应用":"I","机器人智能控制理论":"OP","场控机器人技术":"P","计算机原理与嵌入式系统":"LQ","智能材料与柔性电子":"DL","机器人自主决策与规划":"PR","具身智能与机器人学实践1·系统设计":"P","具身智能与机器人学实践3·智能制造":"IP","电路与模拟电子技术综合设计实践":"L","数字电路与系统综合设计实验":"L","智能硬件创新实践":"L","智能嵌入式系统设计实践":"L","控制理论与应用实践":"O","具身运动控制实践":"OP","智能机器人实践":"P","电路理论1":"HL","电子技术基础":"L","自动控制原理C":"O","电机学1":"H","电力电子技术":"HL","电力系统分析1":"H","电力信息学":"HS","智能电网技术":"H","智能电力调度":"HT","电力AI仿真器设计":"HR","智能无线充电车综合设计":"HP","智能电网数字孪生设计":"H","无线充电机器人综合设计":"HP","智能电网全景仿真实践":"H","电气信息创新创业实践":"H","电子电路B":"L","数字逻辑与微处理器":"LQ","信号处理与系统分析B":"N","计算机视觉基础":"RN","生成式人工智能":"R","自然语言处理":"R","智能机器人B":"P","电子信息系统项目式实验":"LN","通信系统项目式实验":"N","多模态智能系统实践":"R","电磁场与微波技术":"BN","数字通信系统":"N","生成式人工智能创新实践":"R","电磁场与微波技术B":"BN","数字通信系统B":"N","智能系统结构与组成":"Q","程序编译原理与设计思想":"Q","操作系统及控制理论":"QO","智能网联技术":"QN","数据管理与智能处理":"QS","计算社会科学与认知智能":"RS","智能软件开发及应用":"Q","智能体原理与技术":"R","机器学习综合项目实践（计算机）":"R","计算机-大模型综合项目实践":"R","计算机-智能体综合项目实践":"R","机器学习综合项目实践（自动化）":"R","自动化-大模型综合项目实践":"R","自动化-智能体综合项目实践":"R","机器学习综合项目实践（人工智能）":"R","人工智能-大模型综合项目实践":"R","人工智能-智能体综合项目实践":"R","智能控制与具身智能专业导论":"OP","电路与模拟电子技术":"L","数据结构":"Q","数字电路与系统":"L","智能传感与检测技术":"U","具身运动控制":"OP","控制理论与应用":"O","智能嵌入式系统设计":"L","智能机器人原理与技术":"P","具身感知与空间智能":"PR","计算机视觉与图像处理":"RN","具身智能导航技术":"P","智能系统创新设计实践":"Q","模拟与数字电路":"L","流体与固体力学基础":"B","工程经济与社会影响评价":"T","现代水文学":"F","现代水资源规划":"FT","智能环境分析":"FS","遥感与地理信息系统":"FSU","数字孪生仿真技术":"Q","水系统工程智能调控":"FO","多模态智能与信号处理":"NR","世界模型与自主决策":"R","高性能计算":"Q","智能无人系统设计":"P","多智能体协同控制":"OR","嵌入式系统与边缘计算":"LQ","水利大数据与云计算":"FSQ","人类活动与流域综合治理":"FT","城市水循环与水安全":"F","海洋科学与资源":"K","海洋动力环境与荷载":"BK","工程力学与智算分析":"B","泥沙动力学与海底基础":"BK","海岸与海洋工程结构":"BK","海洋能开发技术与装备":"GK","海洋工程智能感知与大数据":"KUS","海洋工程智能决策与运维":"KT","海上无人系统自主控制":"KOP","智慧港口调度模块设计":"KT","智慧港口调度优化":"KT","海洋环境感知方案设计":"KU","海洋环境智能预测":"KS","海洋工程大模型应用与智能体开发":"KR","海岸工程结构设计":"BK","海岸工程结构智能优化":"BK","深远海工程结构设计":"BK","深远海工程结构智能优化":"BK","海上能源工程全寿命安全评估":"KG","海洋能开发装备设计":"KGI","海洋能开发装备运维":"KGI","海洋工程智能感知装备开发1":"KU","海洋工程智能感知装备开发2":"KU","海洋装备智能控制与系统集成":"KO","智算固体力学基础":"B","智算流体力学基础":"B","结构优化与智能设计算法":"AB","数据力学":"BS","智能CAE软件开发与实践":"BQ","飞行器总体设计":"J","低空飞行器智能飞行原理":"JP","空间电推进系统智能化设计":"J","飞行力学与智能控制":"BJO","多智能体集群制导控制技术":"JO","空天结构智能设计与案例实践":"BJ","开放创新挑战研究（ORIC）":"","空天飞行器智能设计实践":"J","船海工程力学基础":"BK","船海工程智能设计与制造":"KI","海洋无人系统性能优化":"KP","海洋环境载荷与运动响应":"BK","海洋无人系统感知与决策":"KPR","控制理论":"O","海洋无人系统建模与运动控制":"KOP","海洋无人系统嵌入式开发":"KLP","海洋无人系统协同与控制":"KOP","无人船智能设计":"KP","无人船性能智能优化":"KP","海洋无人系统集群协同实践":"KOP","海洋智能仿生机器人技术":"KP","水下航行器智能控制":"KOP","多模态感知与融合":"R","大模型与智能体":"R","机器人学习":"PR","具身认知与规划":"PR","具身行动与交互":"P","大模型与智能体系统实践":"R","具身智能综合实践":"P","数据库原理与应用":"QS","多模态数据处理技术":"S","智能体技术与管理":"RT","运筹学":"AT","系统科学与系统工程":"T","商业人工智能导论":"RT","人工智能系统分析与设计":"QR","人工智能系统开发与部署":"QR","人工智能系统运营管理":"RT","人工智能系统安全与治理":"RT","人机智能管控系统设计":"T","机器学习与交通系统优化":"RT","智慧物流仿真":"T","智能制造系统分析与设计":"IT","智能商务系统分析与设计":"ST","智慧政务系统分析与设计":"ST","多源异构数据智能分析":"S","大模型赋能智慧城市系统开发与应用":"QR","数据驱动的智能决策仿真":"ST","人工智能营销实践":"RT","数智化创新实践":"T","数智化供应链管理实践":"T","电磁学A":"B","电动力学":"B","高等数学物理方法":"AB","热力学与统计物理":"B","物理流体力学":"B","等离子体物理基础A":"B","人工智能的数学基础":"AR","神经网络算法":"R","数值计算和AI方法在物理学中的应用A":"ABR","磁约束装置平衡反演":"AB","磁流体模式的聚类分析":"BS","不稳定性的智能控制":"BO","粒子程序的“AI”技术":"BR","波加热的人工智能技术":"BR","“数智托卡马克”上机实践":"B","数学建模":"A","随机优化":"A","微分方程":"A","计算方法":"A","高维统计方法":"AS","随机分析":"A","最优控制":"AO","机器学习":"R","强化学习":"R","人工智能理论与算法前沿进展":"R","AI辅助数学研究实践":"AR","无人机群智能协同决策与控制":"JOP","面向工程问题的机器学习实践基础":"R","电子技术":"L","光电子学A":"BM","半导体器件与物理":"BM","光电芯片设计与实践":"M","集成电路工艺与光电芯片":"DM","处理器体系架构与VLSI":"MQ","智能光电感知技术":"MU","光量子通信技术":"MN","智能光电仪器与系统":"MU","模拟电子线路实验":"L","数字电路与系统实验":"L","光电信息实验":"MU","光电测控实验":"MU","电子工艺实验":"L","嵌入式与可编程逻辑器件":"LM","芯片制造专业实验A":"DM","芯片制造专业实验B":"DM","器件模拟设计":"M","化学原理":"C","合成化学":"C","化学测量学":"CU","多模态化学信息处理":"CS","化学数据科学":"CS","量子化学与计算仿真":"BC","化学机器学习与生成设计":"CR","机器人化学家实验":"CP","智能科学仪器设计":"U","药物分子智能设计与全自动合成":"C","化学电池材料智能制备":"CD","高效催化剂的智能筛选":"C","化学智能体开发":"CR","智能系统平台基础":"Q","具身智能操作系统":"PQ","智能数据工程":"QS","智能编译与模型优化":"QR","人工智能安全与评测":"R","世界模型生成技术":"R","无人系统设计":"P","垂域大模型与智能体设计":"R","AI原生软件工程实践":"QR","智能体应用开发实践":"QR","世界模型仿真实践":"R","智能无人系统设计实践":"P","具身智能开发实践":"PR"};
+'use strict';
+const $=id=>document.getElementById(id);
+const tags=(sel)=>[...document.querySelectorAll(sel)];
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const sum=a=>a.reduce((x,y)=>x+y,0),credits=cc=>sum(cc.map(c=>c[1])),uniq=a=>[...new Set(a)],pad=x=>('00'+x).slice(-3),clamp=(n,l,h)=>Math.min(h,Math.max(l,n));
+const pristine='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+const kits=[
+ ['数学与物理',['135-0','141-1','107-0'],'第 135 页把物理方程用于等离子体研究，第 141 页重在优化、概率和数值方法，第 107 页更多用计算解释流体或结构。可以先各找一份推导题和建模作业。'],
+ ['化学与生物',['11-0','23-1','153-0'],'第 11 页关心物质怎样设计和制造，第 23 页聚焦生命体系，第 153 页突出化学测量与反应。对照实验对象、测量方法和实践场地，再决定想长期研究的问题。'],
+ ['资源与低碳',['17-1','49-0','93-2'],'环境治理、能源转换、水资源管理都涉及可持续发展。第 17 页重点看治理与材料，第 49 页看热力学与装备，第 93 页看水文学和规划。'],
+ ['机械与车辆',['29-1','37-0','55-2'],'第 29 页有车辆与制造并列的课程组，第 37 页涉及公差、制造与检测，第 55 页的智能制造工程还要学机器人机构和控制。先核对并列课如何选。'],
+ ['芯片与材料',['43-0','43-1','147-2'],'第 43 页的两条路线共享核心课程，实践中分别侧重材料制备和封装集成。第 147 页列有可编程逻辑与器件实验。注意两处集成电路专业名的差别。'],
+ ['电气与电子',['63-1','69-0','147-1'],'三条路线对应电机和电网、信号和通信、光电测量与仪器。分别找一份系统仿真、通信实验和标定报告，比较自己更喜欢哪类工作。'],
+ ['船海与水利',['93-2','99-1','115-0'],'第 93 页侧重水文与规划，第 99 页侧重海岸结构、荷载和安全评估，第 115 页的船舶与海洋工程围绕无人船设计与性能展开。'],
+ ['计算机与软件',['77-0','123-0','159-0'],'第 77 页可从编译与计算机组成切入，第 123 页关注感知、模型和决策，第 159 页有操作系统、编译优化和工程部署。'],
+ ['管理与数据',['129-1','129-2','129-3'],'共同核心课包含运筹学、系统工程和数据库。信息管理实践侧重系统设计，大数据管理侧重数据融合和决策仿真，工商管理侧重营销、创新与供应链。'],
+ ['AI 交叉应用',['17-0','23-0','129-0'],'同为人工智能专业，实践问题可能是环境治理、生物数据或交通物流。先对照各自要学的专业基础，再比较算法项目。'],
+ ['具身智能',['55-3','85-1','123-1'],'第 55 页重视机构和制造，第 85 页侧重控制与感知，第 123 页关注机器人学习。前两条路线有 7 项同名同学分实践，核心课和学习时间仍有区别。'],
+ ['自动化',['77-1','85-2','115-2'],'三处都列有自动化。第 77 页偏模型与智能体，第 85 页的实践标签仍待核实，第 115 页侧重航行器建模与运动控制。'],
+ ['智能无人系统',['93-1','159-1','115-3'],'第 93、159 页的智能无人系统技术分别结合水利、系统软件场景。第 115 页人工智能专业的实践提供了海洋机器人方向的另一种选择。'],
+ ['嵌入式',['55-3','69-0','85-1'],'第 55 页在大二第二学期开设计算机原理与嵌入式系统。第 69 页先学电路和微处理器，第 85 页在大三第一学期同时开设运动控制与嵌入式设计。'],
+ ['航空与力学',['107-0','107-1','107-2'],'三条路线的核心课相同。工程力学实践列有 8 学分开放研究，另外两条路线的实践表都列了空天飞行器智能设计实践。']
+];
+
+const term=['1-1','1-2','1-3','2-1','2-2','2-3','3-1','3-2','3-3','4-1','4-2','5-1','5-2'];
+const salary={'全国本科平均':6435,'自动化':7573,'光电信息科学与工程':7525,'测控技术与仪器':7348};
+const sec={'制造业':151997,'电力、热力、燃气及水':190929,'信息传输、软件及信息技术':275504,'科学研究和技术服务':172877};
+const money=(d)=>'<table>'+Object.entries(d).map(([k,v])=>`<tr><td>${k}<div class="meter" style="margin-top:6px"><i style="width:${v*100/Math.max(...Object.values(d))}%"></i></div></td><td class="num">${v.toLocaleString('en-US')}</td></tr>`).join('')+'</table>';
+$('income').innerHTML=money(salary);$('industry').innerHTML=money(sec);
+tags('a[href]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+const all=DATA.flatMap(d=>d.b.map((b,i)=>{
+ let cc=[...d.c,...b.more].map(([n,v],j)=>[n,v,(d.terms+(b.more.length?'GH':'' )).charCodeAt(j)-65]);
+ let load=term.map((_,t)=>credits(cc.filter(c=>c[2]===t)));
+ let peak=Math.max(...load.slice(0,11));
+ let flagged=d.p===85&&b.m==='自动化';
+ return {...d,...b,id:d.p+'-'+i,cc,load,peak,peakT:term.filter((t,i)=>i<11&&load[i]===peak).join(' / '),pos:i,flagged};
+}));
+const get=id=>all.find(r=>r.id===id);
+const letters='ABCDEFGHIJKLMNOPQRSTU';
+const indices=Object.fromEntries(Object.entries(indexByName).map(([k,s])=>[k,[...s].map(x=>letters.indexOf(x))]));
+const labels=topics.map(t=>t[0]);
+const options=()=>w.flatMap((v,j)=>v?[j]:[]);
+const topicList=(j)=>topics[j][0];
+const codeFor=c=>indices[c[0]]||[];
+const namesFor=c=>codeFor(c).map(topicList).join('、')||'开放选题';
+const key='dlut_subjects_2026_students_v1';
+let init={};
+try{init=JSON.parse(localStorage.getItem(key))||{}}catch{}
+let w=Array.isArray(init.w)&&init.w.length===topics.length&&init.w.every(v=>Number.isInteger(v)&&v>=0&&v<=5)?init.w:topics.map(()=>0);
+let cmp=Array.isArray(init.cmp)?uniq(init.cmp.filter(get)).slice(0,3):[], stars=new Set(Array.isArray(init.stars)?init.stars.filter(get):[]);
+let mode='hub',tab='rank',did='',onlyDiff=false,whatIf=false,stacked=true,timer;
+let andFilter=false,persist=true;
+function save(){try{localStorage.setItem(key,JSON.stringify({w,cmp,stars:[...stars]}));persist=true}catch{persist=false}}
+function related(r){
+ const allowed=!r.flagged||whatIf;
+ const items=[...r.cc,...(allowed?r.pr.slice(amount(r).ded/4):[])];
+ const maximum=Math.max(1,...w);
+ const hits=items.filter(c=>codeFor(c).some(i=>w[i]));
+ const raw=credits(hits);
+ const total=sum(hits.map(c=>c[1]*Math.max(...codeFor(c).map(i=>w[i]))))/maximum;
+ const byTopic=options().map(j=>[j,credits(items.filter(c=>codeFor(c).includes(j)))]);
+ return {items,hits,raw,total,byTopic,all:byTopic.every(x=>x[1]>0),covered:byTopic.filter(x=>x[1]>0).length}
+}
+let cache=new Map();
+function compute(){cache=new Map(all.map(r=>[r.id,related(r)]))}
+const stats=r=>cache.get(r.id);
+const counted=()=>options().length>0;
+const weighted=()=>new Set(w.filter(Boolean)).size>1;
+const unit=()=>weighted()?'加权学分':'相关学分';
+const fmt=v=>String(+v.toFixed(2));
+const score=r=>stats(r).total;
+const fit=r=>counted()?fmt(score(r)):'—';
+const ranker=(a,b)=>score(b)-score(a)||a.p-b.p||a.pos-b.pos;
+const bookorder=(a,b)=>a.p-b.p||a.pos-b.pos;
+const activeText=()=>options().map(i=>topicList(i)+(weighted()?' ×'+w[i]:'')).join('、');
+const pageTopic=(r)=>r.flagged&&whatIf?'含模拟实践':r.flagged?'仅计专业课':r.p===29?'并列课待核':'';
+const viewTop=sel=>{const el=document.querySelector(sel);window.scrollTo(0,Math.max(0,el.getBoundingClientRect().top+window.scrollY-document.querySelector('header').offsetHeight-12))};
+function subjectInfo(){
+ return '<tr><th style="width:32%">兴趣主题</th><th>课程示例与范围</th></tr>'+topics.map(([n,t],j)=>`<tr><td><button class="link" data-topiclink="${j}">${n} ↗</button></td><td>${t}</td></tr>`).join('')
+}
+$('dimtable').innerHTML=subjectInfo();
+compute();
+
+function toast(msg){clearTimeout(timer);$('toast').textContent=msg;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2700)}
+function jump(t){
+ if($('detail').open)$('detail').close();tab=t;
+ for(let k of ['rank','compare','guide','method'])$(k).hidden=t!==k;
+ tags('#tabs button').forEach(b=>{b.classList.toggle('on',b.dataset.tab===t);b.setAttribute('aria-current',b.dataset.tab===t?'page':'false')});
+ if(t==='compare')showComp();
+ if(t==='rank')draw();
+ updateTray();window.scrollTo(0,0)
+}
+$('subjects').innerHTML=topics.map(([n,desc],i)=>`<button class="topic" title="${desc}" data-topic="${i}" aria-pressed="false">${n}</button>`).join('');
+function setWeights(redraw=true){
+ const ids=options(),open=$('prefs').classList.contains('open');
+ $('nsel').textContent=ids.length?'· '+ids.length:'';
+ $('reset').disabled=!ids.length;
+ $('fold').textContent=open?'收起兴趣选项 ↑':ids.length?'修改 '+ids.length+' 项兴趣和比重 ↓':'展开 21 个兴趣主题 ↓';
+ $('fold').setAttribute('aria-expanded',open);
+ tags('[data-topic]').forEach((b,i)=>{b.classList.toggle('on',!!w[i]);b.setAttribute('aria-pressed',!!w[i])});
+ $('weights').hidden=!ids.length;
+ $('equal').disabled=!weighted();
+ if(redraw)$('sliders').innerHTML=ids.map(i=>`<div class="slider"><div class="between"><label for="w${i}">${labels[i]}</label><output id="out${i}" for="w${i}"></output></div><input id="w${i}" data-w="${i}" type="range" min="1" max="5" step="1"></div>`).join('');
+ for(let i of ids){$('w'+i).value=w[i];$('w'+i).style.setProperty('--val',(w[i]-1)*25+'%');$('out'+i).textContent=w[i]}
+ $('sum').textContent=ids.length===1?'还可再选主题，比较不同兴趣的相对比重。':weighted()?'按最高比重折算，同一门课程最多计算一次。':'等比重时，直接合计相关课程的学分。';
+ $('sort').querySelector('option[value=fit]').disabled=!ids.length;
+ if(!ids.length){andFilter=false;if($('sort').value==='fit')$('sort').value='book'}
+ if(ids.length<2)andFilter=false;
+}
+function applyWeights(redraw=true){
+ if($('sort').value!=='star')$('sort').value=counted()?'fit':'book';
+ compute();setWeights(redraw);draw();save();
+}
+$('sliders').addEventListener('input',e=>{if(e.target.dataset.w!==undefined){w[+e.target.dataset.w]=+e.target.value;applyWeights(false)}});
+$('reset').onclick=()=>{w.fill(0);applyWeights()};
+$('equal').onclick=()=>{w=w.map(v=>v?3:0);applyWeights()};
+$('fold').onclick=()=>{$('prefs').classList.toggle('open');setWeights(false);viewTop('#prefs')};
+$('see').onclick=()=>{$('prefs').classList.remove('open');setWeights(false);viewTop('.results')};
+function focusPrefs(){if(tab!=='rank')jump('rank');$('prefs').classList.add('open');setWeights(false);viewTop('#prefs')}
+const opts=(items,label)=>'<option value="">'+label+'</option>'+items.map(t=>`<option>${t}</option>`).join('');
+const majors=uniq(all.map(r=>r.m)).sort((a,b)=>a.localeCompare(b,'zh-CN'));
+$('major').innerHTML='<option value="">全部专业</option>'+majors.map(m=>{let n=all.filter(r=>r.m===m).length;return `<option value="${m}">${m}${n>1?'（'+n+' 条）':''}</option>`}).join('');
+$('cat').innerHTML=opts(uniq(DATA.map(d=>d.cat)).sort((a,b)=>a.localeCompare(b,'zh-CN')),'全部领域');
+$('q').oninput=draw;
+for(let x of ['major','cat','sort'])$(x).onchange=draw;
+function clearFilters(){['q','major','cat'].forEach(x=>$(x).value='');$('sort').value=counted()?'fit':'book';andFilter=false;draw()}
+$('clear').onclick=clearFilters;
+function matches(r,q){
+ let s=[r.n,r.m,r.cat,r.school,r.job,...r.cc.map(c=>c[0]),...r.pr.map(c=>c[0])].join(' ').toLowerCase();
+ if(r.p===147&&r.m.startsWith('集成'))s+=' fpga rtl';
+ if(r.m==='计算机科学与技术')s+=' 计科';
+ if(r.m==='人工智能')s+=' ai';
+ if(r.m==='信息管理与信息系统')s+=' 信管';
+ if(r.m==='电子信息工程')s+=' 电信';
+ if(r.m==='数学与应用数学')s+=' 数学 应数';
+ return q.split(/\s+/).every(t=>{if(!t)return true;let page=t.match(/^(?:p\.?|第)?(\d{1,3})页?$/i);if(page){let p=+page[1];return p>=r.p&&p<=+r.pg.split('–').at(-1)}return s.includes(t)})
+}
+function getSorted(){
+ let q=$('q').value.toLowerCase().trim(),major=$('major').value,cat=$('cat').value,sort=$('sort').value;
+ let f=all.filter(r=>(!major||r.m===major)&&(!cat||r.cat===cat)&&(sort!=='star'||stars.has(r.id))&&(!andFilter||stats(r).all)&&matches(r,q));
+ let cmpFn=sort==='peak'?(a,b)=>a.peak-b.peak||bookorder(a,b):sort==='book'?bookorder:ranker;
+ return f.sort(cmpFn);
+}
+function filtered(){let f=getSorted();return mode==='hub'?f.filter((r,i)=>f.findIndex(x=>x.p===r.p)===i):f}
+
+function compareButton(r){return `<button class="line ${cmp.includes(r.id)?'chosen':''}" data-compare="${r.id}" aria-pressed="${cmp.includes(r.id)}" aria-label="${cmp.includes(r.id)?'移出对比':'加入对比'} ${r.n} ${r.m}">${cmp.includes(r.id)?'移出对比':'＋ 对比'}</button>`}
+function starButton(r){return `<button title="收藏此路线" aria-label="收藏 ${r.n} ${r.m}" class="star ${stars.has(r.id)?'chosen':''}" aria-pressed="${stars.has(r.id)}" data-star="${r.id}">${stars.has(r.id)?'★':'☆'}</button>`}
+const bar=(val)=>`<div class="meter"><i style="width:${clamp(val,0,100)}%"></i></div>`;
+function draw(){
+ $('simwarn').hidden=!whatIf;
+ const rows=getSorted(),hub=mode==='hub',ids=options(),normal=counted()&&['fit','star'].includes($('sort').value);
+ const f=hub?rows.filter((r,i)=>rows.findIndex(x=>x.p===r.p)===i):rows;
+ const order=$('sort').value;
+ tags('[data-mode]').forEach(b=>{b.classList.toggle('on',mode===b.dataset.mode);b.setAttribute('aria-pressed',mode===b.dataset.mode)});
+ $('count').innerHTML=(hub?'学枢目录':'专业路线')+`<i>${f.length} / ${hub?DATA.length:all.length}</i>`;
+ $('factive').innerHTML=ids.length?(ids.map(j=>`<button data-topicremove="${j}" aria-label="移除兴趣 ${labels[j]}">${labels[j]}${weighted()?' ×'+w[j]:''}　×</button>`).join('')+(ids.length>1?`<label class="check"><input type="checkbox" id="must" ${andFilter?'checked':''}>同时涉及全部兴趣</label>`:'')):'';
+ $('summary').textContent=(order==='star'?'仅显示收藏。':'')+(order==='peak'?'按本科专业课单学期峰值从低到高排列。':normal?(hub?'每个学枢按最相关的一条路线排序。':'按'+unit()+'从高到低排列。'):'按原书页码排列。')+(normal?'匹配以课名为依据。':'点专业名查看课表。');
+ $('list').innerHTML=f.length?f.map(r=>{
+  let group=hub?rows.filter(v=>v.p===r.p):[r];
+  let flags=r.p===29?'并列课组':r.p===141?'选课规则待核':r.p===147||r.p===43?'名称待核':'';
+  let subtitle=hub?r.focus:r.how;
+  const lines=group.map(t=>`<div class="route">
+  <button class="pickroute" data-id="${t.id}"><span>${t.m} <i>›</i></span>${t.flagged?'<em class="warn">'+(whatIf?'模拟实践':'实践待核')+'</em>':''}</button>
+  ${counted()?`<button class="vstat" data-id="${t.id}" title="查看课表和匹配明细">${weighted()?'<small>折算</small>':''}${fit(t)} <small>学分</small></button>`:order==='peak'?`<span class="vstat">${t.peak} <small>学分</small></span>`:''}
+  ${starButton(t)}${compareButton(t)}</div>`).join('');
+  let matched=stats(r).hits;
+  let note=normal?matched.length?'相关课程  ·  '+matched.slice(0,2).map(c=>c[0]).join('、')+(matched.length>2?'等 '+matched.length+' 项':''):'按当前主题未找到相关课程。':'';
+  if(normal&&hub&&group.length>1&&matched.length)note=group[0].m+'  ·  '+matched.slice(0,2).map(c=>c[0]).join('、')+(matched.length>2?'等 '+matched.length+' 项':'');
+  return `<article class="box hubcard" data-page="${r.p}">
+   <div class="hubtitle"><span class="leaf">P.${pad(r.p)}</span><button data-id="${r.id}">${r.n}</button><span class="cate">${r.cat}</span></div>
+   <p class="lineinfo">${subtitle}</p>
+   <div class="badges"><span class="badge">${group.length>1&&hub?'共 '+group.length+' 条路线':r.cc.length+' 项专业课'}</span>${(hub&&r.p===69&&group.length>1)?'<span class="badge">分专业加修</span>':`<span class="badge">专业课峰值 ${r.peak} 学分</span>`}${flags?`<span class="warn">${flags}</span>`:''}${normal&&stats(r).hits.length?`<span class="badge tag">${unit()} · ${fit(r)}</span>`:''}</div>
+   ${note?`<p class="matched">${note}</p>`:''}<div class="pathlist">${lines}</div>
+  </article>`
+ }).join(''):`<div class="box empty"><h3>${$('sort').value==='star'&&!stars.size?'还没有收藏路线':'没有符合条件的路线'}</h3><p>可以试试“微分方程”“材料”“控制”或页码。点 ☆ 后，选“仅看收藏”就能再次找到它。</p><button data-clear="1" class="line">清除筛选</button></div>`;
+}
+
+function updateTray(){
+ $('cc').textContent=cmp.length;$('tray').hidden=!cmp.length||tab!=='rank';
+ $('tray').innerHTML=`<div class="trayContent"><b>已选 ${cmp.length} / 3 条路线</b><span>${cmp.map(get).map(r=>r.p+' '+r.m).join('　')}</span><button class="ghost" data-removeall="1">清空</button><button data-tab="compare" class="mint">${cmp.length>1?'开始对比':'再选一条'} →</button></div>`
+}
+function pick(id){
+ if(cmp.includes(id)){cmp=cmp.filter(x=>x!==id);if(cmp.length<2)onlyDiff=false}
+ else if(cmp.length>=3){if($('detail').open){$('limit').hidden=false}else toast('最多对比 3 条路线，请先移除一条。');return}
+ else cmp.push(id);
+ refresh()
+}
+function refresh(){
+ save();updateTray();if(tab==='rank')draw();if(tab==='compare')showComp();if($('detail').open)actions(get(did))
+}
+function actions(r){$('dact').innerHTML=starButton(r)+compareButton(r)+'<button class="solid" data-tab="compare">对比台 ('+cmp.length+') →</button>';$('limit').hidden=true}
+function kit(i){cmp=[...kits[i][1]];onlyDiff=false;save();jump('compare')}
+function school(r){
+ let n=r.school,kind=['机械工程','化学工程与技术','力学'].includes(n)?'国家第二轮“双一流”建设学科':n==='电气工程'?'大工设有一级学科博士点':n==='集成电路科学与工程'?'大工具有该一级学科硕博学位授予权':'辽宁省新一轮“双一流”建设学科';
+ return n+' · '+kind
+}
+const norm=n=>n.replace(/[\s·]/g,'');
+const keyCourse=c=>norm(c[0])+'@'+c[1];
+function amount(r){let v=credits(r.cc),ded=r.p===69?v-27:0;return {v,ded,total:v+12-ded}}
+function chart(r){
+ let max=Math.max(r.peak,1);
+ return '<div class="termchart">'+r.load.slice(0,r.load[11]?12:11).map((v,i)=>`<div title="${term[i]} · ${v} 学分" class="term ${v===max?'hot':''}"><div>${v||'·'}<i style="height:${v/max*53+1}px"></i></div>${term[i]}</div>`).join('')+'</div>'
+}
+function pract(r){return r.pr.map((c,i)=>[c[0]+(i<(amount(r).ded/4)?'（随课计入）':''),c[1]])}
+function labelFor(c){
+ return `<div class="ctags">${codeFor(c).length?codeFor(c).map(j=>`<span class="${w[j]?'hittag':''}">${labels[j]}</span>`).join(''):'开放选题'}</div>`
+}
+function creditCell(c,isActive){
+ const yes=isActive&&codeFor(c).some(i=>w[i]);
+ return `<td class="num ${yes?'picked':''}">${c[1]}${yes&&weighted()?'<small>折算 '+fmt(c[1]*Math.max(...codeFor(c).map(i=>w[i]))/Math.max(...w))+'</small>':''}</td>`
+}
+function coreTable(r){
+ return `<table class="course"><thead><tr><th>学期</th><th>${r.p===69?'专业课（含分专业加修）':'专业核心课程'}</th><th class="num">学分</th></tr></thead><tbody>${[...r.cc].sort((a,b)=>a[2]-b[2]).map(c=>`<tr><td>${term[c[2]]}${c[2]>10?'*':''}</td><td>${c[0]}${labelFor(c)}</td>${creditCell(c,true)}</tr>`).join('')}</tbody></table>`
+}
+function explainScore(r){
+ if(!counted())return '';
+ let st=stats(r);
+ return `<details class="why"><summary>${st.hits.length} 项课程与兴趣相关，查看计算</summary>
+ <p class="small">${activeText()}。相关学分合计 ${fmt(st.raw)}${weighted()?'，按最高比重折算后为 '+fmt(st.total):''}。多项兴趣对应同一行课程时只算一次。${pageTopic(r)}</p>
+ <table><tr><th>兴趣</th><th class="num">比重</th><th class="num">各自相关学分</th></tr>${st.byTopic.map(([j,v])=>`<tr><td>${labels[j]}</td><td class="num">${w[j]}</td><td class="num">${v}</td></tr>`).join('')}</table>
+ <p class="small">有交叉的主题不可直接相加。课表中标绿的学分已计入。</p><button class="link" data-how="1">查看计算示例 →</button></details>`
+}
+function simulation(){return `<label class="check"><input type="checkbox" data-sim="1" ${whatIf?'checked':''}>模拟“智能控制”对应自动化</label><p class="small">开启后，暂把第 90 页这组候选实践计入兴趣学分，关闭时仅计入已确认的专业课。模拟结果只在本次浏览中有效。</p>`}
+
+function detail(id,keep=false){
+ const r=get(id);if(!r)return;did=id;let x=amount(r),prev=$('detail').scrollTop;
+ $('dpage').textContent='方向首页 P.'+pad(r.p)+'　/　课表 P.'+r.pg;
+ $('inner').innerHTML=`<h2>${r.n}</h2><p class="subtitle">${r.focus}</p>
+ <div class="choices">${r.b.map((b,i)=>`<button class="${r.id===r.p+'-'+i?'on':''}" data-id="${r.p}-${i}">${b.m}</button>`).join('')}</div>
+ ${counted()?`<div class="between"><div><span class="scoreLarge">${fit(r)}</span> <span class="small">${unit()} · ${stats(r).covered} / ${options().length} 个主题</span></div><span class="badge">${r.cat}</span></div>`:''}
+ <div class="dactions" id="dact"></div><div id="limit" hidden class="tip">最多对比三条，请先在对比台移除一条。</div>
+ <div class="callout"><b>${r.m}</b>${r.how}</div>
+ ${r.note?'<div class="tip">'+r.note+(r.flagged?simulation():'')+'</div>':''}
+ <div class="infogrid"><div><b>难点与取舍</b>${r.trade}</div><div><b>可以关注的岗位</b>${r.job}。${salary[r.m]?'全国 2025 届同名本科专业毕业半年后平均月收入 '+salary[r.m]+' 元。':''} <button class="link" data-career="1">看岗位与数据 →</button></div><div><b>深造方向</b>${r.grad}</div><div><b>相邻学科</b>${school(r)}。 <button data-tab="method" class="link">核对平台 →</button></div></div>
+ ${explainScore(r)}
+ <h3 class="sectioncap">专业课在哪个学期最集中？</h3><p>本科峰值在 <b>${r.peakT}</b>，共 <b>${r.peak} 学分</b>。${r.cc.length} 个课程项合计 ${x.v} 学分。</p>
+ ${chart(r)}<p class="small">只看下表课程。浅色标签为整理者标注的兴趣主题。2-2 表示大二第 2 学期，未加公共课和独立实践，圆点按原书建议修读学期整理。</p>
+ ${coreTable(r)}<h3>${r.flagged?'“智能控制”候选实践 · 归属待核':'分专业实践'} · 12 学分</h3>
+ <table><thead><tr><th>${r.flagged?'原表标签为“智能控制”':r.m}</th><th class="num">学分</th></tr></thead>${pract(r).map(([n,v],i)=>`<tr><td>${n}${labelFor(r.pr[i])}</td>${creditCell(r.pr[i],(!r.flagged||whatIf)&&i>=x.ded/4)}</tr>`).join('')}</table>
+ <p class="small">${x.v} ＋ 12 ${x.ded?'− '+x.ded+'（随课计入）':''}＝ ${x.total} 学分。此处仅统计两张表。${r.flagged?'候选实践仅供核对。':''}</p>
+ <div class="callout"><b>可以试做</b>${r.project}</div><p><b>问导师或教务</b>　${r.ask}</p>
+ <details><summary>原表页码</summary><p class="small">2026 级培养方案 · 学枢首页第 ${r.p} 页，相关课表第 ${r.pg} 页。专业名称按首页列示，兴趣标签和岗位示例为编者整理。</p></details>
+ <div class="quick" style="margin-top:18px"><button class="line" data-same="${r.id}">只看同名专业</button><button class="line" data-hub="${r.id}">${r.b.length<=3?'比较本学枢专业':'列出本学枢专业'}</button></div>`;
+ actions(r);
+ if(!$('detail').open)$('detail').showModal();
+ $('detail').scrollTop=keep?prev:0
+}
+
+
+function common(rs,field){
+ if(rs.length<2)return [];
+ return rs[0][field].filter(c=>rs.every(r=>r[field].some(t=>keyCourse(t)===keyCourse(c))))
+}
+function pairInfo(rs){
+ let lines=[];
+ rs.forEach((r,i)=>rs.slice(i+1).forEach(t=>{
+  let a=common([r,t],'cc'),b=common([r,t],'pr');
+  if(!a.length&&!b.length)return;
+  lines.push(`${r.p} · ${r.m} 和 ${t.p} · ${t.m} 重合 ${a.length} 项专业课（${credits(a)} 学分）、${b.length} 项实践（${credits(b)} 学分）。`);
+ }));
+ return lines
+}
+const activeKit=()=>kits.findIndex(k=>k[1].join(',')===cmp.join(','));
+$('kits').innerHTML=kits.map(([n],i)=>`<button data-kit="${i}">${n}</button>`).join('');
+function showComp(){
+ let rs=cmp.map(get),ix=activeKit();
+ tags('#kits button').forEach((b,i)=>b.classList.toggle('on',ix===i));
+ let add=rs.length<3?`<div class="csel"><select id="addsel" aria-label="添加一条对比路线"><option value="">＋ 从 63 条专业路线中选择</option>${all.filter(r=>!cmp.includes(r.id)).map(r=>`<option value="${r.id}">${pad(r.p)}　${r.n} · ${r.m}</option>`).join('')}</select><button data-tab="rank" class="line">从目录选</button></div>`:'';
+ if(!rs.length){
+  $('ct').innerHTML=add+'<div class="box empty"><h3>挑两三条路线，看差别</h3><p>上方可以直接打开常用组合，也可以手动添加路线。</p><button class="solid" data-tab="rank">打开学枢目录</button></div>';return
+ }
+ let head=rs.map(r=>`<th><div class="page">P.${pad(r.p)}　·　${r.pg}</div><button data-id="${r.id}">${r.n}</button><br>${r.m}<br><button class="link" data-compare="${r.id}">移除 ×</button></th>`).join('');
+ let row=(n,f)=>`<tr><td>${n}</td>${rs.map(r=>'<td>'+f(r)+'</td>').join('')}</tr>`;
+ let com=common(rs,'cc'),cop=common(rs,'pr');
+ let advanced=(r,isPr)=>{
+  let shared=(isPr?cop:com).map(keyCourse);
+  let data=isPr?r.pr:r.cc;
+  let lines=data.map((c,i)=>{
+   let yes=shared.includes(keyCourse(c));
+   if(onlyDiff&&yes)return '';
+   return `<div class="onecourse ${yes?'common':''}"><div>${isPr&&i<amount(r).ded/4?'〔内嵌〕':''}${c[0]}${isPr?'':' <small>'+term[c[2]]+'</small>'}</div><span>${c[1]}</span></div>`
+  }).join('');
+  return (r.flagged&&isPr?'<span class="warn">候选表 · 归属待核</span>':'')+(lines||'<span class="small">所列课程全部重合</span>')
+ };
+ let pairs=pairInfo(rs);
+ let sim=rs.some(r=>r.flagged);
+ let existing=$('matrix'),same=existing&&existing.dataset.routes===cmp.join(',');
+ let prev=same?existing.scrollLeft:0;
+ let big=rs.length>1;
+ let diff=big?`<label class="check"><input type="checkbox" data-diff="1" ${onlyDiff?'checked':''}>隐藏所有路线共同的课程</label>`:'';
+ let best=Math.max(...rs.map(score));
+ const reason=counted()?'当前兴趣为'+activeText()+'。各主题可能涉及同一门课，分项学分请勿相加。':'';
+ $('ct').innerHTML=add+`<div class="between"><div class="small">已选 ${cmp.length} / 3<span class="noPrint">　·　点方向名看详情</span></div><button class="link" data-removeall="1">清空</button></div>
+ ${ix>=0?'<div class="callout">'+kits[ix][2]+'</div>':''}
+ ${sim?'<div class="tip">第 85 页自动化与第 90 页智能控制是否对应，仍待教务核实。'+simulation()+'</div>':''}
+ ${reason?'<div class="callout">'+reason+'</div>':''}
+ ${pairs.length?'<div class="box" style="padding:13px 16px;margin-bottom:10px"><b>重合课程</b><p class="small">'+pairs.join('<br>')+'</p></div>':''}
+ <div class="comparehint">${diff}<span class="small">同名同学分视为重合，浅绿底标出全组共有项。专业课名旁标学期，右侧数字为学分。</span></div>
+ <div id="viewmode" class="between"><div class="seg"><button data-view="stack">上下看</button><button data-view="wide">并排看</button></div><span class="small" id="viewtip"></span></div>
+ <div class="cmpwrap" id="matrix"><table class="cmp" style="min-width:${90+rs.length*232}px"><thead><tr><th>对比项</th>${head}</tr></thead><tbody>
+ ${counted()?row(unit(),r=>`<span class="scoreLarge">${fit(r)}</span><br><span class="small">${stats(r).hits.length} 项课程　${pageTopic(r)}</span>`):''}
+ ${counted()?options().map(j=>row(labels[j],r=>{let v=stats(r).byTopic.find(x=>x[0]===j)[1];return bar(v*100/39)+v+' 学分'})).join(''):''}
+ ${row('专业差别',r=>r.how)}${row('难点',r=>r.trade)}
+ ${row('学分峰值',r=>`<b>${r.peakT}　${r.peak} 学分</b><br><span class="small">仅本科专业课表</span>`)}
+ ${row('可能岗位',r=>r.job)}${row('深造转向',r=>r.grad)}
+ ${row('学科参考',r=>school(r))}
+ ${row('专业课 <br>与学分',r=>advanced(r,false))}${row('专业实践 <br>与学分',r=>advanced(r,true))}
+ ${row('两表去重后学分',r=>{let x=amount(r);return x.v+' + 12 '+(x.ded?'− '+x.ded+' ':'')+'= '+x.total+' 学分'})}
+ ${row('试做项目',r=>r.project)}${row('决定前先问',r=>r.ask)}${row('核实提示',r=>r.note||'按原表所列组合，实际开课以教务为准。')}
+ </tbody></table></div><p class="small" style="margin-top:10px">学分仅统计专业课与专业实践，重合仅供选向比较，不作学分互认依据。候选表会参与课名核对。</p>
+ <div class="quick" style="margin-top:16px"><button class="line" data-interests="1">选择兴趣</button><button class="line" data-how="1">查看匹配说明</button></div>`
+ let mat=$('matrix');mat.dataset.routes=cmp.join(',');
+ for(let row of mat.querySelectorAll('tbody tr')){
+   rs.forEach((r,i)=>{let cell=row.cells[i+1];cell.dataset.cap='第 '+r.p+' 页 · '+r.m})
+ }
+ compareLayout();mat.scrollLeft=prev
+}
+function compareLayout(){
+ $('matrix').classList.toggle('stacked',stacked);
+ tags('[data-view]').forEach(b=>{let yes=stacked===(b.dataset.view==='stack');b.classList.toggle('on',yes);b.setAttribute('aria-pressed',yes)});
+ $('viewtip').textContent=stacked?'每项按路线依次排列':'左右滑动查看各列';
+}
+$('close').onclick=()=>$('detail').close();
+$('detail').addEventListener('click',e=>{let b=$('detail').getBoundingClientRect();if(e.target===$('detail')&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))$('detail').close()});
+document.addEventListener('click',e=>{
+ let btn=e.target.closest('button');if(!btn)return;
+ let d=btn.dataset;
+ if(d.tab)jump(d.tab);
+ if(d.view){stacked=d.view==='stack';compareLayout();$('matrix').scrollLeft=0}
+ if(d.stopsim){whatIf=false;compute();refresh()}
+ if(d.kit!==undefined)kit(+d.kit);
+ if(d.interests)focusPrefs();
+ if(d.majorjump){jump('rank');viewTop('.results');$('major').focus({preventScroll:true});try{$('major').showPicker()}catch{}}
+ if(d.how){jump('method');viewTop('#rules')}
+ if(d.career){jump('guide');viewTop('#jobs')}
+ if(d.field){clearFilters();$('cat').value=d.field;mode='hub';jump('rank');viewTop('.results')}
+ if(d.topic!==undefined||d.topicremove!==undefined){
+  const i=+(d.topic??d.topicremove);
+  w[i]=w[i]?0:3;applyWeights()
+ }
+ if(d.topiclink!==undefined){w.fill(0);w[+d.topiclink]=3;clearFilters();applyWeights();mode='hub';jump('rank');viewTop('.results')}
+ if(d.listpage){clearFilters();mode="path";$("q").value=d.listpage;jump("rank");viewTop(".results")}
+ if(d.findmajor){mode='path';clearFilters();$('major').value=d.findmajor;jump('rank');viewTop('.results')}
+
+ if(d.id)detail(d.id);
+ if(d.mode){mode=d.mode;draw()}
+ if(d.star){if(stars.has(d.star))stars.delete(d.star);else stars.add(d.star);refresh()}
+ if(d.compare)pick(d.compare);
+ if(d.removeall){cmp=[];onlyDiff=false;refresh()}
+ if(d.clear)clearFilters();
+ if(d.same||d.hub){
+  let r=get(d.same||d.hub);mode='path';clearFilters();
+  if(d.same)$('major').value=r.m;
+  else if(r.b.length<=3){cmp=r.b.map((b,i)=>r.p+'-'+i);onlyDiff=false;save();jump('compare');return}
+  else $('q').value=String(r.p);
+  jump('rank');window.scrollTo(0,Math.max(0,document.querySelector('.results').getBoundingClientRect().top-document.querySelector('header').offsetHeight-8))
+ }
+});
+document.addEventListener('change',e=>{
+ let t=e.target;if(t.id==='addsel'&&get(t.value)){pick(t.value)}
+ if(t.dataset.diff){onlyDiff=t.checked;showComp()}
+ if(t.id==='must'){andFilter=t.checked;draw()}
+ if(t.dataset.sim){whatIf=t.checked;compute();refresh();if($('detail').open)detail(did,true)}
+});
+function downloadFile(blob,name){
+ let uri=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=uri;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(uri),20000);
+}
+function csv(){
+ const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
+ let rows=[['学枢首页','课表页码','学枢','专业（原表）','领域（整理）','兴趣与比重','相关学分（去重）','加权学分（去重）','相关课程','我的收藏','对比清单','核实状态','专业课（课名 / 学期 / 学分）','分专业实践（课名 / 学分）','本科专业课峰值','峰值学期','两表去重后学分','课程取舍','专业差异','岗位举例','深造方向','试做项目','相邻学科','核实提示','可问的问题',...labels.map(n=>n+'涉及学分（分项不可相加）')]];
+ for(let r of [...all].sort(counted()?ranker:bookorder)){
+  let st=stats(r);
+  rows.push([r.p,'第 '+r.pg+' 页',r.n,r.m,r.cat,activeText(),counted()?st.raw:'',counted()?fit(r):'',st.hits.map(c=>c[0]).join('｜'),stars.has(r.id)?'是':'',cmp.includes(r.id)?'是':'',pageTopic(r),r.cc.map(([n,v,t])=>[n,term[t],v].join(' / ')).join('｜'),(r.flagged?'候选表，归属待核｜':'')+pract(r).map(c=>c.join(' / ')).join('｜'),r.peak,'学期 '+r.peakT,amount(r).total,r.trade,r.how,r.job,r.grad,r.project,school(r),r.note,r.ask,...labels.map((_,j)=>credits(st.items.filter(c=>codeFor(c).includes(j))))])
+ }
+ let s='\ufeff'+rows.map(r=>r.map(quote).join(',')).join('\r\n');
+ downloadFile(new Blob([s],{type:'text/csv;charset=utf-8;'}),'大工学枢_我的63条路线.csv');
+ $('exmsg').textContent='已生成全部 63 条路线的 CSV，包含本机的兴趣与选择。'
+}
+const copyName='大工23学枢选向指南_同学版.html';
+const offlineCopy=()=>new Blob([pristine],{type:'text/html;charset=utf-8'});
+let fileShare;
+try{
+ if(navigator.canShare&&navigator.share){
+  fileShare={files:[new File([pristine],copyName,{type:'text/html'})]};
+  if(navigator.canShare(fileShare))$('nativeShare').hidden=false
+ }
+}catch{}
+$('nativeShare').onclick=async()=>{
+ try{await navigator.share(fileShare)}
+ catch(e){if(e.name!=='AbortError')$('exmsg').textContent='此浏览器不支持分享 HTML，可下载后转发文件。'}
+};
+$('saveCopy').onclick=()=>{
+ downloadFile(offlineCopy(),copyName);
+ $('exmsg').textContent='已生成不带偏好和收藏的文件。若下载受限，请直接转发最初下载的 HTML 文件。'
+};
+$('share').onclick=()=>{
+ $('exmsg').textContent=persist?'':'当前预览无法持久保存选择，导出 CSV 可保留本次结果。';
+ $('exchange').showModal();$('exchange').scrollTop=0
+};
+$('cancelEx').onclick=()=>$('exchange').close();
+$('wipe').onclick=()=>{
+ if(!confirm('清除此浏览器中同学版的全部兴趣、收藏和对比清单？'))return;
+ w.fill(0);cmp=[];stars.clear();onlyDiff=andFilter=whatIf=false;mode='hub';
+ try{localStorage.removeItem(key)}catch{}
+ compute();setWeights();clearFilters();$('exchange').close();jump('rank');toast('已重置本机选择。')
+};
+$('export').onclick=csv;
+$('sameList').innerHTML=majors.filter(m=>all.filter(r=>r.m===m).length>1).map(m=>`<button class="line" data-findmajor="${m}">${m} <b>${all.filter(r=>r.m===m).length}</b></button>`).join('');
+$('sort').value=counted()?'fit':'book';setWeights();draw();updateTray();document.documentElement.classList.remove('staticmode');
+
+
+const quiz=$('quiz'), seenKey=key+'_intro';
+let step=0,ans,proposal,shortlist;
+const starters=[
+ ['推公式、找规律，弄清一个现象为什么发生','AB'],
+ ['研究材料、分子或生命现象','CDE'],
+ ['关注气候、水资源、能源和环境','FGH'],
+ ['拆装设备、设计结构，研究汽车或飞行器','IJP'],
+ ['对船舶、港口或海洋探索感兴趣','KF'],
+ ['研究芯片、搭电路、调试硬件','LMNU'],
+ ['让机器人感知环境、稳定地运动','OPU'],
+ ['写程序、训练模型或分析数据','QRS'],
+ ['组织活动、优化流程、分配有限资源','TS']
+];
+const tasks=[
+ ['推导、建模，再用仿真验证','AB'],
+ ['做实验、观察样品，解释测量结果','CDEU'],
+ ['设计结构或装置，看它能否正常运行','IJKP'],
+ ['接传感器、调电路，解决系统故障','LMNOU'],
+ ['写代码、分析数据，对比模型效果','QRS'],
+ ['研究现场条件，改进环境或能源方案','FGHK'],
+ ['分析需求，制定计划并评估效果','TS']
+];
+const plans=[
+ ['先就业或实习，想知道能做什么','先用岗位关键词找几份招聘说明，对照课程和项目，查清学历、工作地点与实际任务。'],
+ ['准备考研或推免，想保留转向空间','对照目标院系的先修课、专业限制和考核方式。优先找能独立完成、能讲清贡献的项目。'],
+ ['想长期做研究，可能读博','先读一篇课题组的代表作，再问本科生能参与哪些研究、如何获得指导和数据。'],
+ ['更看重收入、稳定性和工作节奏','建议比较同城市、同学历的岗位，核对薪酬构成、轮班、出差和行业周期。课表不能预测待遇。'],
+ ['暂时没想好，想先试一试','先选一项小任务，做完再看哪一步让你想继续研究。']
+];
+function markSeen(){try{localStorage.setItem(seenKey,'1')}catch{}}
+function launch(){step=0;ans=[[],[],[],[],[]];quiz.showModal();paint()}
+function leave(){quiz.close();markSeen()}
+function paint(){
+ let html='',data=[],title='',intro='',tail='',cap=[2,2,3,1,1][step];
+ const suggestion=uniq([...ans[0].map(i=>starters[i][1]),...ans[1].map(i=>tasks[i][1])].join('').split('')).map(x=>letters.indexOf(x));
+ if(step===0){
+ title='平时什么事最容易让你忘了时间？';
+ intro='先聊 5 个小问题，再一起看看适合探索的学枢。没做过也没关系，选你想试的就好。';
+ data=starters;
+ }else if(step===1){
+ title='如果参加一个小组项目，你想负责哪部分？';
+ intro=ans[0].length?'你刚才提到“'+starters[ans[0][0]][0]+'”。换到实际项目里，哪种工作会让你愿意多花两个晚上？':'先从喜欢的工作方式想起。';
+ data=tasks;
+ }else if(step===2){
+ title='这几类课，哪些最想深入学？';
+ intro=suggestion.length?'根据前两题，把相关主题放在前面。也可以选其他方向。':'所有方向都可以选。';
+ data=uniq([...suggestion,...labels.map((_,i)=>i)]).map(i=>[labels[i],i]);
+ }else if(step===3){
+ title='毕业之后，你目前最在意什么？';
+ intro='这一题用来调整建议和展示重点，不改变课程匹配顺序。';data=plans;
+ }else if(step===4){
+ title='有没有一定要读的专业？';
+ intro='如果只是好奇，建议先不限专业。这里只筛选培养方案首页的专业名称。';
+ html='<select id="qmajor" aria-label="限定专业">'+opts(majors,'不限专业')+'</select>';
+ }else{
+ proposal=labels.map(()=>0);
+ for(let j of [0,1])for(let i of ans[j])for(let letter of (j?tasks:starters)[i][1])proposal[letters.indexOf(letter)]+=j?2:1;
+ if(ans[2].length)proposal=proposal.map((v,i)=>ans[2].includes(i)?5:Math.min(2,v));
+ const keep=w;w=proposal;
+ const sorted=all.filter(r=>!ans[4].length||r.m===ans[4][0]).map(r=>({r,s:related(r)})).sort((a,b)=>b.s.total-a.s.total||bookorder(a.r,b.r));
+ w=keep;
+ const chosen=proposal.some(Boolean);
+ const list=sorted.filter((x,i,a)=>x.s.total>0&&a.findIndex(t=>t.r.p===x.r.p)===i).slice(0,3);
+ shortlist=list.map(x=>x.r.id);
+ let plan=ans[3][0]??4;
+ title=list.length?'先看看这 '+list.length+' 个学枢':chosen?'限定专业里没有匹配的课程':'先从目录慢慢选';
+ intro=(ans[4].length?'专业限定为'+ans[4][0]+'。':'')+(list.length?'按相关课程的加权学分，每个学枢取一条路线。同分按原书顺序。':chosen?'可以返回调整专业，或直接查该专业的课表。':'没有指定课程兴趣，暂不排序。');
+ html='<div class="callout">'+plans[plan][1]+'</div>';
+ if(chosen)html+='<p class="small">兴趣比重　'+labels.map((l,i)=>proposal[i]?l+' ×'+proposal[i]:'').filter(Boolean).join('、')+'。应用后可调整。</p>';
+ for(let {r,s} of list){
+ let names=s.hits.slice().sort((a,b)=>Math.max(...codeFor(b).map(i=>proposal[i]))-Math.max(...codeFor(a).map(i=>proposal[i]))).slice(0,3).map(c=>c[0]);
+ html+='<article class="qresult"><b>第 '+r.p+' 页 · '+r.n+'</b><p>'+r.m+'　·　折算 '+fmt(s.total)+' 学分</p><p>相关课　'+names.join('、')+'</p><p>'+(['岗位举例　'+r.job,'深造方向　'+r.grad,'可试课题　'+r.project,'岗位举例　'+r.job,'试一试　'+r.project][plan])+'</p>'+(r.note?'<p class="small">'+r.note+'</p>':'')+'</article>'
+ }
+ html+='<p class="small">按课名归类，仅供探索。应用会替换当前兴趣和筛选，收藏不变。</p>';
+ if(list.length>1)tail='<button class="link" data-qa="compare">应用并替换对比清单 →</button>';
+ }
+ if(data.length){
+ html='<div class="qchoices '+(step===2?'compact':'')+'">'+data.map(([name,id],i)=>{
+ const k=step===2?id:i,sel=ans[step].includes(k);
+ return '<button data-choice="'+k+'" aria-pressed="'+sel+'"><i>'+(sel?'✓':'')+'</i>'+name+'</button>'
+ }).join('')+'</div>';
+ }
+ $('qnum').textContent=step===5?'选向建议':'兴趣问答　'+(step+1)+' / 5';
+ $('qbar').style.width=Math.min(100,(step+1)*20)+'%';
+ $('qcontent').innerHTML='<h2>'+title+'</h2><p class="small">'+intro+'</p>'+(data.length?'<div class="qlimit">'+(cap>1?'最多选 '+cap+' 项':'单选')+' · 不确定可直接下一题</div>':'')+html+tail;
+ if(step===4)$('qmajor').value=ans[4][0]||'';
+ $('qback').disabled=step===0;
+ $('qnext').textContent=step===5?'应用并看目录':step===4?'查看建议 →':'下一题 →';
+ $('qcontent').scrollTop=0
+}
+function useQuiz(compare){
+ w=[...proposal];mode=ans[4].length?'path':'hub';clearFilters();$('major').value=ans[4][0]||'';
+ if(compare){cmp=[...shortlist];onlyDiff=false}
+ applyWeights();leave();jump(compare?'compare':'rank');if(!compare)viewTop('.results')
+}
+quiz.addEventListener('click',e=>{
+ let btn=e.target.closest('button');if(!btn)return;
+ if(btn.dataset.choice!==undefined){
+ const i=+btn.dataset.choice,a=ans[step],cap=[2,2,3,1][step];
+ if(a.includes(i))a.splice(a.indexOf(i),1);
+ else if(cap===1)ans[step]=[i];
+ else if(a.length>=cap){quiz.querySelector('.qlimit').textContent='已选满 '+cap+' 项，再点已选项即可取消。';return}
+ else a.push(i);
+ quiz.querySelectorAll('[data-choice]').forEach(b=>{let yes=ans[step].includes(+b.dataset.choice);b.setAttribute('aria-pressed',yes);b.querySelector('i').textContent=yes?'✓':''});
+ quiz.querySelector('.qlimit').textContent='已选 '+ans[step].length+' / '+cap+' 项 · 再点一次可取消';return
+ }
+ if(btn.dataset.qa==='compare'){useQuiz(true);return}
+ if(btn.id==='qexit'){leave();return}
+ if(step===4)ans[4]=$('qmajor').value?[$('qmajor').value]:[];
+ if(btn.id==='qnext'&&step===5){useQuiz(false);return}
+ step+=btn.id==='qback'?-1:1;paint()
+});
+quiz.addEventListener('cancel',markSeen);
+$('retest').onclick=launch;
+$('wipe').addEventListener('click',()=>{if(!$('exchange').open)try{localStorage.removeItem(seenKey)}catch{}});
+let introSeen=false;try{introSeen=localStorage.getItem(seenKey)==='1'}catch{}
+if(!introSeen)launch();
+</script></body></html>
